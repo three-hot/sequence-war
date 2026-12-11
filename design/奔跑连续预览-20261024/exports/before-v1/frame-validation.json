@@ -1,0 +1,107 @@
+{
+  "frameCount": 8,
+  "loopMs": 640,
+  "gifFrames": 8,
+  "gifFrameDurationMs": [
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80
+  ],
+  "frames": [
+    {
+      "file": "frames/run-01.png",
+      "sha256": "cdb4f897fe08ebad1a9a7ae0a4f620c4df41939fd5f225629fe7cfa81a922e38",
+      "alphaBbox": [
+        36,
+        65,
+        477,
+        469
+      ],
+      "touchesEdge": false
+    },
+    {
+      "file": "frames/run-02.png",
+      "sha256": "cf5f18df2d2de8fc9e1e0b141a997700299cfae687fafbf65a68d1d750690b05",
+      "alphaBbox": [
+        34,
+        65,
+        475,
+        470
+      ],
+      "touchesEdge": false
+    },
+    {
+      "file": "frames/run-03.png",
+      "sha256": "dd0d699920d4e49a372ead27e944f8afe07a5bceb226703094f2b837555e0794",
+      "alphaBbox": [
+        34,
+        63,
+        478,
+        489
+      ],
+      "touchesEdge": false
+    },
+    {
+      "file": "frames/run-04.png",
+      "sha256": "25283070a3db6a526303c24bfea82712ec7444dc803544ca8a668c0ffcdd47a1",
+      "alphaBbox": [
+        35,
+        62,
+        467,
+        489
+      ],
+      "touchesEdge": false
+    },
+    {
+      "file": "frames/run-05.png",
+      "sha256": "21ac9e4d627bc83e75a43e0c63379f1062175664363a8153ea7e423c7a6f0c54",
+      "alphaBbox": [
+        46,
+        50,
+        466,
+        460
+      ],
+      "touchesEdge": false
+    },
+    {
+      "file": "frames/run-06.png",
+      "sha256": "708bfdf86b7f7437d62818c66f4035ca6618f63865bc357b005922c3e44f3db4",
+      "alphaBbox": [
+        35,
+        47,
+        475,
+        462
+      ],
+      "touchesEdge": false
+    },
+    {
+      "file": "frames/run-07.png",
+      "sha256": "baaea6a65d6eb700448db1c34aff941192648747c1b710d2b6b081f05a9c81a8",
+      "alphaBbox": [
+        34,
+        46,
+        478,
+        460
+      ],
+      "touchesEdge": false
+    },
+    {
+      "file": "frames/run-08.png",
+      "sha256": "8ee6ff469504ddf670cc141d3f657c1f8ccfbaccd84a3ddf76673a7529a0bf87",
+      "alphaBbox": [
+        34,
+        46,
+        464,
+        454
+      ],
+      "touchesEdge": false
+    }
+  ],
+  "anyEdgeContact": false,
+  "limitations": "Bounds prove canvas containment, not anatomy completeness or motion quality. Full sprites composited unchanged; GIF palette quantization affects colors."
+}

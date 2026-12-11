@@ -1,0 +1,274 @@
+{
+  "video": {
+    "file": "E:\\project\\硅基拍档-output\\研究\\序列战争风格-H5-20261020\\design\\六连刀动作演示-20261024\\renders\\六连刀连续动作演示-v1.mp4",
+    "bytes": 7184758,
+    "sha256": "a039feb7f6d78856a91ec2a17e472859224f80cf75bf1dcecf88052309e32530",
+    "width": 1280,
+    "height": 720,
+    "duration": "20.000000",
+    "fps": "30/1",
+    "frames": "600",
+    "hasAudio": true
+  },
+  "boneLengthMaxError": 5.684341886080802e-14,
+  "bladeLengthMaxError": 4.263256414560601e-14,
+  "frontFootWorldMotion": 0,
+  "rearFootStepPixels": 20,
+  "rearFootArcHeight": 10,
+  "headWidthRange": [
+    0.8,
+    1
+  ],
+  "hitTimes": [
+    0.32,
+    0.81,
+    1.35,
+    1.97,
+    2.6,
+    3.43
+  ],
+  "rounds": [
+    {
+      "s": 0,
+      "r": 1
+    },
+    {
+      "s": 3.8,
+      "r": 1
+    },
+    {
+      "s": 7.6,
+      "r": 0.45
+    },
+    {
+      "s": 16.045,
+      "r": 1
+    }
+  ],
+  "sourceSha256": "7c38a1b96f28793e97d0c57fa82b0edce649dc0845e3da0caff26a1dba1c5a65",
+  "sceneSha256": "570a64ffc3f84d4333acc96178b13160de50c5127593f53dc4e58a18262752d2",
+  "files": [
+    {
+      "name": "hit-1",
+      "t": 0.3333333333333333,
+      "file": "final-hit-1.png",
+      "sha256": "bdc74abeff94a9af0d4d874752e9a698129912d2c4868ac8ab359072acf8bae5"
+    },
+    {
+      "name": "hit-2",
+      "t": 0.8333333333333334,
+      "file": "final-hit-2.png",
+      "sha256": "78283c952b3d1d9a6a5446469e116df03bb8fc1622d227c9d4abce9c1aa6671b"
+    },
+    {
+      "name": "hit-3",
+      "t": 1.3666666666666667,
+      "file": "final-hit-3.png",
+      "sha256": "4aa199559d177a42722bce5b5584a09766d196339239f21fb1802901725881ce"
+    },
+    {
+      "name": "hit-4",
+      "t": 2,
+      "file": "final-hit-4.png",
+      "sha256": "81142d81a3dec45bd289a3ed649c98ceab2a0d63135713313c723d817714ac6f"
+    },
+    {
+      "name": "hit-5",
+      "t": 2.6,
+      "file": "final-hit-5.png",
+      "sha256": "78b14500bbc4cfb01a4719029433e8e47137bd2ecf9435967c2c2ce162b71a7b"
+    },
+    {
+      "name": "hit-6",
+      "t": 3.433333333333333,
+      "file": "final-hit-6.png",
+      "sha256": "0c5f8ef60f56f741b78b323de692164e6315fe2135125c197511f1a6daa9bb44"
+    },
+    {
+      "name": "sweep-turn-0",
+      "t": 1.55,
+      "file": "final-sweep-turn-0.png",
+      "sha256": "96f3dd5eb7e0d87ae6dec1419efdddbee66927dd17c7e5d65e010fc19453edde"
+    },
+    {
+      "name": "sweep-turn-1",
+      "t": 1.61,
+      "file": "final-sweep-turn-1.png",
+      "sha256": "bc99ac9a7e1560ab0b42d61d487d30427e2c1559751aa48073fc6831fd2c766b"
+    },
+    {
+      "name": "sweep-turn-2",
+      "t": 1.67,
+      "file": "final-sweep-turn-2.png",
+      "sha256": "2b98655102c34d4e9cab8761b7d5ea60c995ca8243718abd63053409f52bd2fd"
+    },
+    {
+      "name": "sweep-turn-3",
+      "t": 1.73,
+      "file": "final-sweep-turn-3.png",
+      "sha256": "5b3878dc58a7f333340e48b23de1a118fd6f853bcfa16a32cce417e938e9d94c"
+    },
+    {
+      "name": "sweep-turn-4",
+      "t": 1.79,
+      "file": "final-sweep-turn-4.png",
+      "sha256": "7c66b5fedc6a452570b17c8226d5efad65e619d02cd4f831e09791eb89b2b01b"
+    },
+    {
+      "name": "sweep-turn-5",
+      "t": 1.85,
+      "file": "final-sweep-turn-5.png",
+      "sha256": "1f8d2008082df30f1c4935a19adb2f1f7c926a9831370db61133e99450e415ce"
+    },
+    {
+      "name": "sweep-turn-6",
+      "t": 1.9100000000000001,
+      "file": "final-sweep-turn-6.png",
+      "sha256": "47c51c35d5820ec41d5974cd1cde21043f7471a2ff62d368035f1260afecd8e8"
+    },
+    {
+      "name": "sweep-turn-7",
+      "t": 1.97,
+      "file": "final-sweep-turn-7.png",
+      "sha256": "81142d81a3dec45bd289a3ed649c98ceab2a0d63135713313c723d817714ac6f"
+    },
+    {
+      "name": "sweep-turn-8",
+      "t": 2.0300000000000002,
+      "file": "final-sweep-turn-8.png",
+      "sha256": "e355989920973c4bf4e1e6a865286e6a7b54eb0987abb613990ae5e5f5630f31"
+    },
+    {
+      "name": "sweep-turn-9",
+      "t": 2.09,
+      "file": "final-sweep-turn-9.png",
+      "sha256": "97d3129970b95e47a19989cfe757a948f665b62194ec164b3e89f23542ba9f69"
+    },
+    {
+      "name": "sweep-turn-10",
+      "t": 2.15,
+      "file": "final-sweep-turn-10.png",
+      "sha256": "f20b1baacf5183c1094bd391e7310fde06559fce7e815e75ebddddeff3f063a6"
+    },
+    {
+      "name": "sweep-turn-11",
+      "t": 2.21,
+      "file": "final-sweep-turn-11.png",
+      "sha256": "cff4d6fa2dbb90fc68777aca733a91ad655bbd7abf072dc1a9b94711284422a2"
+    },
+    {
+      "name": "crouch-slam-0",
+      "t": 2.55,
+      "file": "final-crouch-slam-0.png",
+      "sha256": "d5bd42b471571bf6543863a4b072432743c6cea6454786ce4759bb4c172be1ac"
+    },
+    {
+      "name": "crouch-slam-1",
+      "t": 2.61,
+      "file": "final-crouch-slam-1.png",
+      "sha256": "e49e3096def8fdbdab2229c8698d5dc01b6d245fb56b5e0e7bbe98a736a59aa5"
+    },
+    {
+      "name": "crouch-slam-2",
+      "t": 2.67,
+      "file": "final-crouch-slam-2.png",
+      "sha256": "3f18714d2eb6998bd8038793784804af30bd622aa26b2f0e49e04018f87ad0fc"
+    },
+    {
+      "name": "crouch-slam-3",
+      "t": 2.73,
+      "file": "final-crouch-slam-3.png",
+      "sha256": "304dca3a674ef55a3e83746f79950e6a17243d71fff6fae73106c0cfbc426f8d"
+    },
+    {
+      "name": "crouch-slam-4",
+      "t": 2.79,
+      "file": "final-crouch-slam-4.png",
+      "sha256": "40052a4e39dacd9008e62f136e7feeae40d5c327efefd88ad82c949650b8c76a"
+    },
+    {
+      "name": "crouch-slam-5",
+      "t": 2.8499999999999996,
+      "file": "final-crouch-slam-5.png",
+      "sha256": "918cb654cecd78ae234acd647f420aadf7d694f20cd21b48e594b43be6a931f5"
+    },
+    {
+      "name": "crouch-slam-6",
+      "t": 2.9099999999999997,
+      "file": "final-crouch-slam-6.png",
+      "sha256": "a9b4036572189c6bea604825f9f66f23614b9a0a7bd64a5b65aec8f80a43fb69"
+    },
+    {
+      "name": "crouch-slam-7",
+      "t": 2.9699999999999998,
+      "file": "final-crouch-slam-7.png",
+      "sha256": "004c94668f976ee06af7030343f9046e3ce1d0fbf568a2a183b93565462260b5"
+    },
+    {
+      "name": "crouch-slam-8",
+      "t": 3.03,
+      "file": "final-crouch-slam-8.png",
+      "sha256": "bd14e9af602d7070045370874b574956dfbe7604c1a5b726f327e87ef5b633ce"
+    },
+    {
+      "name": "crouch-slam-9",
+      "t": 3.09,
+      "file": "final-crouch-slam-9.png",
+      "sha256": "86624a030da5d145b899af9dcc7dc94f6968c383ef6f712f8c8455c3ef2580c1"
+    },
+    {
+      "name": "crouch-slam-10",
+      "t": 3.15,
+      "file": "final-crouch-slam-10.png",
+      "sha256": "0b08640599f144fb9fcf4090e36ca7ed3865751ac35af5e3505f13aa401723cd"
+    },
+    {
+      "name": "crouch-slam-11",
+      "t": 3.21,
+      "file": "final-crouch-slam-11.png",
+      "sha256": "00b9b41d440c25a77ef4a629ef6628564b79e1a90709c24c87e6198db2c0b5ca"
+    },
+    {
+      "name": "crouch-slam-12",
+      "t": 3.2699999999999996,
+      "file": "final-crouch-slam-12.png",
+      "sha256": "b97243062b0462f5e28057e4c4810872334c68fbfe312c24592b942e6c3ff915"
+    },
+    {
+      "name": "crouch-slam-13",
+      "t": 3.33,
+      "file": "final-crouch-slam-13.png",
+      "sha256": "41ea62ce22b236066323272bfce7e48379efc05ece5a8abb16a270b54e8e6546"
+    },
+    {
+      "name": "crouch-slam-14",
+      "t": 3.3899999999999997,
+      "file": "final-crouch-slam-14.png",
+      "sha256": "8a8b8c3b3e55072e7fa0a5ffb09ae4ab6f8ec4abd2ca5f3612443d70e81b0eba"
+    },
+    {
+      "name": "crouch-slam-15",
+      "t": 3.4499999999999997,
+      "file": "final-crouch-slam-15.png",
+      "sha256": "4be55a8ad23b1ea26edc4b131b5dd40c774ae232d6718e82f3a979ee37d9ac17"
+    },
+    {
+      "name": "crouch-slam-16",
+      "t": 3.51,
+      "file": "final-crouch-slam-16.png",
+      "sha256": "ef9edc2462799a141d330eb126885419835cef9a8dca7852a0bb55cb3108e731"
+    },
+    {
+      "name": "slow",
+      "t": 11.977777777777778,
+      "file": "final-slow.png",
+      "sha256": "9db7608c6145bf3f5d862400c0f7cac7592e3ac51fd897f2c28f8baecc22423c"
+    },
+    {
+      "name": "last-round",
+      "t": 18.645000000000003,
+      "file": "final-last-round.png",
+      "sha256": "86a7619d5b7e7df44144564854a241cc270666ce701d36d98084d26715f10cc7"
+    }
+  ]
+}

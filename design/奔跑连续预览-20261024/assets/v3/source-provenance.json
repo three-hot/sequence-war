@@ -1,0 +1,12 @@
+{
+  "task": "RUN-TACHI-ART-01",
+  "revision": "v3",
+  "tool": "built-in image_gen",
+  "reference": "../source-clean.png",
+  "generatedOriginal": "C:/Users/Administrator/.codex/generated_images/01a16d12-3fef-7e62-9148-0defb06c9ee3/exec-718f1769-15b2-4328-b4b7-317e25863db9.png",
+  "promptFile": "prompt.txt",
+  "strategy": "Single 4x2 sheet local leg highlight/shadow and overlap edit. Fixed black cloth and original kneecap/ankle-plate boundaries. No per-frame regeneration or compositing.",
+  "packing": "scale1, source fixed slot origins, common translation(34,46); whole character component ownership preserves crossing sword tips; no body splitting or individual bbox fitting",
+  "validation": "Art actually viewed source and final contact sheet; 8 full characters, two arms/two legs and sword tips intact; 0 frame-border pixels alpha>8. Dynamic/QA and root acceptance pending.",
+  "residual": "The two-sided leg identity is conveyed by consistent light/shadow and overlap. Generated edit is not pixel-exact to input. Source retains slight per-phase head/hip variation from original layout."
+}

@@ -1,0 +1,197 @@
+{
+  "method": "manual approximate guard/tip coordinates on source sheets; Euclidean chord as conservative approximation to slightly curved blade centerline; body-height normalization; points uncertain about3px and body-height about5px; not a precision1.5x guarantee",
+  "frames": [
+    {
+      "frame": 1,
+      "approvedGuard": [
+        131,
+        339
+      ],
+      "approvedTip": [
+        22,
+        398
+      ],
+      "approvedBodyHeight": 330,
+      "finalSourceGuard": [
+        184,
+        274
+      ],
+      "finalSourceTip": [
+        20,
+        366
+      ],
+      "finalBodyHeight": 350,
+      "approvedChordPx": 123.9,
+      "finalChordPx": 188,
+      "bodyNormalizedRatio": 1.43
+    },
+    {
+      "frame": 2,
+      "approvedGuard": [
+        522,
+        342
+      ],
+      "approvedTip": [
+        413,
+        400
+      ],
+      "approvedBodyHeight": 330,
+      "finalSourceGuard": [
+        618,
+        283
+      ],
+      "finalSourceTip": [
+        450,
+        378
+      ],
+      "finalBodyHeight": 347,
+      "approvedChordPx": 123.5,
+      "finalChordPx": 193,
+      "bodyNormalizedRatio": 1.49
+    },
+    {
+      "frame": 3,
+      "approvedGuard": [
+        900,
+        335
+      ],
+      "approvedTip": [
+        785,
+        395
+      ],
+      "approvedBodyHeight": 333,
+      "finalSourceGuard": [
+        1041,
+        277
+      ],
+      "finalSourceTip": [
+        877,
+        372
+      ],
+      "finalBodyHeight": 363,
+      "approvedChordPx": 129.7,
+      "finalChordPx": 189.5,
+      "bodyNormalizedRatio": 1.34
+    },
+    {
+      "frame": 4,
+      "approvedGuard": [
+        1280,
+        330
+      ],
+      "approvedTip": [
+        1168,
+        391
+      ],
+      "approvedBodyHeight": 317,
+      "finalSourceGuard": [
+        1494,
+        274
+      ],
+      "finalSourceTip": [
+        1328,
+        370
+      ],
+      "finalBodyHeight": 334,
+      "approvedChordPx": 127.5,
+      "finalChordPx": 191.8,
+      "bodyNormalizedRatio": 1.43
+    },
+    {
+      "frame": 5,
+      "approvedGuard": [
+        132,
+        744
+      ],
+      "approvedTip": [
+        24,
+        803
+      ],
+      "approvedBodyHeight": 331,
+      "finalSourceGuard": [
+        164,
+        688
+      ],
+      "finalSourceTip": [
+        17,
+        818
+      ],
+      "finalBodyHeight": 363,
+      "approvedChordPx": 123.1,
+      "finalChordPx": 196.2,
+      "bodyNormalizedRatio": 1.45
+    },
+    {
+      "frame": 6,
+      "approvedGuard": [
+        524,
+        748
+      ],
+      "approvedTip": [
+        413,
+        806
+      ],
+      "approvedBodyHeight": 333,
+      "finalSourceGuard": [
+        618,
+        689
+      ],
+      "finalSourceTip": [
+        449,
+        778
+      ],
+      "finalBodyHeight": 359,
+      "approvedChordPx": 125.2,
+      "finalChordPx": 191,
+      "bodyNormalizedRatio": 1.41
+    },
+    {
+      "frame": 7,
+      "approvedGuard": [
+        900,
+        748
+      ],
+      "approvedTip": [
+        792,
+        806
+      ],
+      "approvedBodyHeight": 332,
+      "finalSourceGuard": [
+        1044,
+        689
+      ],
+      "finalSourceTip": [
+        877,
+        784
+      ],
+      "finalBodyHeight": 363,
+      "approvedChordPx": 122.6,
+      "finalChordPx": 192.1,
+      "bodyNormalizedRatio": 1.43
+    },
+    {
+      "frame": 8,
+      "approvedGuard": [
+        1275,
+        744
+      ],
+      "approvedTip": [
+        1167,
+        796
+      ],
+      "approvedBodyHeight": 313,
+      "finalSourceGuard": [
+        1497,
+        687
+      ],
+      "finalSourceTip": [
+        1328,
+        777
+      ],
+      "finalBodyHeight": 333,
+      "approvedChordPx": 119.9,
+      "finalChordPx": 191.5,
+      "bodyNormalizedRatio": 1.5
+    }
+  ]
+}

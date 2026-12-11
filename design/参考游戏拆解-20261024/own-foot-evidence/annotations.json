@@ -1,0 +1,208 @@
+{
+  "task": "FOOT-AUDIT-20261024",
+  "sourceVideoSha256": "a039feb7f6d78856a91ec2a17e472859224f80cf75bf1dcecf88052309e32530",
+  "readOnlyAudit": true,
+  "frames": [
+    {
+      "frame": "f000.png",
+      "timeSeconds": 0,
+      "sourceSha256": "4578ff12dbc61179a8004dfd13f3afcedae6366fd8a28457c710118f4956f530",
+      "crop": {
+        "x": 470,
+        "y": 470,
+        "w": 220,
+        "h": 130
+      },
+      "observed": "基准站姿：靴与胫骨已是两套变换",
+      "derivedRig": {
+        "kneeR": {
+          "x": 46.43682269875153,
+          "y": 34.55044129184007
+        },
+        "ankleR": {
+          "x": 33,
+          "y": 92
+        },
+        "shinRScreenAngleDegrees": 103.16421478496716,
+        "yawRadians": 0,
+        "bootRotationArgument": 0
+      },
+      "annotationNote": "框选为真实帧人工视觉关注区域；角度为对应时刻原骨架坐标推算，不把推算当作像素测量。"
+    },
+    {
+      "frame": "f059.png",
+      "timeSeconds": 1.9666666666666666,
+      "sourceSha256": "0e729894868b9f1c35b88bde2cfae9679b008304a50a1eb02b94d77eb6999470",
+      "crop": {
+        "x": 470,
+        "y": 470,
+        "w": 220,
+        "h": 130
+      },
+      "observed": "背身躯干，靴仍正面朝向",
+      "derivedRig": {
+        "kneeR": {
+          "x": 54.79911279131187,
+          "y": 37.174835326178325
+        },
+        "ankleR": {
+          "x": 33,
+          "y": 92
+        },
+        "shinRScreenAngleDegrees": 111.68333457040998,
+        "yawRadians": 2.8360842792349077,
+        "bootRotationArgument": 0
+      },
+      "annotationNote": "框选为真实帧人工视觉关注区域；角度为对应时刻原骨架坐标推算，不把推算当作像素测量。"
+    },
+    {
+      "frame": "f071.png",
+      "timeSeconds": 2.3666666666666667,
+      "sourceSha256": "d6f69b8885d35c89614437baa539215472b909bd92b4b0d2ef37e255b12122b8",
+      "crop": {
+        "x": 470,
+        "y": 470,
+        "w": 220,
+        "h": 130
+      },
+      "observed": "沉身：膝向外推，靴上沿与小腿叠接",
+      "derivedRig": {
+        "kneeR": {
+          "x": 67.37053377904249,
+          "y": 44.04516283268498
+        },
+        "ankleR": {
+          "x": 33,
+          "y": 92
+        },
+        "shinRScreenAngleDegrees": 125.63019674959384,
+        "yawRadians": 2.4703685462452207,
+        "bootRotationArgument": 0
+      },
+      "annotationNote": "框选为真实帧人工视觉关注区域；角度为对应时刻原骨架坐标推算，不把推算当作像素测量。"
+    },
+    {
+      "frame": "f079.png",
+      "timeSeconds": 2.6333333333333333,
+      "sourceSha256": "e49e3096def8fdbdab2229c8698d5dc01b6d245fb56b5e0e7bbe98a736a59aa5",
+      "crop": {
+        "x": 470,
+        "y": 470,
+        "w": 220,
+        "h": 130
+      },
+      "observed": "伸腿换重心，右踝接缝仍错轴",
+      "derivedRig": {
+        "kneeR": {
+          "x": 66.4068728361703,
+          "y": 43.3689312547221
+        },
+        "ankleR": {
+          "x": 33,
+          "y": 92
+        },
+        "shinRScreenAngleDegrees": 124.4869269856125,
+        "yawRadians": 0.9331837004065296,
+        "bootRotationArgument": 0
+      },
+      "annotationNote": "框选为真实帧人工视觉关注区域；角度为对应时刻原骨架坐标推算，不把推算当作像素测量。"
+    },
+    {
+      "frame": "f103.png",
+      "timeSeconds": 3.433333333333333,
+      "sourceSha256": "0c5f8ef60f56f741b78b323de692164e6315fe2135125c197511f1a6daa9bb44",
+      "crop": {
+        "x": 470,
+        "y": 470,
+        "w": 220,
+        "h": 130
+      },
+      "observed": "右胫骨近横向，靴仍水平：踝折角最明显",
+      "derivedRig": {
+        "kneeR": {
+          "x": 84.42012302851671,
+          "y": 63.06954981801693
+        },
+        "ankleR": {
+          "x": 33,
+          "y": 92
+        },
+        "shinRScreenAngleDegrees": 150.63663399706812,
+        "yawRadians": 0,
+        "bootRotationArgument": 0
+      },
+      "annotationNote": "框选为真实帧人工视觉关注区域；角度为对应时刻原骨架坐标推算，不把推算当作像素测量。"
+    }
+  ],
+  "causes": [
+    {
+      "id": 1,
+      "summary": "小腿旋转但靴子永远以angle=0独立绘制，回身也无脚的朝向与透视状态。",
+      "code": [
+        "scene.js:48",
+        "scene.js:49",
+        "scene.js:58",
+        "scene.js:61",
+        "scene.js:63"
+      ],
+      "frames": [
+        "f059.png",
+        "f103.png"
+      ]
+    },
+    {
+      "id": 2,
+      "summary": "硬裁靴上沿与骨架踝点不是同一个socket；左右裁片非等比例缩放并重用已含踝袖的小腿末端，产生错位/叠壳。",
+      "code": [
+        "configure.cjs:1",
+        "rig-config.json:shinR/bootR/shinL/bootL",
+        "scene.js:59",
+        "scene.js:61",
+        "scene.js:63"
+      ],
+      "rightBootSourceAnkle": [
+        60,
+        18
+      ],
+      "rightBootMappedAnkleRelativeFoot": [
+        -7.666666666666666,
+        -22.387096774193548
+      ],
+      "rightSkeletonAnkleRelativeFoot": [
+        -6,
+        -15
+      ],
+      "leftBootSourceAnkle": [
+        63,
+        19
+      ],
+      "leftBootMappedAnkleRelativeFoot": [
+        -3.559602649006621,
+        -21.593023255813954
+      ],
+      "leftSkeletonAnkleRelativeFoot": [
+        -4,
+        -15
+      ]
+    },
+    {
+      "id": 3,
+      "summary": "膝只按固定IK弯曲符号求解，无解剖屈膝平面、踝活动范围和转向关联；深蹲时右膝推到足外，维持骨长仍可得到违和折腿。",
+      "code": [
+        "scene.js:44",
+        "scene.js:48",
+        "scene.js:50"
+      ],
+      "frames": [
+        "f071.png",
+        "f103.png"
+      ]
+    }
+  ],
+  "minimalRedo": [
+    "先用同源部件明确髋/膝/踝/鞋底四个真实socket，单一等比变换恢复，取消凭foot-15与底部居中猜踝位；重新验源踝片重叠。",
+    "脚作为踝子层具有朝向、脚尖和脚跟接触状态；支撑时约束鞋底，转身有对应侧/背部件或可验证的足部透视，禁止全程angle=0。",
+    "从足底接触和屈膝方向反推骨盆/膝，限制膝朝向与踝夹角；先验证站→蹲→起及小转身的脚部连续近景，再恢复六刀。"
+  ],
+  "notPerformed": "未改视频、原码、素材或组记忆；未重渲；未研究外部参考（由root负责）。"
+}

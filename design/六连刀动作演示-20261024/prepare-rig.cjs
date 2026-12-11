@@ -1,0 +1,5 @@
+﻿const fs=require('fs'),path=require('path');const {createCanvas,loadImage}=require('../../_tools/node_modules/@napi-rs/canvas');
+(async()=>{const im=await loadImage(path.join(__dirname,'assets/rig-parts.png'));const c=createCanvas(im.width,im.height),ctx=c.getContext('2d');ctx.drawImage(im,0,0);const d=ctx.getImageData(0,0,im.width,im.height).data,W=im.width,H=im.height,seen=new Uint8Array(W*H),comps=[];
+for(let p=0;p<W*H;p++){if(seen[p]||d[p*4+3]<25)continue;let q=[p],n=0,x0=W,y0=H,x1=0,y1=0;seen[p]=1;for(let j=0;j<q.length;j++){const v=q[j],x=v%W,y=(v/W)|0;n++;x0=Math.min(x0,x);x1=Math.max(x1,x);y0=Math.min(y0,y);y1=Math.max(y1,y);for(const z of [v-1,v+1,v-W,v+W]){if(z>=0&&z<W*H&&!seen[z]&&d[z*4+3]>=25&&Math.abs(z%W-x)<=1){seen[z]=1;q.push(z);}}}if(n>1000)comps.push({x:x0,y:y0,w:x1-x0+1,h:y1-y0+1,n});}
+comps.sort((a,b)=>(Math.floor((a.y+a.h/2)/320)-Math.floor((b.y+b.h/2)/320))||a.x-b.x);console.log(JSON.stringify(comps,null,2));fs.writeFileSync(path.join(__dirname,'components.json'),JSON.stringify(comps,null,2));})();
+

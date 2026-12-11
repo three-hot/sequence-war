@@ -1,0 +1,222 @@
+{
+  "source": {
+    "width": 1774,
+    "height": 887,
+    "path": "C:/Users/Administrator/.codex/generated_images/01a16d12-3fef-7e62-9148-0defb06c9ee3/exec-922bdb40-5e33-4ddf-9b2f-7343ef7d4d45.png"
+  },
+  "groundY": 460,
+  "anchor": {
+    "x": 256,
+    "y": 460
+  },
+  "frames": [
+    {
+      "frame": 1,
+      "file": "frames/run-01.png",
+      "sourceRect": [
+        0,
+        0,
+        443,
+        443
+      ],
+      "translation": [
+        34,
+        46
+      ],
+      "scale": 1,
+      "extraction": "whole connected character; fixed slot origin; nearest-owner alpha",
+      "boundsAlphaGt8": [
+        52,
+        115,
+        457,
+        469
+      ],
+      "transparentPixels": 198139,
+      "partialPixels": 63855,
+      "opaquePixels": 150,
+      "borderPixelsAlphaGt8": 0
+    },
+    {
+      "frame": 2,
+      "file": "frames/run-02.png",
+      "sourceRect": [
+        443,
+        0,
+        441,
+        443
+      ],
+      "translation": [
+        34,
+        46
+      ],
+      "scale": 1,
+      "extraction": "whole connected character; fixed slot origin; nearest-owner alpha",
+      "boundsAlphaGt8": [
+        39,
+        124,
+        446,
+        472
+      ],
+      "transparentPixels": 202468,
+      "partialPixels": 59540,
+      "opaquePixels": 136,
+      "borderPixelsAlphaGt8": 0
+    },
+    {
+      "frame": 3,
+      "file": "frames/run-03.png",
+      "sourceRect": [
+        884,
+        0,
+        444,
+        443
+      ],
+      "translation": [
+        34,
+        46
+      ],
+      "scale": 1,
+      "extraction": "whole connected character; fixed slot origin; nearest-owner alpha",
+      "boundsAlphaGt8": [
+        23,
+        116,
+        447,
+        480
+      ],
+      "transparentPixels": 197109,
+      "partialPixels": 64850,
+      "opaquePixels": 185,
+      "borderPixelsAlphaGt8": 0
+    },
+    {
+      "frame": 4,
+      "file": "frames/run-04.png",
+      "sourceRect": [
+        1328,
+        0,
+        446,
+        443
+      ],
+      "translation": [
+        34,
+        46
+      ],
+      "scale": 1,
+      "extraction": "whole connected character; fixed slot origin; nearest-owner alpha",
+      "boundsAlphaGt8": [
+        29,
+        112,
+        465,
+        447
+      ],
+      "transparentPixels": 199118,
+      "partialPixels": 62800,
+      "opaquePixels": 226,
+      "borderPixelsAlphaGt8": 0
+    },
+    {
+      "frame": 5,
+      "file": "frames/run-05.png",
+      "sourceRect": [
+        0,
+        443,
+        443,
+        444
+      ],
+      "translation": [
+        34,
+        46
+      ],
+      "scale": 1,
+      "extraction": "whole connected character; fixed slot origin; nearest-owner alpha",
+      "boundsAlphaGt8": [
+        48,
+        79,
+        453,
+        443
+      ],
+      "transparentPixels": 195442,
+      "partialPixels": 66542,
+      "opaquePixels": 160,
+      "borderPixelsAlphaGt8": 0
+    },
+    {
+      "frame": 6,
+      "file": "frames/run-06.png",
+      "sourceRect": [
+        443,
+        443,
+        441,
+        444
+      ],
+      "translation": [
+        34,
+        46
+      ],
+      "scale": 1,
+      "extraction": "whole connected character; fixed slot origin; nearest-owner alpha",
+      "boundsAlphaGt8": [
+        38,
+        82,
+        439,
+        441
+      ],
+      "transparentPixels": 201664,
+      "partialPixels": 60329,
+      "opaquePixels": 151,
+      "borderPixelsAlphaGt8": 0
+    },
+    {
+      "frame": 7,
+      "file": "frames/run-07.png",
+      "sourceRect": [
+        884,
+        443,
+        444,
+        444
+      ],
+      "translation": [
+        34,
+        46
+      ],
+      "scale": 1,
+      "extraction": "whole connected character; fixed slot origin; nearest-owner alpha",
+      "boundsAlphaGt8": [
+        24,
+        79,
+        457,
+        442
+      ],
+      "transparentPixels": 193941,
+      "partialPixels": 68049,
+      "opaquePixels": 154,
+      "borderPixelsAlphaGt8": 0
+    },
+    {
+      "frame": 8,
+      "file": "frames/run-08.png",
+      "sourceRect": [
+        1328,
+        443,
+        446,
+        444
+      ],
+      "translation": [
+        34,
+        46
+      ],
+      "scale": 1,
+      "extraction": "whole connected character; fixed slot origin; nearest-owner alpha",
+      "boundsAlphaGt8": [
+        30,
+        79,
+        462,
+        412
+      ],
+      "transparentPixels": 199399,
+      "partialPixels": 62586,
+      "opaquePixels": 159,
+      "borderPixelsAlphaGt8": 0
+    }
+  ]
+}

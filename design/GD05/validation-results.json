@@ -1,0 +1,121 @@
+{
+  "input": "E:\\project\\硅基拍档-output\\研究\\序列战争风格-H5-20261020\\design\\GD05\\角色规则-manifest.json",
+  "checkedAt": "2026-10-21T10:10:10.801Z",
+  "checks": 1268,
+  "errors": [],
+  "warnings": [
+    "Static structure/rank/point reachability and declared numeric/persistence/geometry contract only; actual combat and persistence are not implemented or gameplay tested."
+  ],
+  "builds": [
+    {
+      "id": "W_BUILD_RO",
+      "classId": "W_H01",
+      "cost": 12,
+      "routeSpent": 6,
+      "learnable": true,
+      "slots": [
+        "W_A01",
+        "W_P01",
+        "W_P02",
+        "W_P07"
+      ]
+    },
+    {
+      "id": "W_BUILD_RB",
+      "classId": "W_H03",
+      "cost": 12,
+      "routeSpent": 6,
+      "learnable": true,
+      "slots": [
+        "W_A03",
+        "W_P02",
+        "W_P03",
+        "W_P09"
+      ]
+    },
+    {
+      "id": "W_BUILD_RD",
+      "classId": "W_H02",
+      "cost": 12,
+      "routeSpent": 6,
+      "learnable": true,
+      "slots": [
+        "W_A02",
+        "W_P03",
+        "W_P04",
+        "W_P11"
+      ]
+    },
+    {
+      "id": "M_BUILD_RE",
+      "classId": "M_H01",
+      "cost": 12,
+      "routeSpent": 6,
+      "learnable": true,
+      "slots": [
+        "M_A01",
+        "M_P01",
+        "M_P02",
+        "M_P07"
+      ]
+    },
+    {
+      "id": "M_BUILD_RA",
+      "classId": "M_H02",
+      "cost": 12,
+      "routeSpent": 6,
+      "learnable": true,
+      "slots": [
+        "M_A02",
+        "M_P03",
+        "M_P04",
+        "M_P08"
+      ]
+    },
+    {
+      "id": "M_BUILD_RC",
+      "classId": "M_H03",
+      "cost": 12,
+      "routeSpent": 6,
+      "learnable": true,
+      "slots": [
+        "M_A03",
+        "M_P05",
+        "M_P06",
+        "M_P09"
+      ]
+    }
+  ],
+  "gameplaySimulationRun": false,
+  "balanceProven": false,
+  "implemented": false,
+  "inputSha256": "bbf2c418d3796d00231b4c438b594d2f68eddd2d65a274f6630f061ca590472d",
+  "sourceDocumentSha256": "76914e327b4f323743103f95d5fed620edf9d1611b3e31baa7476255a7f951f4",
+  "manifestVersion": 1,
+  "counts": {
+    "skills": 46,
+    "routes": 6,
+    "classes": 18,
+    "baselineClasses": 12,
+    "reserveClasses": 6,
+    "builds": 6,
+    "trials": 18
+  },
+  "derivedGeometryContract": {
+    "mage": "M_H01/M_H02 each same-root actually hit target gets 0.6S, max3; no new targeting or larger area",
+    "paladin": "one consumed-shield budget split across actual root-hit set; empty set deals zero",
+    "firefield": {
+      "classId": "M_C01",
+      "center": "primary root-active impact point",
+      "radius": 2,
+      "durationSeconds": 2,
+      "tickSeconds": [
+        1,
+        2
+      ],
+      "targetCap": 3,
+      "replacement": "old field disappears without extra tick"
+    }
+  },
+  "passed": true
+}

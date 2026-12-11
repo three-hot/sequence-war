@@ -1,0 +1,242 @@
+{
+  "revision": "run-user-approved-tachi-v1",
+  "manifestSHA256": "b9340c58e7d59bb5720f7136624410a592a8a2a21474f52d8d4ff5b9e859a157",
+  "reference": {
+    "file": "assets/reference-approved.png",
+    "sha256": "2325dd850a23fa6c68fda29cf426cf45c1e52c5d235633ebf716a34b7589255d"
+  },
+  "sourceCleanSHA256": "fe8494b26d415107cdea1654537f4bb2f5cac7c0f3dd45d055fe90a86fc8f54e",
+  "inputFrames": [
+    {
+      "file": "frames/run-01.png",
+      "sha256": "3fcf964b575816936c8bbcbb56dd83bb91183b7849f55823961021aba01bf0b7",
+      "alphaBounds": [
+        52,
+        108,
+        458,
+        463
+      ],
+      "outputBounds": {
+        "left": 395.2,
+        "top": 177.6,
+        "right": 882.4000000000001,
+        "bottom": 603.6
+      }
+    },
+    {
+      "file": "frames/run-02.png",
+      "sha256": "3db01463b47e6a40a389afa6343334e63885ea76efe5ac3bacfb549d0e1dfa7d",
+      "alphaBounds": [
+        39,
+        113,
+        447,
+        462
+      ],
+      "outputBounds": {
+        "left": 379.6,
+        "top": 183.6,
+        "right": 869.2,
+        "bottom": 602.4
+      }
+    },
+    {
+      "file": "frames/run-03.png",
+      "sha256": "c464f448bdd9f99bbbe304f89a334cb390174cf5429be6c374789a9c5e0b4030",
+      "alphaBounds": [
+        23,
+        98,
+        448,
+        463
+      ],
+      "outputBounds": {
+        "left": 360.40000000000003,
+        "top": 165.6,
+        "right": 870.4000000000001,
+        "bottom": 603.6
+      }
+    },
+    {
+      "file": "frames/run-04.png",
+      "sha256": "3d1b93b9d39b9b59a2b7fe66b8013d150b7743556e2e6e2a108d4ca214dd4866",
+      "alphaBounds": [
+        29,
+        112,
+        466,
+        448
+      ],
+      "outputBounds": {
+        "left": 367.6,
+        "top": 182.4,
+        "right": 892,
+        "bottom": 585.6
+      }
+    },
+    {
+      "file": "frames/run-05.png",
+      "sha256": "03f92f9aafb038bce5ccaadf6d71e17beeb6dc3462ae77d3d6744f3cdfc7ba68",
+      "alphaBounds": [
+        48,
+        97,
+        454,
+        462
+      ],
+      "outputBounds": {
+        "left": 390.4,
+        "top": 164.39999999999998,
+        "right": 877.5999999999999,
+        "bottom": 602.4
+      }
+    },
+    {
+      "file": "frames/run-06.png",
+      "sha256": "4806c0ab1fc0e20aa2c25b49d85e5d1b245c6b97fd7786d4001af9cf8737d3fd",
+      "alphaBounds": [
+        38,
+        102,
+        440,
+        462
+      ],
+      "outputBounds": {
+        "left": 378.40000000000003,
+        "top": 170.39999999999998,
+        "right": 860.8,
+        "bottom": 602.4
+      }
+    },
+    {
+      "file": "frames/run-07.png",
+      "sha256": "cefdcfde4a0050647e1307208c0b23b84df7900b10bccc2c22a0169116cf54b8",
+      "alphaBounds": [
+        24,
+        98,
+        458,
+        462
+      ],
+      "outputBounds": {
+        "left": 361.6,
+        "top": 165.6,
+        "right": 882.4000000000001,
+        "bottom": 602.4
+      }
+    },
+    {
+      "file": "frames/run-08.png",
+      "sha256": "fcaafb88f63958fda0af8ae02d7c62ac14774d810c65bb6a003b3c0b360e3731",
+      "alphaBounds": [
+        30,
+        85,
+        463,
+        419
+      ],
+      "outputBounds": {
+        "left": 368.8,
+        "top": 150,
+        "right": 888.4000000000001,
+        "bottom": 550.8
+      }
+    }
+  ],
+  "videoSHA256": "dbfe12de4d55326feb22f7de385b9347e11a4c51e844dd2c4852d8d38258f542",
+  "fullDecode": "PASS",
+  "encoding": {
+    "width": 1280,
+    "height": 720,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "fps": 50,
+    "outputFrames": 512,
+    "durationSeconds": 10.24,
+    "loops": 16,
+    "poseDurationMs": 80,
+    "outputFramesPerPose": 4,
+    "audio": false,
+    "faststart": true
+  },
+  "probe": {
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "mime_codec_string": "avc1.640020",
+        "width": 1280,
+        "height": 720,
+        "coded_width": 1280,
+        "coded_height": 720,
+        "has_b_frames": 2,
+        "pix_fmt": "yuv420p",
+        "level": 32,
+        "color_range": "tv",
+        "color_transfer": "iec61966-2-1",
+        "color_primaries": "bt709",
+        "chroma_location": "left",
+        "field_order": "progressive",
+        "refs": 4,
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "50/1",
+        "avg_frame_rate": "50/1",
+        "time_base": "1/12800",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 131072,
+        "duration": "10.240000",
+        "bit_rate": "1262395",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "512",
+        "nb_read_frames": "512",
+        "extradata_size": 48,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "VideoHandler",
+          "encoder": "Lavc63.1.101 libx264"
+        }
+      }
+    ],
+    "format": {
+      "filename": "E:\\project\\硅基拍档-output\\研究\\序列战争风格-H5-20261020\\design\\奔跑MP4-用户确认帧-20261024\\exports\\细长太刀-奔跑连续演示.mp4",
+      "nb_streams": 1,
+      "nb_programs": 0,
+      "nb_stream_groups": 0,
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "format_long_name": "QuickTime / MOV",
+      "start_time": "0.000000",
+      "duration": "10.240000",
+      "size": "1622866",
+      "bit_rate": "1267864",
+      "probe_score": 100,
+      "tags": {
+        "major_brand": "isom",
+        "minor_version": "512",
+        "compatible_brands": "isomiso2avc1mp41",
+        "encoder": "Lavf63.1.101"
+      }
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "task": "GD04",
+  "evidence": "arithmetic-only-hypothetical-loadouts",
+  "baseAttack": 140,
+  "routeBaselines": [
+    {
+      "route": "进攻",
+      "normalExpectedHit": 117.6,
+      "normalIntervalSeconds": 0.9091,
+      "skillExpectedHit": 411.6,
+      "basicDpsAfterCastLock": 122.892,
+      "skillDps": 51.45,
+      "totalBaselineDps": 174.342,
+      "incomingPostArmorDps": 47.9167,
+      "stationarySecondsWithoutShieldsHealingOrDodge": 20.8696
+    },
+    {
+      "route": "均衡",
+      "normalExpectedHit": 98,
+      "normalIntervalSeconds": 0.9524,
+      "skillExpectedHit": 274.4,
+      "basicDpsAfterCastLock": 97.755,
+      "skillDps": 34.3,
+      "totalBaselineDps": 132.055,
+      "incomingPostArmorDps": 31.25,
+      "stationarySecondsWithoutShieldsHealingOrDodge": 32
+    },
+    {
+      "route": "防御",
+      "normalExpectedHit": 83.3,
+      "normalIntervalSeconds": 1,
+      "skillExpectedHit": 199.92,
+      "basicDpsAfterCastLock": 79.135,
+      "skillDps": 24.99,
+      "totalBaselineDps": 104.125,
+      "incomingPostArmorDps": 22.7273,
+      "stationarySecondsWithoutShieldsHealingOrDodge": 44
+    }
+  ],
+  "conditionalExamples": {
+    "berserker": {
+      "threePaidCastsHpCost": 169.416,
+      "hpAfterPaidCasts": 830.584,
+      "threeExtraSlashesExpectedDamage": 201.6,
+      "scope": "one conditional burst; not permanent DPS or burst uptime"
+    },
+    "paladin": {
+      "consumedShield": 200,
+      "extraRawDamage": 160,
+      "extraDamageAfterTargetArmor": 106.6667,
+      "forgoneOptionalExpiryHealing": 50,
+      "healFromConsumedShield": 0,
+      "scope": "requires existing shield; miss loses shield; extra damage has no extra crit or lifesteal"
+    },
+    "guard": {
+      "extraFollowUpDamage": 42,
+      "shieldAfterTopUp": 80,
+      "shieldWithNoExistingShield": 0,
+      "expiryRefreshed": false,
+      "resourceEventsFromExtraStrike": 0
+    }
+  },
+  "penetrationExamples": [
+    {
+      "armor": 0,
+      "without": 147,
+      "withThirtyPercent": 147,
+      "relativeGain": 0
+    },
+    {
+      "armor": 50,
+      "without": 98,
+      "withThirtyPercent": 108.8889,
+      "relativeGain": 0.1111
+    },
+    {
+      "armor": 200,
+      "without": 49,
+      "withThirtyPercent": 61.25,
+      "relativeGain": 0.25
+    }
+  ],
+  "arithmeticChecks": {
+    "passed": 9,
+    "checks": [
+      "baseline uses shared weapon and strength exactly once",
+      "critical expectation is not a guaranteed critical",
+      "casting consumes normal-attack time",
+      "offense baseline damage exceeds balanced, which exceeds defense",
+      "defense stationary survival exceeds balanced and offense in stated baseline",
+      "penetration has no benefit against zero armor",
+      "one shield cannot both expire-heal and be consumed for damage",
+      "shield top-up neither creates absent shields nor recursively refreshes",
+      "self HP cost bypasses armor and remains a real loss"
+    ]
+  },
+  "gameplaySimulationRun": false,
+  "balanceProven": false
+}

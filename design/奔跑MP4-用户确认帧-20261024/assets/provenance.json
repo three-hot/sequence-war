@@ -1,0 +1,33 @@
+{
+  "task": "RUN-USER-MP4-ART-02",
+  "project": "system-awakening-20261021",
+  "reference": "reference-approved.png",
+  "referenceOriginal": "C:/Users/Administrator/AppData/Local/Temp/codex-clipboard-99365375-c307-4389-9f0c-cc1ea26a9fd8.png",
+  "referenceSHA256": "2325dd850a23fa6c68fda29cf426cf45c1e52c5d235633ebf716a34b7589255d",
+  "tool": "built-in image_gen only; no CLI",
+  "generationChain": [
+    {
+      "prompt": "final-prompt.txt",
+      "resultPreserved": "source-clean-before-weapon-fix.png",
+      "change": "Original approved 4x2 pose sheet; remove annotation/background, thin/lengthen all blades"
+    },
+    {
+      "prompt": "final-weapon-fix-prompt.txt",
+      "resultPreserved": "source-clean-before-05-angle.png",
+      "change": "Weapon-only narrow clean blade edges"
+    },
+    {
+      "prompt": "final-05-angle-prompt.txt",
+      "result": "source-clean.png",
+      "generatedOriginal": "C:/Users/Administrator/.codex/generated_images/01a16d12-3fef-7e62-9148-0defb06c9ee3/exec-922bdb40-5e33-4ddf-9b2f-7343ef7d4d45.png",
+      "change": "Only05 blade slope/length correction; no gait change"
+    }
+  ],
+  "finalPrompt": "ONE tiny local sword-only correction in this EXACT eight-sprite 4x2 sheet. Freeze all characters, faces, scarves, BOTH arms, all original leg poses/colors, all existing geometry. Freeze swords of frames1,2,3,4,6,7,8. ONLY bottom-left character (FRAME5) sword BLADE is too short. Its guard is at approximately x165,y685 in this1774x887 sheet. Keep that guard and hand fixed. Rotate ONLY its slim blade toward a STEEPER down-left angle and extend to a tip at approximately x45,y845, centerline length about200px. Tip should be down near boot-bottom level while remaining left of the legs. It MUST NOT keep pointing to far-left x15,y785, because that is too short. A 200px diagonal from guard(165,685) toward tip(45,845) is the required long blade. Same very thin5-6px silver katana, slightly curved, crisp dark outline, no fragments or shadows. Nothing else in the entire sheet changes! Do not alter/remove hands, feet, clothing, head sizes, or gait. True transparent background, exact existing four-column two-row layout and character scale. ONLY correct frame5 sword's slope/length.",
+  "packing": "Whole complete-character connected-component alpha ownership, shared scale1 and fixed source slot offsets. No body splitting/limb assembling or bbox fitting. Final integer vertical translations by explicit boot/toe contacts; raw-frames preserved.",
+  "revision": "run-user-approved-tachi-v1",
+  "durationMsPerFrame": 80,
+  "groundY": 460,
+  "weaponMeasurement": "Manual guard/tip chords with same-frame body-height normalization; approximately1.34–1.50x source, not precision1.50x. See weapon-measurements.json. Root instructed stop iterations and deliver current complete-pose video.",
+  "status": "Frames frozen, handed to technical lead for MP4; actual MP4 export belongs to technical lead"
+}

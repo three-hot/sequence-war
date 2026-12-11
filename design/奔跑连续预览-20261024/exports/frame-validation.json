@@ -1,0 +1,108 @@
+{
+  "revision": "run-tachi-v3-grounded",
+  "frameCount": 8,
+  "loopMs": 640,
+  "gifFrames": 8,
+  "gifFrameDurationMs": [
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80
+  ],
+  "frames": [
+    {
+      "file": "v3-grounded/frames/run-01.png",
+      "sha256": "2e9307bf9ceba23526969ebc1661e3f7e76e6c6b96c7d22feff43e9ca1de9d62",
+      "alphaBbox": [
+        49,
+        67,
+        486,
+        492
+      ],
+      "touchesEdge": false
+    },
+    {
+      "file": "v3-grounded/frames/run-02.png",
+      "sha256": "504419e27cf9371ac2b93803ef1e4f43f3a2b427e3158f34074196651a9131e0",
+      "alphaBbox": [
+        32,
+        60,
+        496,
+        480
+      ],
+      "touchesEdge": false
+    },
+    {
+      "file": "v3-grounded/frames/run-03.png",
+      "sha256": "31ce31cf6ac2c7a554c86d30350288915fc444c7e75e49241e64afad5a891266",
+      "alphaBbox": [
+        12,
+        62,
+        501,
+        507
+      ],
+      "touchesEdge": false
+    },
+    {
+      "file": "v3-grounded/frames/run-04.png",
+      "sha256": "b3650c8ffa33b4b330a5b71a5d580e6c52e25ab4bec6454fdcd6fcb1e4ccce6f",
+      "alphaBbox": [
+        9,
+        66,
+        467,
+        507
+      ],
+      "touchesEdge": false
+    },
+    {
+      "file": "v3-grounded/frames/run-05.png",
+      "sha256": "071cac8ee60203c350c3646ed796fa4391da48ab763b16a8641549331221e490",
+      "alphaBbox": [
+        46,
+        39,
+        483,
+        477
+      ],
+      "touchesEdge": false
+    },
+    {
+      "file": "v3-grounded/frames/run-06.png",
+      "sha256": "d3a05a34a0c8d9e374b5e6e724d09f5c9d4cdfff47e277c8726365db28ed6fc7",
+      "alphaBbox": [
+        37,
+        45,
+        488,
+        467
+      ],
+      "touchesEdge": false
+    },
+    {
+      "file": "v3-grounded/frames/run-07.png",
+      "sha256": "0b06e429cb1145c152369851810e342ad14c312829049ac0ed47de896069e3d4",
+      "alphaBbox": [
+        19,
+        13,
+        472,
+        465
+      ],
+      "touchesEdge": false
+    },
+    {
+      "file": "v3-grounded/frames/run-08.png",
+      "sha256": "32fa9a2333259a2a08613c4116e39107e6af0aaa9154b89b56d94a59637026fd",
+      "alphaBbox": [
+        11,
+        28,
+        466,
+        452
+      ],
+      "touchesEdge": false
+    }
+  ],
+  "anyEdgeContact": false,
+  "limitations": "Bounds prove canvas containment, not anatomy completeness or motion quality. Full sprites composited unchanged; GIF palette quantization affects colors."
+}

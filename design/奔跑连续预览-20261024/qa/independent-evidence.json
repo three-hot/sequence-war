@@ -1,0 +1,161 @@
+{
+  "task": "RUN-TACHI-QA-01",
+  "reviewer": "player-experience",
+  "date": "2026-10-24T08:48:45.823Z",
+  "frames": [
+    {
+      "file": "frames/run-01.png",
+      "width": 512,
+      "height": 512,
+      "durationMs": 80,
+      "sha256": "cdb4f897fe08ebad1a9a7ae0a4f620c4df41939fd5f225629fe7cfa81a922e38",
+      "alphaGt8BoundsInclusive": [
+        51,
+        66,
+        459,
+        453
+      ],
+      "edgePixelsAlphaGt8": 0
+    },
+    {
+      "file": "frames/run-02.png",
+      "width": 512,
+      "height": 512,
+      "durationMs": 80,
+      "sha256": "cf5f18df2d2de8fc9e1e0b141a997700299cfae687fafbf65a68d1d750690b05",
+      "alphaGt8BoundsInclusive": [
+        43,
+        66,
+        440,
+        458
+      ],
+      "edgePixelsAlphaGt8": 0
+    },
+    {
+      "file": "frames/run-03.png",
+      "width": 512,
+      "height": 512,
+      "durationMs": 80,
+      "sha256": "dd0d699920d4e49a372ead27e944f8afe07a5bceb226703094f2b837555e0794",
+      "alphaGt8BoundsInclusive": [
+        36,
+        65,
+        445,
+        458
+      ],
+      "edgePixelsAlphaGt8": 0
+    },
+    {
+      "file": "frames/run-04.png",
+      "width": 512,
+      "height": 512,
+      "durationMs": 80,
+      "sha256": "25283070a3db6a526303c24bfea82712ec7444dc803544ca8a668c0ffcdd47a1",
+      "alphaGt8BoundsInclusive": [
+        40,
+        65,
+        463,
+        433
+      ],
+      "edgePixelsAlphaGt8": 0
+    },
+    {
+      "file": "frames/run-05.png",
+      "width": 512,
+      "height": 512,
+      "durationMs": 80,
+      "sha256": "21ac9e4d627bc83e75a43e0c63379f1062175664363a8153ea7e423c7a6f0c54",
+      "alphaGt8BoundsInclusive": [
+        48,
+        54,
+        461,
+        453
+      ],
+      "edgePixelsAlphaGt8": 0
+    },
+    {
+      "file": "frames/run-06.png",
+      "width": 512,
+      "height": 512,
+      "durationMs": 80,
+      "sha256": "708bfdf86b7f7437d62818c66f4035ca6618f63865bc357b005922c3e44f3db4",
+      "alphaGt8BoundsInclusive": [
+        49,
+        54,
+        449,
+        453
+      ],
+      "edgePixelsAlphaGt8": 0
+    },
+    {
+      "file": "frames/run-07.png",
+      "width": 512,
+      "height": 512,
+      "durationMs": 80,
+      "sha256": "baaea6a65d6eb700448db1c34aff941192648747c1b710d2b6b081f05a9c81a8",
+      "alphaGt8BoundsInclusive": [
+        37,
+        54,
+        460,
+        453
+      ],
+      "edgePixelsAlphaGt8": 0
+    },
+    {
+      "file": "frames/run-08.png",
+      "width": 512,
+      "height": 512,
+      "durationMs": 80,
+      "sha256": "8ee6ff469504ddf670cc141d3f657c1f8ccfbaccd84a3ddf76673a7529a0bf87",
+      "alphaGt8BoundsInclusive": [
+        34,
+        55,
+        460,
+        442
+      ],
+      "edgePixelsAlphaGt8": 0
+    }
+  ],
+  "sourceHashes": [
+    {
+      "file": "preview.js",
+      "sha256": "a68407bf6fdbc39252139517d1c5ee30fdd1e2b5d4695b108223ca52ae7bb705"
+    },
+    {
+      "file": "style.css",
+      "sha256": "6f216b07928a2b3312708b4203cf923477f9020ef5782ddf20bf413db5c98a21"
+    },
+    {
+      "file": "index.html",
+      "sha256": "97a782f1164f9a6ae8ad588c816d98d760bda70dfacc6b06387f7c232e39a7b5"
+    },
+    {
+      "file": "assets/run.json",
+      "sha256": "f4987dbe260b37e46efbce09e37c1707fd868a491a87d9e27f01174924ae4de3"
+    },
+    {
+      "file": "assets/source-clean.png",
+      "sha256": "8066f5467140a04473266ae174ad6e44aff6a3bcfc2ffdf87428008d043c982e"
+    }
+  ],
+  "technicalRecord": {
+    "file": "exports/browser-validation.json",
+    "sha256": "b703fbe4fc184639e4d02126b8cfa34b3ba64114b7c077811bb49c97cf15b475",
+    "producer": "tachi_run_preview",
+    "independentlyInspected": true,
+    "executedByReviewer": false,
+    "loops": 10,
+    "historyCount": 81,
+    "historyIsSequential": true,
+    "boundaryCount": 10,
+    "halfSpeed": {
+      "wallWaitMs": 1350,
+      "animationAdvanceMs": 684.0499999999975,
+      "start": 6623.5,
+      "end": 7307.549999999997
+    },
+    "pauseStable": true,
+    "step8to1": true
+  },
+  "limitations": "Pixel bounds prove containment only. Screenshot/static sequence review is not uninterrupted video observation or real player testing."
+}

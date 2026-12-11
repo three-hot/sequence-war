@@ -1,0 +1,2482 @@
+{
+  "schemaVersion": 1,
+  "project": "system-awakening-20261021",
+  "task": "GD05",
+  "status": "expert-baseline-review-draft-not-implemented-not-balanced",
+  "skills": [
+    {
+      "id": "W_G00",
+      "name": "力量基础",
+      "baseClass": "warrior",
+      "type": "common",
+      "maxRank": 2,
+      "freeRank": 0,
+      "pointCost": 1,
+      "routes": [
+        "W_RO",
+        "W_RB",
+        "W_RD"
+      ],
+      "prerequisites": [],
+      "immutableMinRank": 2,
+      "effect": "每级力量+2，常驻"
+    },
+    {
+      "id": "M_G00",
+      "name": "灵知基础",
+      "baseClass": "mage",
+      "type": "common",
+      "maxRank": 2,
+      "freeRank": 0,
+      "pointCost": 1,
+      "routes": [
+        "M_RE",
+        "M_RA",
+        "M_RC"
+      ],
+      "prerequisites": [],
+      "immutableMinRank": 2,
+      "effect": "每级智力+2，常驻"
+    },
+    {
+      "id": "W_A00",
+      "name": "初学横斩",
+      "baseClass": "warrior",
+      "type": "active",
+      "maxRank": 3,
+      "freeRank": 1,
+      "pointCost": 1,
+      "routes": [
+        "W_RO",
+        "W_RB",
+        "W_RD"
+      ],
+      "prerequisites": [],
+      "effect": "扇形近斩",
+      "rankDamageScale": [
+        1,
+        1.15,
+        1.3
+      ],
+      "baseDamageMultiplier": 2,
+      "manaCost": 0,
+      "cooldownSeconds": 8,
+      "actionLockSeconds": 0.4,
+      "targetCap": 3,
+      "geometry": {
+        "units": "meters",
+        "shape": "cone",
+        "reach": 2.2,
+        "angleDegrees": 100
+      }
+    },
+    {
+      "id": "W_A01",
+      "name": "裂地挥击",
+      "baseClass": "warrior",
+      "type": "active",
+      "maxRank": 3,
+      "freeRank": 1,
+      "pointCost": 1,
+      "routes": [
+        "W_RO"
+      ],
+      "prerequisites": [
+        {
+          "id": "W_G00",
+          "rank": 2
+        }
+      ],
+      "effect": "大扇形斩击",
+      "rankDamageScale": [
+        1,
+        1.15,
+        1.3
+      ],
+      "baseDamageMultiplier": 3,
+      "manaCost": 0,
+      "cooldownSeconds": 8,
+      "actionLockSeconds": 0.4,
+      "targetCap": 3,
+      "geometry": {
+        "units": "meters",
+        "shape": "cone",
+        "reach": 3,
+        "angleDegrees": 120
+      }
+    },
+    {
+      "id": "W_A02",
+      "name": "誓光震击",
+      "baseClass": "warrior",
+      "type": "active",
+      "maxRank": 3,
+      "freeRank": 1,
+      "pointCost": 1,
+      "routes": [
+        "W_RD"
+      ],
+      "prerequisites": [
+        {
+          "id": "W_G00",
+          "rank": 2
+        }
+      ],
+      "effect": "命中获得0.2S基础盾",
+      "rankDamageScale": [
+        1,
+        1.15,
+        1.3
+      ],
+      "baseDamageMultiplier": 2.2,
+      "manaCost": 0,
+      "cooldownSeconds": 8,
+      "actionLockSeconds": 0.4,
+      "targetCap": 3,
+      "geometry": {
+        "units": "meters",
+        "shape": "playerCircle",
+        "radius": 2.5
+      }
+    },
+    {
+      "id": "W_A03",
+      "name": "回锋突扫",
+      "baseClass": "warrior",
+      "type": "active",
+      "maxRank": 3,
+      "freeRank": 1,
+      "pointCost": 1,
+      "routes": [
+        "W_RB"
+      ],
+      "prerequisites": [
+        {
+          "id": "W_G00",
+          "rank": 2
+        }
+      ],
+      "effect": "短位移扫击，不无敌",
+      "rankDamageScale": [
+        1,
+        1.15,
+        1.3
+      ],
+      "baseDamageMultiplier": 2.5,
+      "manaCost": 0,
+      "cooldownSeconds": 8,
+      "actionLockSeconds": 0.4,
+      "targetCap": 3,
+      "geometry": {
+        "units": "meters",
+        "shape": "sweptRectangle",
+        "dashDistance": 2,
+        "width": 2,
+        "reach": 4
+      }
+    },
+    {
+      "id": "W_A04",
+      "name": "落岳断击",
+      "baseClass": "warrior",
+      "type": "active",
+      "maxRank": 3,
+      "freeRank": 0,
+      "pointCost": 1,
+      "routes": [
+        "W_RO",
+        "W_RB",
+        "W_RD"
+      ],
+      "prerequisites": [
+        {
+          "id": "W_G00",
+          "rank": 2
+        }
+      ],
+      "effect": "蓄力砸地，动作0.7秒",
+      "rankDamageScale": [
+        1,
+        1.15,
+        1.3
+      ],
+      "baseDamageMultiplier": 3.5,
+      "manaCost": 0,
+      "cooldownSeconds": 8,
+      "actionLockSeconds": 0.7,
+      "targetCap": 3,
+      "geometry": {
+        "units": "meters",
+        "shape": "playerCircleAtCommit",
+        "radius": 3
+      }
+    },
+    {
+      "id": "W_A05",
+      "name": "穿阵直刺",
+      "baseClass": "warrior",
+      "type": "active",
+      "maxRank": 3,
+      "freeRank": 0,
+      "pointCost": 1,
+      "routes": [
+        "W_RO",
+        "W_RB",
+        "W_RD"
+      ],
+      "prerequisites": [
+        {
+          "id": "W_G00",
+          "rank": 2
+        }
+      ],
+      "effect": "窄直线贯穿",
+      "rankDamageScale": [
+        1,
+        1.15,
+        1.3
+      ],
+      "baseDamageMultiplier": 2.8,
+      "manaCost": 0,
+      "cooldownSeconds": 8,
+      "actionLockSeconds": 0.4,
+      "targetCap": 3,
+      "geometry": {
+        "units": "meters",
+        "shape": "line",
+        "length": 4.5,
+        "width": 1.2
+      }
+    },
+    {
+      "id": "M_A00",
+      "name": "琥珀星弹",
+      "baseClass": "mage",
+      "type": "active",
+      "maxRank": 3,
+      "freeRank": 1,
+      "pointCost": 1,
+      "routes": [
+        "M_RE",
+        "M_RA",
+        "M_RC"
+      ],
+      "prerequisites": [],
+      "effect": "单体法弹",
+      "rankDamageScale": [
+        1,
+        1.15,
+        1.3
+      ],
+      "baseDamageMultiplier": 2,
+      "manaCost": 20,
+      "cooldownSeconds": 8,
+      "actionLockSeconds": 0.4,
+      "targetCap": 1,
+      "geometry": {
+        "units": "meters",
+        "shape": "singleProjectile",
+        "castRange": 7
+      }
+    },
+    {
+      "id": "M_A01",
+      "name": "炎环跃爆",
+      "baseClass": "mage",
+      "type": "active",
+      "maxRank": 3,
+      "freeRank": 1,
+      "pointCost": 1,
+      "routes": [
+        "M_RE"
+      ],
+      "prerequisites": [
+        {
+          "id": "M_G00",
+          "rank": 2
+        }
+      ],
+      "effect": "近目标圆形爆发",
+      "rankDamageScale": [
+        1,
+        1.15,
+        1.3
+      ],
+      "baseDamageMultiplier": 3,
+      "manaCost": 30,
+      "cooldownSeconds": 8,
+      "actionLockSeconds": 0.4,
+      "targetCap": 3,
+      "geometry": {
+        "units": "meters",
+        "shape": "targetCircleAtCommit",
+        "castRange": 7,
+        "radius": 2.5
+      }
+    },
+    {
+      "id": "M_A02",
+      "name": "流光穿梭",
+      "baseClass": "mage",
+      "type": "active",
+      "maxRank": 3,
+      "freeRank": 1,
+      "pointCost": 1,
+      "routes": [
+        "M_RA"
+      ],
+      "prerequisites": [
+        {
+          "id": "M_G00",
+          "rank": 2
+        }
+      ],
+      "effect": "直线法束",
+      "rankDamageScale": [
+        1,
+        1.15,
+        1.3
+      ],
+      "baseDamageMultiplier": 2.2,
+      "manaCost": 22,
+      "cooldownSeconds": 8,
+      "actionLockSeconds": 0.4,
+      "targetCap": 3,
+      "geometry": {
+        "units": "meters",
+        "shape": "line",
+        "length": 7,
+        "width": 1
+      }
+    },
+    {
+      "id": "M_A03",
+      "name": "缚纹结界",
+      "baseClass": "mage",
+      "type": "active",
+      "maxRank": 3,
+      "freeRank": 1,
+      "pointCost": 1,
+      "routes": [
+        "M_RC"
+      ],
+      "prerequisites": [
+        {
+          "id": "M_G00",
+          "rank": 2
+        }
+      ],
+      "effect": "目标脚下咒阵",
+      "rankDamageScale": [
+        1,
+        1.15,
+        1.3
+      ],
+      "baseDamageMultiplier": 1.4,
+      "manaCost": 24,
+      "cooldownSeconds": 8,
+      "actionLockSeconds": 0.4,
+      "targetCap": 3,
+      "geometry": {
+        "units": "meters",
+        "shape": "targetCircleAtCommit",
+        "castRange": 7,
+        "radius": 2.5
+      }
+    },
+    {
+      "id": "M_A04",
+      "name": "碎辉落核",
+      "baseClass": "mage",
+      "type": "active",
+      "maxRank": 3,
+      "freeRank": 0,
+      "pointCost": 1,
+      "routes": [
+        "M_RE"
+      ],
+      "prerequisites": [
+        {
+          "id": "M_G00",
+          "rank": 2
+        }
+      ],
+      "effect": "延迟落核，动作0.7秒",
+      "rankDamageScale": [
+        1,
+        1.15,
+        1.3
+      ],
+      "baseDamageMultiplier": 3.5,
+      "manaCost": 36,
+      "cooldownSeconds": 8,
+      "actionLockSeconds": 0.7,
+      "targetCap": 3,
+      "geometry": {
+        "units": "meters",
+        "shape": "delayedTargetCircleAtCommit",
+        "castRange": 7,
+        "radius": 3,
+        "impactDelaySeconds": 0.7
+      }
+    },
+    {
+      "id": "M_A05",
+      "name": "折返晶束",
+      "baseClass": "mage",
+      "type": "active",
+      "maxRank": 3,
+      "freeRank": 0,
+      "pointCost": 1,
+      "routes": [
+        "M_RA"
+      ],
+      "prerequisites": [
+        {
+          "id": "M_G00",
+          "rank": 2
+        }
+      ],
+      "effect": "短移位法束，不无敌",
+      "rankDamageScale": [
+        1,
+        1.15,
+        1.3
+      ],
+      "baseDamageMultiplier": 1.8,
+      "manaCost": 20,
+      "cooldownSeconds": 8,
+      "actionLockSeconds": 0.4,
+      "targetCap": 3,
+      "geometry": {
+        "units": "meters",
+        "shape": "lineFromCommitOrigin",
+        "length": 7,
+        "width": 1,
+        "dashDistance": 2,
+        "dashDirection": "current movement else away from primary"
+      }
+    },
+    {
+      "id": "M_A06",
+      "name": "蚀印流岚",
+      "baseClass": "mage",
+      "type": "active",
+      "maxRank": 3,
+      "freeRank": 0,
+      "pointCost": 1,
+      "routes": [
+        "M_RC"
+      ],
+      "prerequisites": [
+        {
+          "id": "M_G00",
+          "rank": 2
+        }
+      ],
+      "effect": "直击及3秒每秒0.15S侵蚀，不能与同名侵蚀叠加",
+      "rankDamageScale": [
+        1,
+        1.15,
+        1.3
+      ],
+      "baseDamageMultiplier": 1,
+      "manaCost": 26,
+      "cooldownSeconds": 8,
+      "actionLockSeconds": 0.4,
+      "targetCap": 3,
+      "geometry": {
+        "units": "meters",
+        "shape": "targetCircleAtCommit",
+        "castRange": 7,
+        "radius": 2.5
+      }
+    },
+    {
+      "id": "W_P01",
+      "name": "灼血",
+      "baseClass": "warrior",
+      "type": "passive",
+      "maxRank": 3,
+      "freeRank": 0,
+      "pointCost": 1,
+      "routes": [
+        "W_RO"
+      ],
+      "prerequisites": [
+        {
+          "id": "W_G00",
+          "rank": 2
+        }
+      ],
+      "effect": "主动实际耗当前生命6%，不致死；主动增伤每级10%，与狂战内核共用一次耗血",
+      "stage": "baseline"
+    },
+    {
+      "id": "W_P02",
+      "name": "余势",
+      "baseClass": "warrior",
+      "type": "passive",
+      "maxRank": 3,
+      "freeRank": 0,
+      "pointCost": 1,
+      "routes": [
+        "W_RO",
+        "W_RB"
+      ],
+      "prerequisites": [
+        {
+          "id": "W_G00",
+          "rank": 2
+        }
+      ],
+      "effect": "三次根普攻后下一主动增伤每级10%，只存一份",
+      "stage": "baseline"
+    },
+    {
+      "id": "W_P03",
+      "name": "铁幕",
+      "baseClass": "warrior",
+      "type": "passive",
+      "maxRank": 3,
+      "freeRank": 0,
+      "pointCost": 1,
+      "routes": [
+        "W_RB",
+        "W_RD"
+      ],
+      "prerequisites": [
+        {
+          "id": "W_G00",
+          "rank": 2
+        }
+      ],
+      "effect": "根主动命中生成0.3S×级别的4秒盾，同次一次；与职业内核取较大者",
+      "stage": "baseline"
+    },
+    {
+      "id": "W_P04",
+      "name": "续誓",
+      "baseClass": "warrior",
+      "type": "passive",
+      "maxRank": 3,
+      "freeRank": 0,
+      "pointCost": 1,
+      "routes": [
+        "W_RD"
+      ],
+      "prerequisites": [
+        {
+          "id": "W_G00",
+          "rank": 2
+        }
+      ],
+      "effect": "主动命中来源盾自然到期恢复剩余盾量的10%×级别，消耗/替换/破盾不恢复",
+      "stage": "baseline"
+    },
+    {
+      "id": "W_P07",
+      "name": "贯势",
+      "baseClass": "warrior",
+      "type": "passive",
+      "maxRank": 3,
+      "freeRank": 0,
+      "pointCost": 1,
+      "routes": [
+        "W_RO",
+        "W_RB",
+        "W_RD"
+      ],
+      "prerequisites": [
+        {
+          "id": "W_G00",
+          "rank": 2
+        }
+      ],
+      "effect": "普攻忽略护甲10%×级别，无甲零收益",
+      "gates": [
+        {
+          "type": "aggregateRouteBaseSpent",
+          "min": 4
+        }
+      ],
+      "stage": "baseline"
+    },
+    {
+      "id": "W_P09",
+      "name": "回响",
+      "baseClass": "warrior",
+      "type": "passive",
+      "maxRank": 3,
+      "freeRank": 0,
+      "pointCost": 1,
+      "routes": [
+        "W_RB"
+      ],
+      "prerequisites": [
+        {
+          "id": "W_G00",
+          "rank": 2
+        }
+      ],
+      "effect": "根主动命中后下一普攻增加0.1S×级别，不叠存",
+      "gates": [
+        {
+          "type": "aggregateRouteBaseSpent",
+          "min": 4
+        }
+      ],
+      "stage": "baseline"
+    },
+    {
+      "id": "W_P11",
+      "name": "锚步",
+      "baseClass": "warrior",
+      "type": "passive",
+      "maxRank": 3,
+      "freeRank": 0,
+      "pointCost": 1,
+      "routes": [
+        "W_RD"
+      ],
+      "prerequisites": [
+        {
+          "id": "W_G00",
+          "rank": 2
+        }
+      ],
+      "effect": "停步时新生主动盾期限延长0.5秒×级别，不改变已有盾",
+      "gates": [
+        {
+          "type": "aggregateRouteBaseSpent",
+          "min": 4
+        }
+      ],
+      "stage": "baseline"
+    },
+    {
+      "id": "W_P05",
+      "name": "重锋",
+      "baseClass": "warrior",
+      "type": "passive",
+      "maxRank": 3,
+      "freeRank": 0,
+      "pointCost": 1,
+      "routes": [
+        "W_RO"
+      ],
+      "prerequisites": [
+        {
+          "id": "W_G00",
+          "rank": 2
+        }
+      ],
+      "effect": "每级普攻增伤8%、普攻间隔增加5%，reserve",
+      "stage": "reserve",
+      "enabled": false
+    },
+    {
+      "id": "W_P06",
+      "name": "游步",
+      "baseClass": "warrior",
+      "type": "passive",
+      "maxRank": 3,
+      "freeRank": 0,
+      "pointCost": 1,
+      "routes": [
+        "W_RB"
+      ],
+      "prerequisites": [
+        {
+          "id": "W_G00",
+          "rank": 2
+        }
+      ],
+      "effect": "每级闪避冷却减少5%、主动伤害减少3%，reserve",
+      "stage": "reserve",
+      "enabled": false
+    },
+    {
+      "id": "W_P12",
+      "name": "震壁",
+      "baseClass": "warrior",
+      "type": "passive",
+      "maxRank": 3,
+      "freeRank": 0,
+      "pointCost": 1,
+      "routes": [
+        "W_RD"
+      ],
+      "prerequisites": [
+        {
+          "id": "W_G00",
+          "rank": 2
+        }
+      ],
+      "effect": "敌伤破盾对普通近敌造成0.15S×级别伤害，不再生盾，reserve",
+      "stage": "reserve",
+      "enabled": false
+    },
+    {
+      "id": "M_P01",
+      "name": "燃注",
+      "baseClass": "mage",
+      "type": "passive",
+      "maxRank": 3,
+      "freeRank": 0,
+      "pointCost": 1,
+      "routes": [
+        "M_RE"
+      ],
+      "prerequisites": [
+        {
+          "id": "M_G00",
+          "rank": 2
+        }
+      ],
+      "effect": "每级根主动增伤10%、额外消耗5法力，费用只合并扣一次",
+      "stage": "baseline"
+    },
+    {
+      "id": "M_P02",
+      "name": "余烬",
+      "baseClass": "mage",
+      "type": "passive",
+      "maxRank": 3,
+      "freeRank": 0,
+      "pointCost": 1,
+      "routes": [
+        "M_RE"
+      ],
+      "prerequisites": [
+        {
+          "id": "M_G00",
+          "rank": 2
+        }
+      ],
+      "effect": "根主动命中施加3秒灼烧，每秒0.15S×级别，不叠同源灼烧",
+      "stage": "baseline"
+    },
+    {
+      "id": "M_P03",
+      "name": "节律",
+      "baseClass": "mage",
+      "type": "passive",
+      "maxRank": 3,
+      "freeRank": 0,
+      "pointCost": 1,
+      "routes": [
+        "M_RA"
+      ],
+      "prerequisites": [
+        {
+          "id": "M_G00",
+          "rank": 2
+        }
+      ],
+      "effect": "三次根普攻使下一主动费用减少4×级别，先合并费用再按最低8扣费",
+      "stage": "baseline"
+    },
+    {
+      "id": "M_P04",
+      "name": "织流",
+      "baseClass": "mage",
+      "type": "passive",
+      "maxRank": 3,
+      "freeRank": 0,
+      "pointCost": 1,
+      "routes": [
+        "M_RA"
+      ],
+      "prerequisites": [
+        {
+          "id": "M_G00",
+          "rank": 2
+        }
+      ],
+      "effect": "根主动命中后下一普攻增加0.1S×级别，不叠存",
+      "stage": "baseline"
+    },
+    {
+      "id": "M_P05",
+      "name": "缚印",
+      "baseClass": "mage",
+      "type": "passive",
+      "maxRank": 3,
+      "freeRank": 0,
+      "pointCost": 1,
+      "routes": [
+        "M_RC"
+      ],
+      "prerequisites": [
+        {
+          "id": "M_G00",
+          "rank": 2
+        }
+      ],
+      "effect": "根主动命中减速2秒，级别1/2/3为20/25/30%；首领不减速，改受单层缚痕使法术伤害提高3%，同源刷新不叠",
+      "stage": "baseline"
+    },
+    {
+      "id": "M_P06",
+      "name": "侵蚀",
+      "baseClass": "mage",
+      "type": "passive",
+      "maxRank": 3,
+      "freeRank": 0,
+      "pointCost": 1,
+      "routes": [
+        "M_RC"
+      ],
+      "prerequisites": [
+        {
+          "id": "M_G00",
+          "rank": 2
+        }
+      ],
+      "effect": "根主动命中施加3秒侵蚀，每秒0.1S×级别；普通及首领均有效，不叠同源DOT",
+      "stage": "baseline"
+    },
+    {
+      "id": "M_P07",
+      "name": "聚焰",
+      "baseClass": "mage",
+      "type": "passive",
+      "maxRank": 3,
+      "freeRank": 0,
+      "pointCost": 1,
+      "routes": [
+        "M_RE"
+      ],
+      "prerequisites": [
+        {
+          "id": "M_G00",
+          "rank": 2
+        }
+      ],
+      "effect": "每级根直击暴击率增加3个百分点，不使DOT或派生暴击",
+      "gates": [
+        {
+          "type": "aggregateRouteBaseSpent",
+          "min": 4
+        }
+      ],
+      "stage": "baseline"
+    },
+    {
+      "id": "M_P08",
+      "name": "明晰",
+      "baseClass": "mage",
+      "type": "passive",
+      "maxRank": 3,
+      "freeRank": 0,
+      "pointCost": 1,
+      "routes": [
+        "M_RA"
+      ],
+      "prerequisites": [
+        {
+          "id": "M_G00",
+          "rank": 2
+        }
+      ],
+      "effect": "停步1秒后自然回蓝每秒增加0.5×级别，移动失效，总MP仍有上限",
+      "gates": [
+        {
+          "type": "aggregateRouteBaseSpent",
+          "min": 4
+        }
+      ],
+      "stage": "baseline"
+    },
+    {
+      "id": "M_P09",
+      "name": "延咒",
+      "baseClass": "mage",
+      "type": "passive",
+      "maxRank": 3,
+      "freeRank": 0,
+      "pointCost": 1,
+      "routes": [
+        "M_RC"
+      ],
+      "prerequisites": [
+        {
+          "id": "M_G00",
+          "rank": 2
+        }
+      ],
+      "effect": "根侵蚀期限延长1秒×级别，秒伤不变；仍仅一份，同源刷新丢弃旧剩余预算",
+      "gates": [
+        {
+          "type": "aggregateRouteBaseSpent",
+          "min": 4
+        }
+      ],
+      "stage": "baseline"
+    },
+    {
+      "id": "W_T01",
+      "name": "重锋专精",
+      "baseClass": "warrior",
+      "type": "talent",
+      "maxRank": 3,
+      "freeRank": 0,
+      "pointCost": 1,
+      "routes": [
+        "W_RO"
+      ],
+      "prerequisites": [
+        {
+          "id": "W_G00",
+          "rank": 2
+        }
+      ],
+      "exclusiveGroup": "W_EX_O",
+      "gates": [
+        {
+          "type": "aggregateRouteBaseSpent",
+          "min": 4
+        }
+      ],
+      "effect": "每级普攻同类增伤+8%，攻击间隔+5%"
+    },
+    {
+      "id": "W_T02",
+      "name": "迅斩专精",
+      "baseClass": "warrior",
+      "type": "talent",
+      "maxRank": 3,
+      "freeRank": 0,
+      "pointCost": 1,
+      "routes": [
+        "W_RO"
+      ],
+      "prerequisites": [
+        {
+          "id": "W_G00",
+          "rank": 2
+        }
+      ],
+      "exclusiveGroup": "W_EX_O",
+      "gates": [
+        {
+          "type": "aggregateRouteBaseSpent",
+          "min": 4
+        }
+      ],
+      "effect": "每级攻速+8%，普攻同类伤害-3%"
+    },
+    {
+      "id": "W_T03",
+      "name": "积势专精",
+      "baseClass": "warrior",
+      "type": "talent",
+      "maxRank": 3,
+      "freeRank": 0,
+      "pointCost": 1,
+      "routes": [
+        "W_RB"
+      ],
+      "prerequisites": [
+        {
+          "id": "W_G00",
+          "rank": 2
+        }
+      ],
+      "exclusiveGroup": "W_EX_B",
+      "gates": [
+        {
+          "type": "aggregateRouteBaseSpent",
+          "min": 4
+        }
+      ],
+      "effect": "三次根普攻后下一主动额外同类增伤5%×级别，与余势共用计数不重复触发"
+    },
+    {
+      "id": "W_T04",
+      "name": "回锋专精",
+      "baseClass": "warrior",
+      "type": "talent",
+      "maxRank": 3,
+      "freeRank": 0,
+      "pointCost": 1,
+      "routes": [
+        "W_RB"
+      ],
+      "prerequisites": [
+        {
+          "id": "W_G00",
+          "rank": 2
+        }
+      ],
+      "exclusiveGroup": "W_EX_B",
+      "gates": [
+        {
+          "type": "aggregateRouteBaseSpent",
+          "min": 4
+        }
+      ],
+      "effect": "根主动命中后下一普攻额外增加0.05S×级别，衍生不触发"
+    },
+    {
+      "id": "W_T05",
+      "name": "盾容专精",
+      "baseClass": "warrior",
+      "type": "talent",
+      "maxRank": 3,
+      "freeRank": 0,
+      "pointCost": 1,
+      "routes": [
+        "W_RD"
+      ],
+      "prerequisites": [
+        {
+          "id": "W_G00",
+          "rank": 2
+        }
+      ],
+      "exclusiveGroup": "W_EX_D",
+      "gates": [
+        {
+          "type": "aggregateRouteBaseSpent",
+          "min": 4
+        }
+      ],
+      "effect": "每级新盾量+10%，主动伤害-2%"
+    },
+    {
+      "id": "W_T06",
+      "name": "审判专精",
+      "baseClass": "warrior",
+      "type": "talent",
+      "maxRank": 3,
+      "freeRank": 0,
+      "pointCost": 1,
+      "routes": [
+        "W_RD"
+      ],
+      "prerequisites": [
+        {
+          "id": "W_G00",
+          "rank": 2
+        }
+      ],
+      "exclusiveGroup": "W_EX_D",
+      "gates": [
+        {
+          "type": "aggregateRouteBaseSpent",
+          "min": 4
+        }
+      ],
+      "effect": "每级主动同类增伤+8%，新盾量-8%，不凭空获得消盾机制"
+    },
+    {
+      "id": "M_T01",
+      "name": "猛燃专精",
+      "baseClass": "mage",
+      "type": "talent",
+      "maxRank": 3,
+      "freeRank": 0,
+      "pointCost": 1,
+      "routes": [
+        "M_RE"
+      ],
+      "prerequisites": [
+        {
+          "id": "M_G00",
+          "rank": 2
+        }
+      ],
+      "exclusiveGroup": "M_EX_E",
+      "gates": [
+        {
+          "type": "aggregateRouteBaseSpent",
+          "min": 4
+        }
+      ],
+      "effect": "每级根主动直击伤害+8%，费用+2法力"
+    },
+    {
+      "id": "M_T02",
+      "name": "余炽专精",
+      "baseClass": "mage",
+      "type": "talent",
+      "maxRank": 3,
+      "freeRank": 0,
+      "pointCost": 1,
+      "routes": [
+        "M_RE"
+      ],
+      "prerequisites": [
+        {
+          "id": "M_G00",
+          "rank": 2
+        }
+      ],
+      "exclusiveGroup": "M_EX_E",
+      "gates": [
+        {
+          "type": "aggregateRouteBaseSpent",
+          "min": 4
+        }
+      ],
+      "effect": "每级灼烧同类增伤+10%，根主动直击伤害-3%"
+    },
+    {
+      "id": "M_T03",
+      "name": "促流专精",
+      "baseClass": "mage",
+      "type": "talent",
+      "maxRank": 3,
+      "freeRank": 0,
+      "pointCost": 1,
+      "routes": [
+        "M_RA"
+      ],
+      "prerequisites": [
+        {
+          "id": "M_G00",
+          "rank": 2
+        }
+      ],
+      "exclusiveGroup": "M_EX_A",
+      "gates": [
+        {
+          "type": "aggregateRouteBaseSpent",
+          "min": 4
+        }
+      ],
+      "effect": "每级主动冷却-0.3秒，费用+1法力；最终冷却不低于4秒"
+    },
+    {
+      "id": "M_T04",
+      "name": "稳流专精",
+      "baseClass": "mage",
+      "type": "talent",
+      "maxRank": 3,
+      "freeRank": 0,
+      "pointCost": 1,
+      "routes": [
+        "M_RA"
+      ],
+      "prerequisites": [
+        {
+          "id": "M_G00",
+          "rank": 2
+        }
+      ],
+      "exclusiveGroup": "M_EX_A",
+      "gates": [
+        {
+          "type": "aggregateRouteBaseSpent",
+          "min": 4
+        }
+      ],
+      "effect": "每级普攻伤害+8%，主动伤害-3%"
+    },
+    {
+      "id": "M_T05",
+      "name": "缠缚专精",
+      "baseClass": "mage",
+      "type": "talent",
+      "maxRank": 3,
+      "freeRank": 0,
+      "pointCost": 1,
+      "routes": [
+        "M_RC"
+      ],
+      "prerequisites": [
+        {
+          "id": "M_G00",
+          "rank": 2
+        }
+      ],
+      "exclusiveGroup": "M_EX_C",
+      "gates": [
+        {
+          "type": "aggregateRouteBaseSpent",
+          "min": 4
+        }
+      ],
+      "effect": "每级减速或首领缚痕期限+0.3秒，侵蚀伤害-2%"
+    },
+    {
+      "id": "M_T06",
+      "name": "蚀刻专精",
+      "baseClass": "mage",
+      "type": "talent",
+      "maxRank": 3,
+      "freeRank": 0,
+      "pointCost": 1,
+      "routes": [
+        "M_RC"
+      ],
+      "prerequisites": [
+        {
+          "id": "M_G00",
+          "rank": 2
+        }
+      ],
+      "exclusiveGroup": "M_EX_C",
+      "gates": [
+        {
+          "type": "aggregateRouteBaseSpent",
+          "min": 4
+        }
+      ],
+      "effect": "每级侵蚀同类增伤+8%，普通敌人减速强度-3个百分点"
+    }
+  ],
+  "routes": [
+    {
+      "id": "W_RO",
+      "baseClass": "warrior",
+      "name": "进攻",
+      "starterSkillId": "W_A01",
+      "materialSkillIds": [
+        "W_P01",
+        "W_P02"
+      ],
+      "specializationSkillIds": [
+        "W_T01",
+        "W_T02"
+      ],
+      "supplementSkillId": "W_P07",
+      "baseInvestmentSkillIds": [
+        "W_P01",
+        "W_P02",
+        "W_A00",
+        "W_A01",
+        "W_A04",
+        "W_A05"
+      ],
+      "routeLock": true
+    },
+    {
+      "id": "W_RB",
+      "baseClass": "warrior",
+      "name": "均衡",
+      "starterSkillId": "W_A03",
+      "materialSkillIds": [
+        "W_P02",
+        "W_P03"
+      ],
+      "specializationSkillIds": [
+        "W_T03",
+        "W_T04"
+      ],
+      "supplementSkillId": "W_P09",
+      "baseInvestmentSkillIds": [
+        "W_P02",
+        "W_P03",
+        "W_A00",
+        "W_A03",
+        "W_A04",
+        "W_A05"
+      ],
+      "routeLock": true
+    },
+    {
+      "id": "W_RD",
+      "baseClass": "warrior",
+      "name": "防御",
+      "starterSkillId": "W_A02",
+      "materialSkillIds": [
+        "W_P03",
+        "W_P04"
+      ],
+      "specializationSkillIds": [
+        "W_T05",
+        "W_T06"
+      ],
+      "supplementSkillId": "W_P11",
+      "baseInvestmentSkillIds": [
+        "W_P03",
+        "W_P04",
+        "W_A00",
+        "W_A02",
+        "W_A04",
+        "W_A05"
+      ],
+      "routeLock": true
+    },
+    {
+      "id": "M_RE",
+      "baseClass": "mage",
+      "name": "元素爆发",
+      "starterSkillId": "M_A01",
+      "materialSkillIds": [
+        "M_P01",
+        "M_P02"
+      ],
+      "specializationSkillIds": [
+        "M_T01",
+        "M_T02"
+      ],
+      "supplementSkillId": "M_P07",
+      "baseInvestmentSkillIds": [
+        "M_P01",
+        "M_P02",
+        "M_A00",
+        "M_A01",
+        "M_A04"
+      ],
+      "routeLock": true
+    },
+    {
+      "id": "M_RA",
+      "baseClass": "mage",
+      "name": "奥术衔接",
+      "starterSkillId": "M_A02",
+      "materialSkillIds": [
+        "M_P03",
+        "M_P04"
+      ],
+      "specializationSkillIds": [
+        "M_T03",
+        "M_T04"
+      ],
+      "supplementSkillId": "M_P08",
+      "baseInvestmentSkillIds": [
+        "M_P03",
+        "M_P04",
+        "M_A00",
+        "M_A02",
+        "M_A05"
+      ],
+      "routeLock": true
+    },
+    {
+      "id": "M_RC",
+      "baseClass": "mage",
+      "name": "咒术压制",
+      "starterSkillId": "M_A03",
+      "materialSkillIds": [
+        "M_P05",
+        "M_P06"
+      ],
+      "specializationSkillIds": [
+        "M_T05",
+        "M_T06"
+      ],
+      "supplementSkillId": "M_P09",
+      "baseInvestmentSkillIds": [
+        "M_P05",
+        "M_P06",
+        "M_A00",
+        "M_A03",
+        "M_A06"
+      ],
+      "routeLock": true
+    }
+  ],
+  "classes": [
+    {
+      "id": "W_C01",
+      "name": "裂阵统领",
+      "baseClass": "warrior",
+      "routeId": "W_RO",
+      "stage": "baseline",
+      "enabled": true,
+      "hidden": false,
+      "requiredSkills": [],
+      "trialId": "W_C01_TRIAL",
+      "coreSummary": "每三次根普攻使下一普攻变三目标贯穿，不增加单目标次数；短板散敌难覆盖",
+      "minimumLevel": 8,
+      "normalRouteBaseSpent": 4,
+      "directionSkillIds": [
+        "W_T01",
+        "W_T02"
+      ],
+      "identityPermanent": true,
+      "materialSlotsRequiredAfterAwakening": false
+    },
+    {
+      "id": "W_H01",
+      "name": "狂战士",
+      "baseClass": "warrior",
+      "routeId": "W_RO",
+      "stage": "baseline",
+      "enabled": true,
+      "hidden": true,
+      "requiredSkills": [
+        {
+          "id": "W_P01",
+          "rank": 2
+        },
+        {
+          "id": "W_P02",
+          "rank": 2
+        }
+      ],
+      "trialId": "W_H01_TRIAL",
+      "coreSummary": "主动自耗当前生命6%，与灼血共享一次耗血；三次实扣后接下来三次根普攻追加0.6S扇形斩，爆发期不积血怒；外部治疗减半，无护盾减伤",
+      "minimumLevel": 8,
+      "normalRouteBaseSpent": null,
+      "directionSkillIds": [
+        "W_T01",
+        "W_T02"
+      ],
+      "identityPermanent": true,
+      "materialSlotsRequiredAfterAwakening": false
+    },
+    {
+      "id": "W_C03",
+      "name": "行锋卫长",
+      "baseClass": "warrior",
+      "routeId": "W_RB",
+      "stage": "baseline",
+      "enabled": true,
+      "hidden": false,
+      "requiredSkills": [],
+      "trialId": "W_C03_TRIAL",
+      "coreSummary": "根主动命中生0.4S、4秒盾，已有盾取较大而不相加；短板爆发低且盾薄",
+      "minimumLevel": 8,
+      "normalRouteBaseSpent": 4,
+      "directionSkillIds": [
+        "W_T03",
+        "W_T04"
+      ],
+      "identityPermanent": true,
+      "materialSlotsRequiredAfterAwakening": false
+    },
+    {
+      "id": "W_H03",
+      "name": "御锋行者",
+      "baseClass": "warrior",
+      "routeId": "W_RB",
+      "stage": "baseline",
+      "enabled": true,
+      "hidden": true,
+      "requiredSkills": [
+        {
+          "id": "W_P02",
+          "rank": 2
+        },
+        {
+          "id": "W_P03",
+          "rank": 2
+        }
+      ],
+      "trialId": "W_H03_TRIAL",
+      "coreSummary": "根主动命中生0.35S、4秒盾并令下次根普攻追加0.45S追击，补现盾0.15S但不超过该盾生成上限，不续期，无盾不补；普攻间隔增加10%",
+      "minimumLevel": 8,
+      "normalRouteBaseSpent": null,
+      "directionSkillIds": [
+        "W_T03",
+        "W_T04"
+      ],
+      "identityPermanent": true,
+      "materialSlotsRequiredAfterAwakening": false
+    },
+    {
+      "id": "W_C05",
+      "name": "壁垒骑领",
+      "baseClass": "warrior",
+      "routeId": "W_RD",
+      "stage": "baseline",
+      "enabled": true,
+      "hidden": false,
+      "requiredSkills": [],
+      "trialId": "W_C05_TRIAL",
+      "coreSummary": "附近5米有敌时每8秒生成0.5S、4秒周期盾，不触发续誓；主动和普攻仍是首领伤害主体",
+      "minimumLevel": 8,
+      "normalRouteBaseSpent": 4,
+      "directionSkillIds": [
+        "W_T05",
+        "W_T06"
+      ],
+      "identityPermanent": true,
+      "materialSlotsRequiredAfterAwakening": false
+    },
+    {
+      "id": "W_H02",
+      "name": "圣骑士",
+      "baseClass": "warrior",
+      "routeId": "W_RD",
+      "stage": "baseline",
+      "enabled": true,
+      "hidden": true,
+      "requiredSkills": [
+        {
+          "id": "W_P03",
+          "rank": 2
+        },
+        {
+          "id": "W_P04",
+          "rank": 2
+        }
+      ],
+      "trialId": "W_H02_TRIAL",
+      "coreSummary": "根主动先消耗全部旧盾按0.8转原始伤害，再命中生0.4S基础盾；消耗不治疗、不视为破盾，主动冷却增加2秒；0.8倍盾量是整次总原始预算，在同主动实际命中集均分，零命中无伤、不外扩",
+      "minimumLevel": 8,
+      "normalRouteBaseSpent": null,
+      "directionSkillIds": [
+        "W_T05",
+        "W_T06"
+      ],
+      "identityPermanent": true,
+      "materialSlotsRequiredAfterAwakening": false
+    },
+    {
+      "id": "M_C01",
+      "name": "烁焰学者",
+      "baseClass": "mage",
+      "routeId": "M_RE",
+      "stage": "baseline",
+      "enabled": true,
+      "hidden": false,
+      "requiredSkills": [],
+      "trialId": "M_C01_TRIAL",
+      "coreSummary": "根主动命中后落一片2秒火域，每秒0.2S纯派生伤害，最多一片；主动冷却增加1秒，移动敌人可走出",
+      "minimumLevel": 8,
+      "normalRouteBaseSpent": 4,
+      "directionSkillIds": [
+        "M_T01",
+        "M_T02"
+      ],
+      "identityPermanent": true,
+      "materialSlotsRequiredAfterAwakening": false
+    },
+    {
+      "id": "M_H01",
+      "name": "烬冠术师",
+      "baseClass": "mage",
+      "routeId": "M_RE",
+      "stage": "baseline",
+      "enabled": true,
+      "hidden": true,
+      "requiredSkills": [
+        {
+          "id": "M_P01",
+          "rank": 2
+        },
+        {
+          "id": "M_P02",
+          "rank": 2
+        }
+      ],
+      "trialId": "M_H01_TRIAL",
+      "coreSummary": "根主动命中目标附3秒每秒0.1S基础灼烧，与余烬取较强同名灼烧；累计三次根主动命中后下一主动消耗焰印追加0.6S爆燃，至多三目标；充能主动额外费用8、冷却增加1秒；爆燃只对同根主动实际命中集，每目标0.6S，不新增半径",
+      "minimumLevel": 8,
+      "normalRouteBaseSpent": null,
+      "directionSkillIds": [
+        "M_T01",
+        "M_T02"
+      ],
+      "identityPermanent": true,
+      "materialSlotsRequiredAfterAwakening": false
+    },
+    {
+      "id": "M_C02",
+      "name": "流辉织者",
+      "baseClass": "mage",
+      "routeId": "M_RA",
+      "stage": "baseline",
+      "enabled": true,
+      "hidden": false,
+      "requiredSkills": [],
+      "trialId": "M_C02_TRIAL",
+      "coreSummary": "根主动命中后下一根普攻穿透至多三敌，同敌仍一次；单目标不增加伤害，弱于爆发线",
+      "minimumLevel": 8,
+      "normalRouteBaseSpent": 4,
+      "directionSkillIds": [
+        "M_T03",
+        "M_T04"
+      ],
+      "identityPermanent": true,
+      "materialSlotsRequiredAfterAwakening": false
+    },
+    {
+      "id": "M_H02",
+      "name": "星轨贤者",
+      "baseClass": "mage",
+      "routeId": "M_RA",
+      "stage": "baseline",
+      "enabled": true,
+      "hidden": true,
+      "requiredSkills": [
+        {
+          "id": "M_P03",
+          "rank": 2
+        },
+        {
+          "id": "M_P04",
+          "rank": 2
+        }
+      ],
+      "trialId": "M_H02_TRIAL",
+      "coreSummary": "三次根普攻命中存一轨，下一根主动释放一份0.6S纯伤害投影，消耗轨迹；此充能施法费用额外8且主动冷却增加1秒，不复制控制/回蓝/材料触发；投影只对同根主动实际命中集，每目标0.6S，不重算目标",
+      "minimumLevel": 8,
+      "normalRouteBaseSpent": null,
+      "directionSkillIds": [
+        "M_T03",
+        "M_T04"
+      ],
+      "identityPermanent": true,
+      "materialSlotsRequiredAfterAwakening": false
+    },
+    {
+      "id": "M_C03",
+      "name": "缚印咒师",
+      "baseClass": "mage",
+      "routeId": "M_RC",
+      "stage": "baseline",
+      "enabled": true,
+      "hidden": false,
+      "requiredSkills": [],
+      "trialId": "M_C03_TRIAL",
+      "coreSummary": "主动命中留一印，下一根普攻使普通敌人攻击准备延迟0.15秒，每敌8秒一次；首领改为2秒法术易伤6%，不同于缚痕、两种易伤同类加算，不打断首领",
+      "minimumLevel": 8,
+      "normalRouteBaseSpent": 4,
+      "directionSkillIds": [
+        "M_T05",
+        "M_T06"
+      ],
+      "identityPermanent": true,
+      "materialSlotsRequiredAfterAwakening": false
+    },
+    {
+      "id": "M_H03",
+      "name": "暮印裁定者",
+      "baseClass": "mage",
+      "routeId": "M_RC",
+      "stage": "baseline",
+      "enabled": true,
+      "hidden": true,
+      "requiredSkills": [
+        {
+          "id": "M_P05",
+          "rank": 2
+        },
+        {
+          "id": "M_P06",
+          "rank": 2
+        }
+      ],
+      "trialId": "M_H03_TRIAL",
+      "coreSummary": "内核根主动附3秒每秒0.1S基础侵蚀，与材料同名取强；同一主目标三次根主动命中后，下一根普攻命中该目标时兑现当前侵蚀剩余预算50%并减去同量预算；每次只一次，先本帧旧DOT tick再算剩余，根普攻自身伤害独立，派生无回蓝/暴击/再触发。主动冷却增加1秒，控制时长减少25%；主目标切换或死亡即清连续计数和待兑现，已有DOT仍延续，再次根主动命中从1计，副目标不计链",
+      "minimumLevel": 8,
+      "normalRouteBaseSpent": null,
+      "directionSkillIds": [
+        "M_T05",
+        "M_T06"
+      ],
+      "identityPermanent": true,
+      "materialSlotsRequiredAfterAwakening": false
+    },
+    {
+      "id": "W_C02",
+      "name": "逐猎锐士",
+      "baseClass": "warrior",
+      "routeId": "W_RO",
+      "stage": "reserve",
+      "enabled": false,
+      "hidden": false,
+      "requiredSkills": [],
+      "trialId": "W_C02_TRIAL",
+      "coreSummary": "闪避后下一普攻向近敌突进，无无敌；reserve",
+      "minimumLevel": 8,
+      "normalRouteBaseSpent": 4,
+      "directionSkillIds": [
+        "W_T01",
+        "W_T02"
+      ],
+      "identityPermanent": true,
+      "materialSlotsRequiredAfterAwakening": false
+    },
+    {
+      "id": "W_C04",
+      "name": "折锋裁士",
+      "baseClass": "warrior",
+      "routeId": "W_RB",
+      "stage": "reserve",
+      "enabled": false,
+      "hidden": false,
+      "requiredSkills": [],
+      "trialId": "W_C04_TRIAL",
+      "coreSummary": "连续普攻同敌后下一主动消耗标记破甲；reserve",
+      "minimumLevel": 8,
+      "normalRouteBaseSpent": 4,
+      "directionSkillIds": [
+        "W_T03",
+        "W_T04"
+      ],
+      "identityPermanent": true,
+      "materialSlotsRequiredAfterAwakening": false
+    },
+    {
+      "id": "W_C06",
+      "name": "返誓守卫",
+      "baseClass": "warrior",
+      "routeId": "W_RD",
+      "stage": "reserve",
+      "enabled": false,
+      "hidden": false,
+      "requiredSkills": [],
+      "trialId": "W_C06_TRIAL",
+      "coreSummary": "敌伤破盾击退普通近敌，首领不退；reserve",
+      "minimumLevel": 8,
+      "normalRouteBaseSpent": 4,
+      "directionSkillIds": [
+        "W_T05",
+        "W_T06"
+      ],
+      "identityPermanent": true,
+      "materialSlotsRequiredAfterAwakening": false
+    },
+    {
+      "id": "W_H04",
+      "name": "碎岳执刃",
+      "baseClass": "warrior",
+      "routeId": "W_RO",
+      "stage": "reserve",
+      "enabled": false,
+      "hidden": true,
+      "requiredSkills": [
+        {
+          "id": "W_P05",
+          "rank": 2
+        },
+        {
+          "id": "W_P07",
+          "rank": 2
+        }
+      ],
+      "trialId": "W_H04_TRIAL",
+      "coreSummary": "三击留痕、下一主动命中引延迟地裂；reserve",
+      "minimumLevel": 8,
+      "normalRouteBaseSpent": null,
+      "directionSkillIds": [
+        "W_T01",
+        "W_T02"
+      ],
+      "identityPermanent": true,
+      "materialSlotsRequiredAfterAwakening": false
+    },
+    {
+      "id": "W_H05",
+      "name": "回轮剑师",
+      "baseClass": "warrior",
+      "routeId": "W_RB",
+      "stage": "reserve",
+      "enabled": false,
+      "hidden": true,
+      "requiredSkills": [
+        {
+          "id": "W_P06",
+          "rank": 2
+        },
+        {
+          "id": "W_P09",
+          "rank": 2
+        }
+      ],
+      "trialId": "W_H05_TRIAL",
+      "coreSummary": "主动后下一闪避投影旧轨迹；reserve",
+      "minimumLevel": 8,
+      "normalRouteBaseSpent": null,
+      "directionSkillIds": [
+        "W_T03",
+        "W_T04"
+      ],
+      "identityPermanent": true,
+      "materialSlotsRequiredAfterAwakening": false
+    },
+    {
+      "id": "W_H06",
+      "name": "铸垒镇卫",
+      "baseClass": "warrior",
+      "routeId": "W_RD",
+      "stage": "reserve",
+      "enabled": false,
+      "hidden": true,
+      "requiredSkills": [
+        {
+          "id": "W_P11",
+          "rank": 2
+        },
+        {
+          "id": "W_P12",
+          "rank": 2
+        }
+      ],
+      "trialId": "W_H06_TRIAL",
+      "coreSummary": "根主动命中立战垒，吞一飞弹再向外冲击；reserve",
+      "minimumLevel": 8,
+      "normalRouteBaseSpent": null,
+      "directionSkillIds": [
+        "W_T05",
+        "W_T06"
+      ],
+      "identityPermanent": true,
+      "materialSlotsRequiredAfterAwakening": false
+    }
+  ],
+  "builds": [
+    {
+      "id": "W_BUILD_RO",
+      "baseClass": "warrior",
+      "routeId": "W_RO",
+      "classId": "W_H01",
+      "allocations": [
+        {
+          "id": "W_G00",
+          "rank": 2
+        },
+        {
+          "id": "W_A00",
+          "rank": 1
+        },
+        {
+          "id": "W_A01",
+          "rank": 3
+        },
+        {
+          "id": "W_P01",
+          "rank": 2
+        },
+        {
+          "id": "W_P02",
+          "rank": 2
+        },
+        {
+          "id": "W_T01",
+          "rank": 3
+        },
+        {
+          "id": "W_P07",
+          "rank": 1
+        }
+      ],
+      "activeSkillId": "W_A01",
+      "passiveSkillIds": [
+        "W_P01",
+        "W_P02",
+        "W_P07"
+      ],
+      "totalPaidPoints": 12,
+      "alternativeTalentId": "W_T02",
+      "compatibleClassIds": [
+        "W_C01",
+        "W_H01"
+      ]
+    },
+    {
+      "id": "W_BUILD_RB",
+      "baseClass": "warrior",
+      "routeId": "W_RB",
+      "classId": "W_H03",
+      "allocations": [
+        {
+          "id": "W_G00",
+          "rank": 2
+        },
+        {
+          "id": "W_A00",
+          "rank": 1
+        },
+        {
+          "id": "W_A03",
+          "rank": 3
+        },
+        {
+          "id": "W_P02",
+          "rank": 2
+        },
+        {
+          "id": "W_P03",
+          "rank": 2
+        },
+        {
+          "id": "W_T03",
+          "rank": 3
+        },
+        {
+          "id": "W_P09",
+          "rank": 1
+        }
+      ],
+      "activeSkillId": "W_A03",
+      "passiveSkillIds": [
+        "W_P02",
+        "W_P03",
+        "W_P09"
+      ],
+      "totalPaidPoints": 12,
+      "alternativeTalentId": "W_T04",
+      "compatibleClassIds": [
+        "W_C03",
+        "W_H03"
+      ]
+    },
+    {
+      "id": "W_BUILD_RD",
+      "baseClass": "warrior",
+      "routeId": "W_RD",
+      "classId": "W_H02",
+      "allocations": [
+        {
+          "id": "W_G00",
+          "rank": 2
+        },
+        {
+          "id": "W_A00",
+          "rank": 1
+        },
+        {
+          "id": "W_A02",
+          "rank": 3
+        },
+        {
+          "id": "W_P03",
+          "rank": 2
+        },
+        {
+          "id": "W_P04",
+          "rank": 2
+        },
+        {
+          "id": "W_T05",
+          "rank": 3
+        },
+        {
+          "id": "W_P11",
+          "rank": 1
+        }
+      ],
+      "activeSkillId": "W_A02",
+      "passiveSkillIds": [
+        "W_P03",
+        "W_P04",
+        "W_P11"
+      ],
+      "totalPaidPoints": 12,
+      "alternativeTalentId": "W_T06",
+      "compatibleClassIds": [
+        "W_C05",
+        "W_H02"
+      ]
+    },
+    {
+      "id": "M_BUILD_RE",
+      "baseClass": "mage",
+      "routeId": "M_RE",
+      "classId": "M_H01",
+      "allocations": [
+        {
+          "id": "M_G00",
+          "rank": 2
+        },
+        {
+          "id": "M_A00",
+          "rank": 1
+        },
+        {
+          "id": "M_A01",
+          "rank": 3
+        },
+        {
+          "id": "M_P01",
+          "rank": 2
+        },
+        {
+          "id": "M_P02",
+          "rank": 2
+        },
+        {
+          "id": "M_T01",
+          "rank": 3
+        },
+        {
+          "id": "M_P07",
+          "rank": 1
+        }
+      ],
+      "activeSkillId": "M_A01",
+      "passiveSkillIds": [
+        "M_P01",
+        "M_P02",
+        "M_P07"
+      ],
+      "totalPaidPoints": 12,
+      "alternativeTalentId": "M_T02",
+      "compatibleClassIds": [
+        "M_C01",
+        "M_H01"
+      ]
+    },
+    {
+      "id": "M_BUILD_RA",
+      "baseClass": "mage",
+      "routeId": "M_RA",
+      "classId": "M_H02",
+      "allocations": [
+        {
+          "id": "M_G00",
+          "rank": 2
+        },
+        {
+          "id": "M_A00",
+          "rank": 1
+        },
+        {
+          "id": "M_A02",
+          "rank": 3
+        },
+        {
+          "id": "M_P03",
+          "rank": 2
+        },
+        {
+          "id": "M_P04",
+          "rank": 2
+        },
+        {
+          "id": "M_T03",
+          "rank": 3
+        },
+        {
+          "id": "M_P08",
+          "rank": 1
+        }
+      ],
+      "activeSkillId": "M_A02",
+      "passiveSkillIds": [
+        "M_P03",
+        "M_P04",
+        "M_P08"
+      ],
+      "totalPaidPoints": 12,
+      "alternativeTalentId": "M_T04",
+      "compatibleClassIds": [
+        "M_C02",
+        "M_H02"
+      ]
+    },
+    {
+      "id": "M_BUILD_RC",
+      "baseClass": "mage",
+      "routeId": "M_RC",
+      "classId": "M_H03",
+      "allocations": [
+        {
+          "id": "M_G00",
+          "rank": 2
+        },
+        {
+          "id": "M_A00",
+          "rank": 1
+        },
+        {
+          "id": "M_A03",
+          "rank": 3
+        },
+        {
+          "id": "M_P05",
+          "rank": 2
+        },
+        {
+          "id": "M_P06",
+          "rank": 2
+        },
+        {
+          "id": "M_T05",
+          "rank": 3
+        },
+        {
+          "id": "M_P09",
+          "rank": 1
+        }
+      ],
+      "activeSkillId": "M_A03",
+      "passiveSkillIds": [
+        "M_P05",
+        "M_P06",
+        "M_P09"
+      ],
+      "totalPaidPoints": 12,
+      "alternativeTalentId": "M_T06",
+      "compatibleClassIds": [
+        "M_C03",
+        "M_H03"
+      ]
+    }
+  ],
+  "trials": [
+    {
+      "id": "W_C01_TRIAL",
+      "classId": "W_C01",
+      "notRunnable": false,
+      "rule": "当前等级≥8、公共rank2、基础路线实际投入≥4，完成一场单人训练战（至少三次根主动命中且存活）",
+      "confirmRechecksActualRanks": true
+    },
+    {
+      "id": "W_H01_TRIAL",
+      "classId": "W_H01",
+      "notRunnable": false,
+      "rule": "装备实际rank2灼血/余势：三次主动实际扣血并完成一次三普攻积势",
+      "confirmRechecksActualRanks": true
+    },
+    {
+      "id": "W_C03_TRIAL",
+      "classId": "W_C03",
+      "notRunnable": false,
+      "rule": "当前等级≥8、公共rank2、基础路线实际投入≥4，完成一场单人训练战（至少三次根主动命中且存活）",
+      "confirmRechecksActualRanks": true
+    },
+    {
+      "id": "W_H03_TRIAL",
+      "classId": "W_H03",
+      "notRunnable": false,
+      "rule": "实际rank2余势/铁幕：完成两次三普攻→主动命中→普攻循环",
+      "confirmRechecksActualRanks": true
+    },
+    {
+      "id": "W_C05_TRIAL",
+      "classId": "W_C05",
+      "notRunnable": false,
+      "rule": "当前等级≥8、公共rank2、基础路线实际投入≥4，完成一场单人训练战（至少三次根主动命中且存活）",
+      "confirmRechecksActualRanks": true
+    },
+    {
+      "id": "W_H02_TRIAL",
+      "classId": "W_H02",
+      "notRunnable": false,
+      "rule": "实际rank2铁幕/续誓：两份不同主动盾分别承伤和自然到期治疗",
+      "confirmRechecksActualRanks": true
+    },
+    {
+      "id": "M_C01_TRIAL",
+      "classId": "M_C01",
+      "notRunnable": false,
+      "rule": "当前等级≥8、公共rank2、基础路线实际投入≥4，完成一场单人训练战（至少三次根主动命中且存活）",
+      "confirmRechecksActualRanks": true
+    },
+    {
+      "id": "M_H01_TRIAL",
+      "classId": "M_H01",
+      "notRunnable": false,
+      "rule": "实际rank2燃注/余烬：三次付费主动命中且三次灼烧自然跳伤",
+      "confirmRechecksActualRanks": true
+    },
+    {
+      "id": "M_C02_TRIAL",
+      "classId": "M_C02",
+      "notRunnable": false,
+      "rule": "当前等级≥8、公共rank2、基础路线实际投入≥4，完成一场单人训练战（至少三次根主动命中且存活）",
+      "confirmRechecksActualRanks": true
+    },
+    {
+      "id": "M_H02_TRIAL",
+      "classId": "M_H02",
+      "notRunnable": false,
+      "rule": "实际rank2节律/织流：两次三普攻→折费主动→强化普攻，记录只扣一次费用",
+      "confirmRechecksActualRanks": true
+    },
+    {
+      "id": "M_C03_TRIAL",
+      "classId": "M_C03",
+      "notRunnable": false,
+      "rule": "当前等级≥8、公共rank2、基础路线实际投入≥4，完成一场单人训练战（至少三次根主动命中且存活）",
+      "confirmRechecksActualRanks": true
+    },
+    {
+      "id": "M_H03_TRIAL",
+      "classId": "M_H03",
+      "notRunnable": false,
+      "rule": "实际rank2缚印/侵蚀：普通靶减速一次、首领靶触发替代缚痕且跳满三次侵蚀",
+      "confirmRechecksActualRanks": true
+    },
+    {
+      "id": "W_C02_TRIAL",
+      "classId": "W_C02",
+      "notRunnable": true,
+      "rule": "目录占位，未预算且不开启",
+      "confirmRechecksActualRanks": true
+    },
+    {
+      "id": "W_C04_TRIAL",
+      "classId": "W_C04",
+      "notRunnable": true,
+      "rule": "目录占位，未预算且不开启",
+      "confirmRechecksActualRanks": true
+    },
+    {
+      "id": "W_C06_TRIAL",
+      "classId": "W_C06",
+      "notRunnable": true,
+      "rule": "目录占位，未预算且不开启",
+      "confirmRechecksActualRanks": true
+    },
+    {
+      "id": "W_H04_TRIAL",
+      "classId": "W_H04",
+      "notRunnable": true,
+      "rule": "目录占位，未预算且不开启",
+      "confirmRechecksActualRanks": true
+    },
+    {
+      "id": "W_H05_TRIAL",
+      "classId": "W_H05",
+      "notRunnable": true,
+      "rule": "目录占位，未预算且不开启",
+      "confirmRechecksActualRanks": true
+    },
+    {
+      "id": "W_H06_TRIAL",
+      "classId": "W_H06",
+      "notRunnable": true,
+      "rule": "目录占位，未预算且不开启",
+      "confirmRechecksActualRanks": true
+    }
+  ],
+  "progression": {
+    "routeLevel": 3,
+    "awakeningLevel": 8,
+    "exampleLevel": 10,
+    "initialPoints": 2,
+    "pointsPerLevel": 1,
+    "levelPointsStart": 2,
+    "routeReward": 1,
+    "slots": {
+      "active": 1,
+      "passive": 3
+    },
+    "commonAutoAllocatedRank": 2,
+    "formula": "2+(level-1)+routeRewardIfConfirmed",
+    "routeAndAwakeningLock": true,
+    "respecScope": "locked-route-and-awakening-only",
+    "normalAwakeningCanConvertToHidden": false,
+    "canDelayAwakening": true
+  },
+  "resources": {
+    "warrior": {
+      "hp": 1000,
+      "armor": 30,
+      "basicInterval": 1,
+      "basicDamageMultiplier": 1,
+      "weaponBase": 40,
+      "initialStrength": 10,
+      "routeDamage": {
+        "W_RO": 1.15,
+        "W_RB": 1,
+        "W_RD": 0.9
+      },
+      "incomingVulnerability": {
+        "W_RO": 0.15,
+        "W_RB": 0,
+        "W_RD": 0
+      },
+      "shieldsAllowedRoutes": [
+        "W_RB",
+        "W_RD"
+      ],
+      "offenseDefenseRule": "base armor30 still mitigates incoming; afterward multiply incoming by1.15; no extra shield or skill damage-reduction effects",
+      "basicGeometry": {
+        "shape": "cone",
+        "reach": 2.2,
+        "angleDegrees": 100,
+        "targetCap": 3
+      }
+    },
+    "mage": {
+      "hp": 650,
+      "armor": 10,
+      "resistance": 20,
+      "manaMax": 100,
+      "passiveManaPerSecond": 2,
+      "rootBasicHitMana": 3,
+      "rootBasicHitManaPerSecondCap": 3,
+      "basicInterval": 1.1,
+      "basicDamageMultiplier": 0.65,
+      "weaponBase": 36,
+      "initialIntelligence": 10,
+      "minimumMergedActiveManaCost": 8,
+      "resourceReturnFromDerived": false,
+      "partialManaAtCheckpointSaved": true,
+      "routeDamage": {
+        "M_RE": 1,
+        "M_RA": 1,
+        "M_RC": 1
+      },
+      "basicGeometry": {
+        "shape": "singleProjectile",
+        "castRange": 7,
+        "targetCap": 1
+      }
+    }
+  },
+  "formulas": {
+    "power": "weaponBase+2*(initialAttribute+2*commonRank)",
+    "activeRankScale": [
+      1,
+      1.15,
+      1.3
+    ],
+    "critBase": {
+      "warrior": 0.1,
+      "mage": 0.05
+    },
+    "critMultiplier": 1.5,
+    "critChanceCap": 0.6,
+    "penetrationCap": 0.5,
+    "mitigation": "100/(100+max(0,defense)*(1-clamp(penetration,0,.5)))",
+    "sameCategoryDamage": "1+sum(additiveBonus)",
+    "finalDirect": "power*skillMultiplier*rankScale*routeDamage*sameCategoryDamage*mitigation*critOnce",
+    "dot": "snapshotCasterPowerAndBonuses; noCrit; currentTargetResistanceEachTick",
+    "resourceCost": "max(8,baseMana+materialAndTalentSurcharges-discount)+chargedCoreSurcharge; commitOnce",
+    "globalTargetCap": 3,
+    "manaAndCooldownCommit": "once at accepted cast start; precondition failure free; postcommit miss/cancel no refund",
+    "cooldownFloorSeconds": 4,
+    "derived": {
+      "canCrit": false,
+      "canLifesteal": false,
+      "canReturnMana": false,
+      "canGenerateShield": false,
+      "canGenerateResources": false,
+      "canTriggerDerived": false
+    },
+    "shield": {
+      "merge": "if old remaining >= new amount preserve old shieldId/origin/generatedCap/expiry; only larger new amount replaces; replacement does not heal",
+      "damageBeforeShield": "armor/resistance first",
+      "expiryHeal": "only active-hit-origin remaining shield; not consume/replace/break/periodic",
+      "paladinOrder": "consume old before root direct/new shield; no consumed-shield heal",
+      "guardTopUp": "existing shield only; cap original generated amount; no expiry refresh"
+    },
+    "frameOrder": [
+      "existing DOT scheduled tick/expiry and shield expiry",
+      "enemy/player death terminal",
+      "accepted root cast commit once",
+      "paladin old shield consumption before root direct",
+      "root direct damage or curse charged root-basic consumes old remaining DOT budget once",
+      "material debuffs/new shield",
+      "single derived event layer",
+      "future DOT first tick scheduled one second later"
+    ],
+    "resourceCounterRule": {
+      "key": "rootAttackId/castId",
+      "maximumEventsPerRoot": 1,
+      "primaryTargetOnly": true,
+      "missGrantsHitResources": false,
+      "berserkerCounter": "one actual HP payment at commit, even if later miss; not a hit counter",
+      "curseMark": "one tracked primary target; any primaryTargetChanged or targetDeath resets continuous root-active hit count and cashoutReady immediately; existing DOT continues unchanged; next successful root active on target starts at1; AOE secondary targets never increment chain"
+    },
+    "curseCashoutExample": {
+      "thirdCastTime": 18,
+      "dotTickTimes": [
+        19,
+        20,
+        21,
+        22
+      ],
+      "baseDotDpsMultiplier": 0.2,
+      "talentM_T05Rank": 3,
+      "dotTalentMultiplier": 0.94,
+      "extendedSeconds": 4,
+      "rootBasicHitTime": 18.4,
+      "remainingRawDotBudgetMultiplier": 0.752,
+      "cashoutFraction": 0.5,
+      "cashoutRawMultiplier": 0.376,
+      "remainingRawAfterCashoutMultiplier": 0.376,
+      "targetResistanceApplied": "once at actual cashout, no second panel S multiplication",
+      "rule": "same example loadout; proportionally reduce every future tick raw budget; do not append free ticks"
+    },
+    "basicAttackInterval": "max(0.2,baseInterval*(1+sum(intervalPenalties))/(1+sum(attackSpeedBonuses)))",
+    "skillCooldown": "max(4,baseCooldown+sum(coreCooldownPenalties)-sum(talentCooldownReduction))",
+    "castLock": "a committed cast freezes root-basic countdown for actionLockSeconds; resume the exact remainder afterward; no reset, catch-up or simultaneous new basic start; already-in-flight basic projectiles remain valid; no double subtraction of lock time",
+    "shieldGeneration": "panelPowerS*shieldCoefficient*(1+sum(shieldGenerationBonuses)); not skill damage or critical damage; choose largest candidate before merge",
+    "damageScopes": {
+      "rootDirect": "rank scaling only changes root direct unless explicit skill effect says otherwise; scoped same-category bonuses apply once",
+      "derived": "coefficient*S*routeDamage*targetMitigation; does not inherit root-direct-only bonus, rank multiplier, crit or resource triggers",
+      "dot": "coefficient*S*(1+sum(dotBonuses))*routeDamage*currentTargetMitigation; no root-direct-only bonus or crit",
+      "shieldConversion": "consumedShield*conversionCoefficient*targetMitigation only; no second S or route or crit multiplication"
+    },
+    "dotCashout": "consume fraction of already-snapshotted remaining pre-mitigation DOT budget; apply target current resistance once at cashout; no extra S/rank/route/crit multiplication",
+    "derivedTargeting": {
+      "W_H01": "same root-basic actual hit set max3, no extra outer fan",
+      "W_H03": "only same root-basic primary if actually hit",
+      "W_H02": "raw total budget=consumedShield*0.8; split equally among same root-active actual hit set max3; no new area or target search; all miss loses old shield and deals0",
+      "M_H01": "0.6S per same root-active actually hit target max3; no second radius or target search",
+      "M_H02": "0.6S per same root-active actually hit target max3; no new target search",
+      "M_H03": "only charged root-basic tracked primary if actually hit; old remaining DOT budget, no extra area"
+    },
+    "firefieldGeometry": {
+      "classId": "M_C01",
+      "center": "primary root-active impact point",
+      "radius": 2,
+      "durationSeconds": 2,
+      "tickSeconds": [
+        1,
+        2
+      ],
+      "targetCap": 3,
+      "replacement": "old field disappears without extra tick"
+    }
+  },
+  "validationBoundary": {
+    "gameplayRun": false,
+    "balanceProven": false,
+    "reserveBudgeted": false,
+    "legacy15TestsCoverNewSystem": false
+  },
+  "ui": {
+    "autoAim": "nearest valid target in range, tie by enemyId; fixed to primary at accepted cast start; area hits up to 3; no precision angle required",
+    "recipeVisibleFromLevel": 1,
+    "recipeShows": [
+      "route",
+      "materials and current rank",
+      "minimum level",
+      "paid point gap",
+      "trial status",
+      "lock warning"
+    ],
+    "confirmations": {
+      "route": "preview and cancel before irreversible confirm",
+      "awakening": "normal and hidden mutually exclusive; cancel changes nothing"
+    },
+    "respec": "replace one exclusive talent rank3 with its partner rank3 in one 3-point transaction; cannot cross route/class; shared starter rank1 preserved",
+    "feedback": [
+      "shield amount/expiry and distinct break-vs-consume animation",
+      "slow snowflake/print plus duration",
+      "DOT next tick and remaining duration",
+      "boss immune soft-control replaced by curse mark/effective vulnerability icon",
+      "mana current/required exact cost; failed validation explains missing mana/cooldown/target",
+      "permanent route and awakening two-stage preview/confirm/cancel",
+      "primary-target ring and current-target curse count/3/cashoutReady; retarget reset message"
+    ]
+  },
+  "persistence": {
+    "permanent": [
+      "baseClass",
+      "level",
+      "xp",
+      "learnedRankArchive",
+      "pointAllocations",
+      "lockedRoute",
+      "lockedAwakening",
+      "trialCompletion",
+      "equipment"
+    ],
+    "checkpointAtomicSnapshot": [
+      "hp",
+      "mana",
+      "cooldownsRemaining",
+      "enemies",
+      "temporaryResources",
+      "dotBudgetsAndTimers",
+      "targetCounters",
+      "rewardEventCursor",
+      "runId"
+    ],
+    "restore": "restore one whole checkpoint; unpersisted post-checkpoint segment damage/costs/rewards all roll back together; no refund/CD clear while retaining enemy damage or rewards",
+    "rewardIdempotencyKey": [
+      "runId",
+      "eventId"
+    ],
+    "settledGrowthMeaning": "atomically persisted only",
+    "offlineProgress": "none; resume saved cooldown timers and mana exactly",
+    "newRunReset": "base hp/max mana and clear combat temporary state; retained permanent growth"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "date": "2026-10-24T09:28:02.124Z",
+  "browser": "155.0.8059.85",
+  "viewport": {
+    "width": 1265,
+    "height": 712
+  },
+  "state": {
+    "ready": true,
+    "revision": "run-tachi-v3-grounded",
+    "playing": true,
+    "speed": 1,
+    "frame": 1,
+    "elapsed": 0,
+    "loopMs": 640,
+    "loops": 0,
+    "groundY": 460,
+    "frameCount": 8,
+    "history": [
+      {
+        "frame": 1,
+        "elapsed": 0,
+        "loops": 0
+      }
+    ]
+  },
+  "positions": {
+    "stage": {
+      "x": 83.5,
+      "y": 107,
+      "width": 1098,
+      "height": 412,
+      "bottom": 519
+    },
+    "play": {
+      "x": 82.5,
+      "y": 532,
+      "width": 62,
+      "height": 39,
+      "bottom": 571
+    },
+    "normal": {
+      "x": 343.5,
+      "y": 532,
+      "width": 62,
+      "height": 39,
+      "bottom": 571
+    },
+    "half": {
+      "x": 414.5,
+      "y": 532,
+      "width": 62,
+      "height": 39,
+      "bottom": 571
+    },
+    "timeline": {
+      "x": 82.5,
+      "y": 581,
+      "width": 1100,
+      "height": 39,
+      "bottom": 620
+    }
+  },
+  "loadedAndPlaying": true,
+  "errors": [],
+  "failed": [],
+  "scope": "Focused grounded revision load, 640ms timing and one-screen layout check; previous v3 full playback/control results are historical, not rerun for grounded."
+}

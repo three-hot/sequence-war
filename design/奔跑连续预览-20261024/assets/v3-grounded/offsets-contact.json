@@ -1,0 +1,216 @@
+{
+  "revision": "run-tachi-v3-grounded",
+  "groundY": 460,
+  "source": "../v3/frames/",
+  "sourceUnchanged": true,
+  "frames": [
+    {
+      "frame": 1,
+      "contact": [
+        367,
+        452
+      ],
+      "roi": [
+        330,
+        465,
+        410,
+        470
+      ],
+      "dy": 8,
+      "foot": "right-near stance sole",
+      "dx": 0,
+      "scale": 1,
+      "groundY": 460,
+      "alphaThreshold": 128,
+      "contactAfter": [
+        367,
+        460
+      ],
+      "lostPixels": 0,
+      "beforeSoleOrLowestY": 452,
+      "afterSoleOrLowestY": 460,
+      "airGapPx": 0,
+      "basis": "User-authorized foot ROI; lowest alpha>=128 pixel in sole/toe region; dy=460-contact.y"
+    },
+    {
+      "frame": 2,
+      "contact": [
+        279,
+        460
+      ],
+      "roi": [
+        200,
+        330,
+        410,
+        470
+      ],
+      "dy": 0,
+      "foot": "right-near support sole",
+      "dx": 0,
+      "scale": 1,
+      "groundY": 460,
+      "alphaThreshold": 128,
+      "contactAfter": [
+        279,
+        460
+      ],
+      "lostPixels": 0,
+      "beforeSoleOrLowestY": 460,
+      "afterSoleOrLowestY": 460,
+      "airGapPx": 0,
+      "basis": "User-authorized foot ROI; lowest alpha>=128 pixel in sole/toe region; dy=460-contact.y"
+    },
+    {
+      "frame": 3,
+      "contact": [
+        139,
+        459
+      ],
+      "roi": [
+        85,
+        170,
+        410,
+        470
+      ],
+      "dy": 1,
+      "foot": "right-near rear toe push-off",
+      "dx": 0,
+      "scale": 1,
+      "groundY": 460,
+      "alphaThreshold": 128,
+      "contactAfter": [
+        139,
+        460
+      ],
+      "lostPixels": 0,
+      "beforeSoleOrLowestY": 459,
+      "afterSoleOrLowestY": 460,
+      "airGapPx": 0,
+      "basis": "User-authorized foot ROI; lowest alpha>=128 pixel in sole/toe region; dy=460-contact.y"
+    },
+    {
+      "frame": 4,
+      "contact": null,
+      "dy": 5,
+      "foot": "airborne",
+      "neighbors": [
+        3,
+        5
+      ],
+      "basis": "(1+9)/2=5; preserve airborne height",
+      "dx": 0,
+      "scale": 1,
+      "groundY": 460,
+      "alphaThreshold": 128,
+      "contactAfter": null,
+      "lostPixels": 0,
+      "beforeSoleOrLowestY": 432,
+      "afterSoleOrLowestY": 437,
+      "airGapPx": 23
+    },
+    {
+      "frame": 5,
+      "contact": [
+        373,
+        451
+      ],
+      "roi": [
+        330,
+        470,
+        410,
+        470
+      ],
+      "dy": 9,
+      "foot": "left-far stance sole",
+      "dx": 0,
+      "scale": 1,
+      "groundY": 460,
+      "alphaThreshold": 128,
+      "contactAfter": [
+        373,
+        460
+      ],
+      "lostPixels": 0,
+      "beforeSoleOrLowestY": 451,
+      "afterSoleOrLowestY": 460,
+      "airGapPx": 0,
+      "basis": "User-authorized foot ROI; lowest alpha>=128 pixel in sole/toe region; dy=460-contact.y"
+    },
+    {
+      "frame": 6,
+      "contact": [
+        289,
+        453
+      ],
+      "roi": [
+        200,
+        330,
+        410,
+        470
+      ],
+      "dy": 7,
+      "foot": "left-far support sole",
+      "dx": 0,
+      "scale": 1,
+      "groundY": 460,
+      "alphaThreshold": 128,
+      "contactAfter": [
+        289,
+        460
+      ],
+      "lostPixels": 0,
+      "beforeSoleOrLowestY": 453,
+      "afterSoleOrLowestY": 460,
+      "airGapPx": 0,
+      "basis": "User-authorized foot ROI; lowest alpha>=128 pixel in sole/toe region; dy=460-contact.y"
+    },
+    {
+      "frame": 7,
+      "contact": [
+        177,
+        454
+      ],
+      "roi": [
+        100,
+        180,
+        410,
+        470
+      ],
+      "dy": 6,
+      "foot": "left-far rear toe push-off",
+      "dx": 0,
+      "scale": 1,
+      "groundY": 460,
+      "alphaThreshold": 128,
+      "contactAfter": [
+        177,
+        460
+      ],
+      "lostPixels": 0,
+      "beforeSoleOrLowestY": 454,
+      "afterSoleOrLowestY": 460,
+      "airGapPx": 0,
+      "basis": "User-authorized foot ROI; lowest alpha>=128 pixel in sole/toe region; dy=460-contact.y"
+    },
+    {
+      "frame": 8,
+      "contact": null,
+      "dy": 7,
+      "foot": "airborne",
+      "neighbors": [
+        7,
+        1
+      ],
+      "basis": "(6+8)/2=7; preserve airborne height",
+      "dx": 0,
+      "scale": 1,
+      "groundY": 460,
+      "alphaThreshold": 128,
+      "contactAfter": null,
+      "lostPixels": 0,
+      "beforeSoleOrLowestY": 441,
+      "afterSoleOrLowestY": 448,
+      "airGapPx": 12
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "duration": "14.000000",
+  "width": 1280,
+  "height": 720,
+  "fps": "30/1",
+  "frames": "420",
+  "files": [
+    {
+      "name": "normal",
+      "t": 0.7,
+      "pose": 3,
+      "file": "E:\\project\\硅基拍档-output\\研究\\序列战争风格-H5-20261020\\design\\横斩动作演示-20261024\\qc\\normal.png",
+      "sha256": "8713e81858f8257589d19796545da2f82697eba57925d28aefd62abac9d935ba"
+    },
+    {
+      "name": "hit",
+      "t": 0.8666667,
+      "pose": 7,
+      "file": "E:\\project\\硅基拍档-output\\研究\\序列战争风格-H5-20261020\\design\\横斩动作演示-20261024\\qc\\hit.png",
+      "sha256": "b4759b35736ca0ca93e89afcb5fab1a3d22251c80ca42f58f691ad31a1e6bd69"
+    },
+    {
+      "name": "recovery",
+      "t": 1.2,
+      "pose": 12,
+      "file": "E:\\project\\硅基拍档-output\\研究\\序列战争风格-H5-20261020\\design\\横斩动作演示-20261024\\qc\\recovery.png",
+      "sha256": "4c24fbc66e6acdac36977026a5540761d387a4d5c2ad324dedb5fa669e21c9f9"
+    },
+    {
+      "name": "slow",
+      "t": 6.8666667,
+      "pose": 7,
+      "file": "E:\\project\\硅基拍档-output\\研究\\序列战争风格-H5-20261020\\design\\横斩动作演示-20261024\\qc\\slow.png",
+      "sha256": "22b124572e6a72738c103e2d7bcf5272713795dd311ac67443c13f0676c526e7"
+    },
+    {
+      "name": "no-fx",
+      "t": 10.8666667,
+      "pose": 7,
+      "file": "E:\\project\\硅基拍档-output\\研究\\序列战争风格-H5-20261020\\design\\横斩动作演示-20261024\\qc\\no-fx.png",
+      "sha256": "15da60e5a0cb5506cbc9cd5f8f1456a7e4bfbf4e3c889da5496ff7464f36a693"
+    },
+    {
+      "name": "dense-00",
+      "t": 0.6666667,
+      "pose": 2,
+      "file": "E:\\project\\硅基拍档-output\\研究\\序列战争风格-H5-20261020\\design\\横斩动作演示-20261024\\qc\\dense-00.png",
+      "sha256": "cc538ae4264228854ad7f786e9ad6f773c64fdc1fdbd05f343c66f8dcce07bf4"
+    },
+    {
+      "name": "dense-01",
+      "t": 0.7000000333333333,
+      "pose": 3,
+      "file": "E:\\project\\硅基拍档-output\\研究\\序列战争风格-H5-20261020\\design\\横斩动作演示-20261024\\qc\\dense-01.png",
+      "sha256": "8713e81858f8257589d19796545da2f82697eba57925d28aefd62abac9d935ba"
+    },
+    {
+      "name": "dense-02",
+      "t": 0.7333333666666666,
+      "pose": 3,
+      "file": "E:\\project\\硅基拍档-output\\研究\\序列战争风格-H5-20261020\\design\\横斩动作演示-20261024\\qc\\dense-02.png",
+      "sha256": "26089e486d78a8098a8410b6f20f55fc915edcd201b3c928c32b05edd4b7969f"
+    },
+    {
+      "name": "dense-03",
+      "t": 0.7666666999999999,
+      "pose": 4,
+      "file": "E:\\project\\硅基拍档-output\\研究\\序列战争风格-H5-20261020\\design\\横斩动作演示-20261024\\qc\\dense-03.png",
+      "sha256": "ee5ba241b34207227b6927ad363584c5dabc35759191e461bc0d98e6e549509f"
+    },
+    {
+      "name": "dense-04",
+      "t": 0.8000000333333332,
+      "pose": 5,
+      "file": "E:\\project\\硅基拍档-output\\研究\\序列战争风格-H5-20261020\\design\\横斩动作演示-20261024\\qc\\dense-04.png",
+      "sha256": "58fee5ff5f6fb327cd1c20c464cc19ee39104d2aeb392cda30694e81db0d3565"
+    },
+    {
+      "name": "dense-05",
+      "t": 0.8333333666666666,
+      "pose": 6,
+      "file": "E:\\project\\硅基拍档-output\\研究\\序列战争风格-H5-20261020\\design\\横斩动作演示-20261024\\qc\\dense-05.png",
+      "sha256": "5712e7d9a0d4f92472628d72689b95b77d22a196849a695767c4a33c7bfaea25"
+    },
+    {
+      "name": "dense-06",
+      "t": 0.8666666999999999,
+      "pose": 7,
+      "file": "E:\\project\\硅基拍档-output\\研究\\序列战争风格-H5-20261020\\design\\横斩动作演示-20261024\\qc\\dense-06.png",
+      "sha256": "b4759b35736ca0ca93e89afcb5fab1a3d22251c80ca42f58f691ad31a1e6bd69"
+    },
+    {
+      "name": "dense-07",
+      "t": 0.9000000333333333,
+      "pose": 7,
+      "file": "E:\\project\\硅基拍档-output\\研究\\序列战争风格-H5-20261020\\design\\横斩动作演示-20261024\\qc\\dense-07.png",
+      "sha256": "ffc82cb4fec090af2933882da06b95aa602bde8605b89a204cd6ca243fa85703"
+    },
+    {
+      "name": "dense-08",
+      "t": 0.9333333666666666,
+      "pose": 8,
+      "file": "E:\\project\\硅基拍档-output\\研究\\序列战争风格-H5-20261020\\design\\横斩动作演示-20261024\\qc\\dense-08.png",
+      "sha256": "01e776f5cb4b377311e53e7f57c5d3ced9531bcc049c324dc536d2e546e2c32e"
+    },
+    {
+      "name": "dense-09",
+      "t": 0.9666667,
+      "pose": 9,
+      "file": "E:\\project\\硅基拍档-output\\研究\\序列战争风格-H5-20261020\\design\\横斩动作演示-20261024\\qc\\dense-09.png",
+      "sha256": "a3bef31abe01e9841b8f5b2835e40d3d1b78b0e0d751491ad716aa3985942a92"
+    }
+  ],
+  "normalDistinct": 12,
+  "slowDistinct": 12,
+  "sourceSha256": "e41fd980539488d057f3eb2af2f0c97e3151e862b6ca09af319786930ed9faf7",
+  "videoBytes": 1645617
+}

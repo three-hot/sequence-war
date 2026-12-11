@@ -1,0 +1,136 @@
+[
+  {
+    "contact": [
+      381,
+      467
+    ],
+    "dy": -7,
+    "roi": [
+      330,
+      480,
+      350,
+      511
+    ],
+    "basis": "explicit stance boot / push-off toe ROI, lowest alpha>=128",
+    "frame": 1,
+    "lostPixels": 0,
+    "contactAfter": [
+      381,
+      460
+    ]
+  },
+  {
+    "contact": [
+      293,
+      471
+    ],
+    "dy": -11,
+    "roi": [
+      180,
+      350,
+      350,
+      511
+    ],
+    "basis": "explicit stance boot / push-off toe ROI, lowest alpha>=128",
+    "frame": 2,
+    "lostPixels": 0,
+    "contactAfter": [
+      293,
+      460
+    ]
+  },
+  {
+    "contact": [
+      166,
+      478
+    ],
+    "dy": -18,
+    "roi": [
+      85,
+      220,
+      350,
+      511
+    ],
+    "basis": "explicit stance boot / push-off toe ROI, lowest alpha>=128",
+    "frame": 3,
+    "lostPixels": 0,
+    "contactAfter": [
+      166,
+      460
+    ]
+  },
+  {
+    "contact": null,
+    "dy": 0,
+    "basis": "airborne; interpolate offsets of phase3 and5",
+    "frame": 4,
+    "lostPixels": 0
+  },
+  {
+    "contact": [
+      382,
+      442
+    ],
+    "dy": 18,
+    "roi": [
+      330,
+      480,
+      350,
+      511
+    ],
+    "basis": "explicit stance boot / push-off toe ROI, lowest alpha>=128",
+    "frame": 5,
+    "lostPixels": 0,
+    "contactAfter": [
+      382,
+      460
+    ]
+  },
+  {
+    "contact": [
+      267,
+      440
+    ],
+    "dy": 20,
+    "roi": [
+      170,
+      340,
+      350,
+      511
+    ],
+    "basis": "explicit stance boot / push-off toe ROI, lowest alpha>=128",
+    "frame": 6,
+    "lostPixels": 0,
+    "contactAfter": [
+      267,
+      460
+    ]
+  },
+  {
+    "contact": [
+      160,
+      441
+    ],
+    "dy": 19,
+    "roi": [
+      85,
+      220,
+      350,
+      511
+    ],
+    "basis": "explicit stance boot / push-off toe ROI, lowest alpha>=128",
+    "frame": 7,
+    "lostPixels": 0,
+    "contactAfter": [
+      160,
+      460
+    ]
+  },
+  {
+    "contact": null,
+    "dy": 6,
+    "basis": "airborne; interpolate offsets of phase7 and1",
+    "frame": 8,
+    "lostPixels": 0
+  }
+]

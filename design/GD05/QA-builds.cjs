@@ -1,0 +1,9 @@
+﻿'use strict';
+const fs=require('node:fs'),assert=require('node:assert/strict'),crypto=require('node:crypto');
+const text=fs.readFileSync(require('node:path').join(__dirname,'角色规则-manifest.json'),'utf8').replace(/^\uFEFF/,'');const m=JSON.parse(text),skills=new Map(m.skills.map(s=>[s.id,s]));
+let results=[];
+for(const b of m.builds){const r=m.routes.find(r=>r.id===b.routeId),alloc=new Map(b.allocations.map(x=>[x.id,x.rank]));let paid=0;for(const a of b.allocations){const s=skills.get(a.id);assert.ok(s);assert.ok(s.routes.includes(b.routeId));assert.ok(a.rank<=s.maxRank);paid+=Math.max(0,a.rank-s.freeRank)*s.pointCost;for(const p of s.prerequisites||[])assert.ok(alloc.get(p.id)>=p.rank);}
+assert.equal(skills.get(b.activeSkillId).type,'active');assert.ok(alloc.get(b.activeSkillId)>0);assert.equal(new Set(b.passiveSkillIds).size,3);for(const id of b.passiveSkillIds){assert.equal(skills.get(id).type,'passive');assert.ok(alloc.get(id)>0);}assert.equal(paid,12);
+const a=r.specializationSkillIds.map(id=>skills.get(id));assert.equal(a.length,2);assert.equal(a[0].exclusiveGroup,a[1].exclusiveGroup);const chosen=a.find(s=>alloc.get(s.id)>0),alternative=skills.get(b.alternativeTalentId);assert.ok(chosen&&alternative);assert.notEqual(chosen.id,alternative.id);assert.equal(chosen.pointCost,alternative.pointCost);assert.equal(chosen.maxRank,alternative.maxRank);for(const c of m.classes.filter(c=>c.id===b.classId))for(const p of c.requiredSkills)assert.ok(alloc.get(p.id)>=p.rank);
+results.push({id:b.id,paid,active:b.activeSkillId,passive:b.passiveSkillIds,switch:`refund ${chosen.id} rank${alloc.get(chosen.id)} -> ${alternative.id} same rank`});}
+console.log(JSON.stringify({manifestSHA256:crypto.createHash('sha256').update(text).digest('hex'),skills:m.skills.length,builds:results,pass:true,boundary:'static allocation checks only; not gameplay, UI or balance'},null,2));

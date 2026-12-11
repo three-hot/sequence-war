@@ -1,0 +1,704 @@
+﻿{
+    "probe":  {
+                  "streams":  [
+                                  {
+                                      "index":  0,
+                                      "codec_name":  "h264",
+                                      "codec_long_name":  "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+                                      "profile":  "High",
+                                      "codec_type":  "video",
+                                      "codec_tag_string":  "avc1",
+                                      "codec_tag":  "0x31637661",
+                                      "mime_codec_string":  "avc1.64001f",
+                                      "width":  1280,
+                                      "height":  720,
+                                      "coded_width":  1280,
+                                      "coded_height":  720,
+                                      "has_b_frames":  0,
+                                      "sample_aspect_ratio":  "1:1",
+                                      "display_aspect_ratio":  "16:9",
+                                      "pix_fmt":  "yuv420p",
+                                      "level":  31,
+                                      "color_range":  "tv",
+                                      "color_space":  "bt709",
+                                      "color_transfer":  "bt709",
+                                      "color_primaries":  "bt709",
+                                      "chroma_location":  "left",
+                                      "field_order":  "progressive",
+                                      "is_avc":  "true",
+                                      "nal_length_size":  "4",
+                                      "id":  "0x1",
+                                      "r_frame_rate":  "30/1",
+                                      "avg_frame_rate":  "30/1",
+                                      "time_base":  "1/15360",
+                                      "start_pts":  0,
+                                      "start_time":  "0.000000",
+                                      "duration_ts":  307200,
+                                      "duration":  "20.000000",
+                                      "bit_rate":  "2779874",
+                                      "bits_per_raw_sample":  "8",
+                                      "nb_frames":  "600",
+                                      "extradata_size":  50,
+                                      "disposition":  {
+                                                          "default":  1,
+                                                          "dub":  0,
+                                                          "original":  0,
+                                                          "comment":  0,
+                                                          "lyrics":  0,
+                                                          "karaoke":  0,
+                                                          "forced":  0,
+                                                          "hearing_impaired":  0,
+                                                          "visual_impaired":  0,
+                                                          "clean_effects":  0,
+                                                          "attached_pic":  0,
+                                                          "timed_thumbnails":  0,
+                                                          "non_diegetic":  0,
+                                                          "captions":  0,
+                                                          "descriptions":  0,
+                                                          "metadata":  0,
+                                                          "dependent":  0,
+                                                          "still_image":  0,
+                                                          "multilayer":  0
+                                                      },
+                                      "tags":  {
+                                                   "language":  "und",
+                                                   "handler_name":  "VideoHandler",
+                                                   "encoder":  "Lavc63.1.101 libx264"
+                                               }
+                                  },
+                                  {
+                                      "index":  1,
+                                      "codec_name":  "aac",
+                                      "codec_long_name":  "AAC (Advanced Audio Coding)",
+                                      "profile":  "LC",
+                                      "codec_type":  "audio",
+                                      "codec_tag_string":  "mp4a",
+                                      "codec_tag":  "0x6134706d",
+                                      "mime_codec_string":  "mp4a.40.2",
+                                      "sample_fmt":  "fltp",
+                                      "sample_rate":  "48000",
+                                      "channels":  2,
+                                      "channel_layout":  "stereo",
+                                      "bits_per_sample":  0,
+                                      "initial_padding":  1024,
+                                      "id":  "0x2",
+                                      "r_frame_rate":  "0/0",
+                                      "avg_frame_rate":  "0/0",
+                                      "time_base":  "1/48000",
+                                      "start_pts":  0,
+                                      "start_time":  "0.000000",
+                                      "duration_ts":  960000,
+                                      "duration":  "20.000000",
+                                      "bit_rate":  "86327",
+                                      "nb_frames":  "939",
+                                      "extradata_size":  5,
+                                      "disposition":  {
+                                                          "default":  1,
+                                                          "dub":  0,
+                                                          "original":  0,
+                                                          "comment":  0,
+                                                          "lyrics":  0,
+                                                          "karaoke":  0,
+                                                          "forced":  0,
+                                                          "hearing_impaired":  0,
+                                                          "visual_impaired":  0,
+                                                          "clean_effects":  0,
+                                                          "attached_pic":  0,
+                                                          "timed_thumbnails":  0,
+                                                          "non_diegetic":  0,
+                                                          "captions":  0,
+                                                          "descriptions":  0,
+                                                          "metadata":  0,
+                                                          "dependent":  0,
+                                                          "still_image":  0,
+                                                          "multilayer":  0
+                                                      },
+                                      "tags":  {
+                                                   "language":  "und",
+                                                   "handler_name":  "SoundHandler"
+                                               }
+                                  }
+                              ],
+                  "format":  {
+                                 "filename":  "E:\\project\\硅基拍档-output\\研究\\序列战争风格-H5-20261020\\design\\六连刀动作演示-20261024\\renders\\六连刀连续动作演示-v1.mp4",
+                                 "nb_streams":  2,
+                                 "nb_programs":  0,
+                                 "nb_stream_groups":  0,
+                                 "format_name":  "mov,mp4,m4a,3gp,3g2,mj2",
+                                 "format_long_name":  "QuickTime / MOV",
+                                 "start_time":  "0.000000",
+                                 "duration":  "20.000000",
+                                 "size":  "7184758",
+                                 "bit_rate":  "2873903",
+                                 "probe_score":  100,
+                                 "tags":  {
+                                              "minor_version":  "512;512",
+                                              "major_brand":  "isom;isom",
+                                              "compatible_brands":  "isomiso2avc1mp41;isomiso2avc1mp41",
+                                              "hyperframes_version":  "0.8.114",
+                                              "hyperframes_renderer":  "hyperframes",
+                                              "encoder":  "Lavf63.1.101"
+                                          }
+                             }
+              },
+    "frame_range":  {
+                        "fps":  30,
+                        "last":  114,
+                        "first":  0,
+                        "count":  115
+                    },
+    "groups":  [
+                   {
+                       "frames":  [
+                                      {
+                                          "time_s":  0,
+                                          "frame":  0
+                                      },
+                                      {
+                                          "time_s":  0.033,
+                                          "frame":  1
+                                      },
+                                      {
+                                          "time_s":  0.067,
+                                          "frame":  2
+                                      },
+                                      {
+                                          "time_s":  0.1,
+                                          "frame":  3
+                                      },
+                                      {
+                                          "time_s":  0.133,
+                                          "frame":  4
+                                      },
+                                      {
+                                          "time_s":  0.167,
+                                          "frame":  5
+                                      },
+                                      {
+                                          "time_s":  0.2,
+                                          "frame":  6
+                                      },
+                                      {
+                                          "time_s":  0.233,
+                                          "frame":  7
+                                      },
+                                      {
+                                          "time_s":  0.267,
+                                          "frame":  8
+                                      },
+                                      {
+                                          "time_s":  0.3,
+                                          "frame":  9
+                                      },
+                                      {
+                                          "time_s":  0.333,
+                                          "frame":  10
+                                      },
+                                      {
+                                          "time_s":  0.367,
+                                          "frame":  11
+                                      },
+                                      {
+                                          "time_s":  0.4,
+                                          "frame":  12
+                                      },
+                                      {
+                                          "time_s":  0.433,
+                                          "frame":  13
+                                      },
+                                      {
+                                          "time_s":  0.467,
+                                          "frame":  14
+                                      }
+                                  ],
+                       "name":  "斜劈",
+                       "page":  "sheet-01-斜劈.png"
+                   },
+                   {
+                       "frames":  [
+                                      {
+                                          "time_s":  0.5,
+                                          "frame":  15
+                                      },
+                                      {
+                                          "time_s":  0.533,
+                                          "frame":  16
+                                      },
+                                      {
+                                          "time_s":  0.567,
+                                          "frame":  17
+                                      },
+                                      {
+                                          "time_s":  0.6,
+                                          "frame":  18
+                                      },
+                                      {
+                                          "time_s":  0.633,
+                                          "frame":  19
+                                      },
+                                      {
+                                          "time_s":  0.667,
+                                          "frame":  20
+                                      },
+                                      {
+                                          "time_s":  0.7,
+                                          "frame":  21
+                                      },
+                                      {
+                                          "time_s":  0.733,
+                                          "frame":  22
+                                      },
+                                      {
+                                          "time_s":  0.767,
+                                          "frame":  23
+                                      },
+                                      {
+                                          "time_s":  0.8,
+                                          "frame":  24
+                                      },
+                                      {
+                                          "time_s":  0.833,
+                                          "frame":  25
+                                      },
+                                      {
+                                          "time_s":  0.867,
+                                          "frame":  26
+                                      },
+                                      {
+                                          "time_s":  0.9,
+                                          "frame":  27
+                                      },
+                                      {
+                                          "time_s":  0.933,
+                                          "frame":  28
+                                      },
+                                      {
+                                          "time_s":  0.967,
+                                          "frame":  29
+                                      }
+                                  ],
+                       "name":  "反撩",
+                       "page":  "sheet-02-反撩.png"
+                   },
+                   {
+                       "frames":  [
+                                      {
+                                          "time_s":  1,
+                                          "frame":  30
+                                      },
+                                      {
+                                          "time_s":  1.033,
+                                          "frame":  31
+                                      },
+                                      {
+                                          "time_s":  1.067,
+                                          "frame":  32
+                                      },
+                                      {
+                                          "time_s":  1.1,
+                                          "frame":  33
+                                      },
+                                      {
+                                          "time_s":  1.133,
+                                          "frame":  34
+                                      },
+                                      {
+                                          "time_s":  1.167,
+                                          "frame":  35
+                                      },
+                                      {
+                                          "time_s":  1.2,
+                                          "frame":  36
+                                      },
+                                      {
+                                          "time_s":  1.233,
+                                          "frame":  37
+                                      },
+                                      {
+                                          "time_s":  1.267,
+                                          "frame":  38
+                                      },
+                                      {
+                                          "time_s":  1.3,
+                                          "frame":  39
+                                      },
+                                      {
+                                          "time_s":  1.333,
+                                          "frame":  40
+                                      },
+                                      {
+                                          "time_s":  1.367,
+                                          "frame":  41
+                                      },
+                                      {
+                                          "time_s":  1.4,
+                                          "frame":  42
+                                      },
+                                      {
+                                          "time_s":  1.433,
+                                          "frame":  43
+                                      },
+                                      {
+                                          "time_s":  1.467,
+                                          "frame":  44
+                                      },
+                                      {
+                                          "time_s":  1.5,
+                                          "frame":  45
+                                      },
+                                      {
+                                          "time_s":  1.533,
+                                          "frame":  46
+                                      },
+                                      {
+                                          "time_s":  1.567,
+                                          "frame":  47
+                                      }
+                                  ],
+                       "name":  "横扫",
+                       "page":  "sheet-03-横扫.png"
+                   },
+                   {
+                       "frames":  [
+                                      {
+                                          "time_s":  1.6,
+                                          "frame":  48
+                                      },
+                                      {
+                                          "time_s":  1.633,
+                                          "frame":  49
+                                      },
+                                      {
+                                          "time_s":  1.667,
+                                          "frame":  50
+                                      },
+                                      {
+                                          "time_s":  1.7,
+                                          "frame":  51
+                                      },
+                                      {
+                                          "time_s":  1.733,
+                                          "frame":  52
+                                      },
+                                      {
+                                          "time_s":  1.767,
+                                          "frame":  53
+                                      },
+                                      {
+                                          "time_s":  1.8,
+                                          "frame":  54
+                                      },
+                                      {
+                                          "time_s":  1.833,
+                                          "frame":  55
+                                      },
+                                      {
+                                          "time_s":  1.867,
+                                          "frame":  56
+                                      },
+                                      {
+                                          "time_s":  1.9,
+                                          "frame":  57
+                                      },
+                                      {
+                                          "time_s":  1.933,
+                                          "frame":  58
+                                      },
+                                      {
+                                          "time_s":  1.967,
+                                          "frame":  59
+                                      },
+                                      {
+                                          "time_s":  2,
+                                          "frame":  60
+                                      },
+                                      {
+                                          "time_s":  2.033,
+                                          "frame":  61
+                                      },
+                                      {
+                                          "time_s":  2.067,
+                                          "frame":  62
+                                      },
+                                      {
+                                          "time_s":  2.1,
+                                          "frame":  63
+                                      },
+                                      {
+                                          "time_s":  2.133,
+                                          "frame":  64
+                                      },
+                                      {
+                                          "time_s":  2.167,
+                                          "frame":  65
+                                      }
+                                  ],
+                       "name":  "回身下劈",
+                       "page":  "sheet-04-回身下劈.png"
+                   },
+                   {
+                       "frames":  [
+                                      {
+                                          "time_s":  2.2,
+                                          "frame":  66
+                                      },
+                                      {
+                                          "time_s":  2.233,
+                                          "frame":  67
+                                      },
+                                      {
+                                          "time_s":  2.267,
+                                          "frame":  68
+                                      },
+                                      {
+                                          "time_s":  2.3,
+                                          "frame":  69
+                                      },
+                                      {
+                                          "time_s":  2.333,
+                                          "frame":  70
+                                      },
+                                      {
+                                          "time_s":  2.367,
+                                          "frame":  71
+                                      },
+                                      {
+                                          "time_s":  2.4,
+                                          "frame":  72
+                                      },
+                                      {
+                                          "time_s":  2.433,
+                                          "frame":  73
+                                      },
+                                      {
+                                          "time_s":  2.467,
+                                          "frame":  74
+                                      },
+                                      {
+                                          "time_s":  2.5,
+                                          "frame":  75
+                                      },
+                                      {
+                                          "time_s":  2.533,
+                                          "frame":  76
+                                      },
+                                      {
+                                          "time_s":  2.567,
+                                          "frame":  77
+                                      },
+                                      {
+                                          "time_s":  2.6,
+                                          "frame":  78
+                                      },
+                                      {
+                                          "time_s":  2.633,
+                                          "frame":  79
+                                      },
+                                      {
+                                          "time_s":  2.667,
+                                          "frame":  80
+                                      },
+                                      {
+                                          "time_s":  2.7,
+                                          "frame":  81
+                                      },
+                                      {
+                                          "time_s":  2.733,
+                                          "frame":  82
+                                      },
+                                      {
+                                          "time_s":  2.767,
+                                          "frame":  83
+                                      },
+                                      {
+                                          "time_s":  2.8,
+                                          "frame":  84
+                                      }
+                                  ],
+                       "name":  "沉身上挑",
+                       "page":  "sheet-05-沉身上挑.png"
+                   },
+                   {
+                       "frames":  [
+                                      {
+                                          "time_s":  2.833,
+                                          "frame":  85
+                                      },
+                                      {
+                                          "time_s":  2.867,
+                                          "frame":  86
+                                      },
+                                      {
+                                          "time_s":  2.9,
+                                          "frame":  87
+                                      },
+                                      {
+                                          "time_s":  2.933,
+                                          "frame":  88
+                                      },
+                                      {
+                                          "time_s":  2.967,
+                                          "frame":  89
+                                      },
+                                      {
+                                          "time_s":  3,
+                                          "frame":  90
+                                      },
+                                      {
+                                          "time_s":  3.033,
+                                          "frame":  91
+                                      },
+                                      {
+                                          "time_s":  3.067,
+                                          "frame":  92
+                                      },
+                                      {
+                                          "time_s":  3.1,
+                                          "frame":  93
+                                      },
+                                      {
+                                          "time_s":  3.133,
+                                          "frame":  94
+                                      },
+                                      {
+                                          "time_s":  3.167,
+                                          "frame":  95
+                                      },
+                                      {
+                                          "time_s":  3.2,
+                                          "frame":  96
+                                      },
+                                      {
+                                          "time_s":  3.233,
+                                          "frame":  97
+                                      },
+                                      {
+                                          "time_s":  3.267,
+                                          "frame":  98
+                                      },
+                                      {
+                                          "time_s":  3.3,
+                                          "frame":  99
+                                      },
+                                      {
+                                          "time_s":  3.333,
+                                          "frame":  100
+                                      },
+                                      {
+                                          "time_s":  3.367,
+                                          "frame":  101
+                                      },
+                                      {
+                                          "time_s":  3.4,
+                                          "frame":  102
+                                      },
+                                      {
+                                          "time_s":  3.433,
+                                          "frame":  103
+                                      },
+                                      {
+                                          "time_s":  3.467,
+                                          "frame":  104
+                                      },
+                                      {
+                                          "time_s":  3.5,
+                                          "frame":  105
+                                      },
+                                      {
+                                          "time_s":  3.533,
+                                          "frame":  106
+                                      },
+                                      {
+                                          "time_s":  3.567,
+                                          "frame":  107
+                                      },
+                                      {
+                                          "time_s":  3.6,
+                                          "frame":  108
+                                      },
+                                      {
+                                          "time_s":  3.633,
+                                          "frame":  109
+                                      },
+                                      {
+                                          "time_s":  3.667,
+                                          "frame":  110
+                                      },
+                                      {
+                                          "time_s":  3.7,
+                                          "frame":  111
+                                      },
+                                      {
+                                          "time_s":  3.733,
+                                          "frame":  112
+                                      },
+                                      {
+                                          "time_s":  3.767,
+                                          "frame":  113
+                                      },
+                                      {
+                                          "time_s":  3.8,
+                                          "frame":  114
+                                      }
+                                  ],
+                       "name":  "落刀重砸",
+                       "page":  "sheet-06-落刀重砸.png"
+                   }
+               ],
+    "source_path":  "E:\\project\\硅基拍档-output\\研究\\序列战争风格-H5-20261020\\design\\六连刀动作演示-20261024\\renders\\六连刀连续动作演示-v1.mp4",
+    "crop":  {
+                 "y":  90,
+                 "width":  780,
+                 "reason":  "highest sword tip exceeds initial crop y=140; uniform fallback applied to all frames",
+                 "height":  540,
+                 "x":  250
+             },
+    "overview":  {
+                     "rows":  7,
+                     "path":  "overview.png",
+                     "columns":  6,
+                     "cell_width":  400,
+                     "sampled_frames":  [
+                                            0,
+                                            3,
+                                            6,
+                                            9,
+                                            12,
+                                            15,
+                                            18,
+                                            21,
+                                            24,
+                                            27,
+                                            30,
+                                            33,
+                                            36,
+                                            39,
+                                            42,
+                                            45,
+                                            48,
+                                            51,
+                                            54,
+                                            57,
+                                            60,
+                                            63,
+                                            66,
+                                            69,
+                                            72,
+                                            75,
+                                            78,
+                                            81,
+                                            84,
+                                            87,
+                                            90,
+                                            93,
+                                            96,
+                                            99,
+                                            102,
+                                            105,
+                                            108,
+                                            111,
+                                            114
+                                        ]
+                 },
+    "source_sha256":  "A039FEB7F6D78856A91EC2A17E472859224F80CF75BF1DCECF88052309E32530"
+}

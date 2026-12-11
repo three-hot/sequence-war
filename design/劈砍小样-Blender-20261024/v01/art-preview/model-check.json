@@ -1,0 +1,14 @@
+{
+  "mesh_objects": 107,
+  "base_vertices": 16805,
+  "errors": [],
+  "all_group_names_match_bones": true,
+  "all_vertices_normalized": true,
+  "weapon_grip": [
+    -0.62,
+    -0.18,
+    0.91
+  ],
+  "cape_panels": 3,
+  "notes": "Structural skinning check only; not a visual deformation approval."
+}

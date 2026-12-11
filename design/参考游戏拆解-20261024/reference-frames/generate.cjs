@@ -1,0 +1,5 @@
+﻿const {createCanvas,loadImage,GlobalFonts}=require('@napi-rs/canvas');
+const fs=require('fs'),path=require('path');
+GlobalFonts.registerFromPath('C:/Windows/Fonts/msyh.ttc','Microsoft YaHei');
+const base=path.resolve('design/参考游戏拆解-20261024/reference-frames');
+(async()=>{const files=fs.readdirSync(path.join(base,'frames')).filter(x=>/^f\d{3}\.png$/.test(x)).sort();const width=460,height=Math.round(460*1080/1844),labelH=30,cols=6,rows=Math.ceil(files.length/cols);const c=createCanvas(cols*width,rows*(height+labelH)),ctx=c.getContext('2d');ctx.fillStyle='#111820';ctx.fillRect(0,0,c.width,c.height);for(let i=0;i<files.length;i++){const im=await loadImage(path.join(base,'frames',files[i])),x=(i%cols)*width,y=Math.floor(i/cols)*(height+labelH);ctx.drawImage(im,0,0,im.width,im.height,x,y,width,height);ctx.fillStyle='#111820';ctx.fillRect(x,y+height,width,labelH);ctx.fillStyle='#fff';ctx.font='16px "Microsoft YaHei"';ctx.fillText(`t=${i*4}s`,x+9,y+21)}fs.writeFileSync(path.join(base,'overview.png'),c.toBuffer('image/png'))})().catch(e=>{console.error(e);process.exit(1)});

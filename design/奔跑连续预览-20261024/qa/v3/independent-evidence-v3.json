@@ -1,0 +1,164 @@
+{
+  "task": "RUN-TACHI-QA-01-v3",
+  "reviewer": "player-experience",
+  "date": "2026-10-24T09:19:00.683Z",
+  "revision": "run-tachi-v3",
+  "manifestSha256": "3e4e66a3d72f0261145707b1b3f57ad76b72dda94c6bbd411aa2577dc3c9c66b",
+  "servedManifestMatches": true,
+  "frames": [
+    {
+      "file": "v3/frames/run-01.png",
+      "width": 512,
+      "height": 512,
+      "durationMs": 80,
+      "sha256": "b9bdda70c66fd68a14e919d44365d46921a93f0677b6ce6c7d0a8b69ef958a34",
+      "httpHashMatches": true,
+      "alphaGt8BoundsInclusive": [
+        51,
+        65,
+        459,
+        453
+      ],
+      "edgePixelsAlphaGt8": 0
+    },
+    {
+      "file": "v3/frames/run-02.png",
+      "width": 512,
+      "height": 512,
+      "durationMs": 80,
+      "sha256": "504419e27cf9371ac2b93803ef1e4f43f3a2b427e3158f34074196651a9131e0",
+      "httpHashMatches": true,
+      "alphaGt8BoundsInclusive": [
+        41,
+        65,
+        441,
+        461
+      ],
+      "edgePixelsAlphaGt8": 0
+    },
+    {
+      "file": "v3/frames/run-03.png",
+      "width": 512,
+      "height": 512,
+      "durationMs": 80,
+      "sha256": "5e06e98692aa691dd2f2ccf31847fbbd0dd0fd97c4ac0375ed3065a8ad878b0d",
+      "httpHashMatches": true,
+      "alphaGt8BoundsInclusive": [
+        34,
+        64,
+        445,
+        460
+      ],
+      "edgePixelsAlphaGt8": 0
+    },
+    {
+      "file": "v3/frames/run-04.png",
+      "width": 512,
+      "height": 512,
+      "durationMs": 80,
+      "sha256": "a0f6549ad044c706f7f0ed2930473d531750dd9d12f959ba65cbcb53456ad947",
+      "httpHashMatches": true,
+      "alphaGt8BoundsInclusive": [
+        38,
+        63,
+        463,
+        433
+      ],
+      "edgePixelsAlphaGt8": 0
+    },
+    {
+      "file": "v3/frames/run-05.png",
+      "width": 512,
+      "height": 512,
+      "durationMs": 80,
+      "sha256": "39624350d75ed696fb2b3da24201f5f0c52d825541b1ed1fc83bd5884147658d",
+      "httpHashMatches": true,
+      "alphaGt8BoundsInclusive": [
+        48,
+        54,
+        462,
+        453
+      ],
+      "edgePixelsAlphaGt8": 0
+    },
+    {
+      "file": "v3/frames/run-06.png",
+      "width": 512,
+      "height": 512,
+      "durationMs": 80,
+      "sha256": "959f662356d54590f0e8f0098e602eaf5ccc0b6e7f7c0a097d4e5a6e9f60d9ea",
+      "httpHashMatches": true,
+      "alphaGt8BoundsInclusive": [
+        48,
+        54,
+        450,
+        454
+      ],
+      "edgePixelsAlphaGt8": 0
+    },
+    {
+      "file": "v3/frames/run-07.png",
+      "width": 512,
+      "height": 512,
+      "durationMs": 80,
+      "sha256": "2dc42e11596915d6072a8e378fe4b92e242a00c138b251cfa71913d5a4406dca",
+      "httpHashMatches": true,
+      "alphaGt8BoundsInclusive": [
+        36,
+        54,
+        461,
+        455
+      ],
+      "edgePixelsAlphaGt8": 0
+    },
+    {
+      "file": "v3/frames/run-08.png",
+      "width": 512,
+      "height": 512,
+      "durationMs": 80,
+      "sha256": "31e29b5a8dd2297e49e2866c6970804b6a0b03ca4b0600a350f9384081a1acdd",
+      "httpHashMatches": true,
+      "alphaGt8BoundsInclusive": [
+        32,
+        55,
+        460,
+        442
+      ],
+      "edgePixelsAlphaGt8": 0
+    }
+  ],
+  "technicalRecord": {
+    "executedBy": "tachi_run_preview",
+    "reviewerReadAndChecked": true,
+    "revision": "run-tachi-v3",
+    "loops": 10,
+    "historyCount": 81,
+    "allFramesSequential": true,
+    "boundaryCount": 10,
+    "halfSpeed": {
+      "wallWaitMs": 1350,
+      "animationAdvanceMs": 684.050000000002,
+      "start": 6623.7,
+      "end": 7307.750000000002
+    },
+    "pauseStable": true,
+    "step8to1": true,
+    "consoleErrors": [],
+    "failedRequests": []
+  },
+  "exports": [
+    {
+      "file": "exports/奔跑循环-原速.gif",
+      "sha256": "9e308c55b5551472f6778e78467a4b9e3c009856c165866eb9677a7a54ead591"
+    },
+    {
+      "file": "exports/奔跑循环-半速.gif",
+      "sha256": "61ceb93cd6fddaac7d4ccd70c76d65807eb965633d8f78a658a68c573cad885a"
+    },
+    {
+      "file": "exports/完整八帧联系表.png",
+      "sha256": "9696abe33d08902168e205bb756ea205fc215c5c98fc04c8dd9d4e1e394c7835"
+    }
+  ],
+  "limitations": "Static screenshots and a contact sheet visually reviewed. Ten loops were executed by technical lead and verified from logs, not uninterrupted video watched by reviewer."
+}

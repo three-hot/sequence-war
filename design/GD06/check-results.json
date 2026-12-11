@@ -1,0 +1,108 @@
+{
+  "task": "GD06",
+  "checkedAt": "2026-10-21T12:50:51.054Z",
+  "checks": 302,
+  "errors": [],
+  "gameplaySimulationRun": false,
+  "implemented": false,
+  "balanceProven": false,
+  "skillsSha256": "d244586e124cff326be2274df3732acf7272a0888d892278eb647079a5c1c115",
+  "documentSha256": "260c6e5fd44d65b05bf4edb786095bab7d52dd083a1396378aa81b2c335b2034",
+  "version": 1,
+  "manaAudit": [
+    {
+      "routeId": "M_RE",
+      "base": [
+        12,
+        22,
+        45
+      ],
+      "paid": [
+        15,
+        27,
+        54
+      ],
+      "total": 96,
+      "remainingFrom100WithoutRegen": 4,
+      "charged": [
+        23,
+        35,
+        62
+      ]
+    },
+    {
+      "routeId": "M_RA",
+      "base": [
+        10,
+        18,
+        36
+      ],
+      "paid": [
+        11,
+        19,
+        37
+      ],
+      "total": 67,
+      "remainingFrom100WithoutRegen": 33,
+      "discountOnly": [
+        8,
+        11,
+        29
+      ],
+      "discountAndHiddenCharge": [
+        16,
+        19,
+        37
+      ],
+      "hiddenChargeOnly": [
+        19,
+        27,
+        45
+      ],
+      "effectiveCooldowns": [
+        2.7,
+        4.7,
+        17.7
+      ]
+    },
+    {
+      "routeId": "M_RC",
+      "base": [
+        12,
+        20,
+        40
+      ],
+      "paid": [
+        12,
+        20,
+        40
+      ],
+      "total": 72,
+      "remainingFrom100WithoutRegen": 28
+    }
+  ],
+  "curseRawBudgetsS": {
+    "ultimate": 2.058,
+    "material": 0.784,
+    "refreshPolicy": "weaker new DOT preserves stronger old DOT without extending; equal/stronger replaces and discards old remaining; no duplicate settlement"
+  },
+  "paladinDistribution": [
+    {
+      "actualRootHitTargets": 1,
+      "totalRaw": 160,
+      "perTargetRaw": 160
+    },
+    {
+      "actualRootHitTargets": 2,
+      "totalRaw": 160,
+      "perTargetRaw": 80
+    },
+    {
+      "actualRootHitTargets": 3,
+      "totalRaw": 160,
+      "perTargetRaw": 53.333333333333336
+    }
+  ],
+  "boundary": "Only 18-row structure and fee/finite-budget arithmetic; no new point tree legality, gameplay simulation, uptime, balance or implementation proof.",
+  "passed": true
+}

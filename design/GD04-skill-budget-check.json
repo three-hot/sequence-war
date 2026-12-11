@@ -1,0 +1,47 @@
+{
+  "scope": "static-points-and-ID-presence-only",
+  "level10GrantedPoints": 12,
+  "budgets": [
+    {
+      "name": "狂战重击",
+      "nodes": {
+        "G00": 2,
+        "P01": 2,
+        "P02": 2,
+        "T01": 3,
+        "A01": 2,
+        "P07": 1
+      },
+      "total": 12,
+      "idsPresent": true
+    },
+    {
+      "name": "御锋积势",
+      "nodes": {
+        "G00": 2,
+        "P02": 2,
+        "P03": 2,
+        "T03": 3,
+        "A03": 2,
+        "P09": 1
+      },
+      "total": 12,
+      "idsPresent": true
+    },
+    {
+      "name": "圣骑盾容",
+      "nodes": {
+        "G00": 2,
+        "P03": 2,
+        "P04": 2,
+        "T05": 3,
+        "A02": 2,
+        "P11": 1
+      },
+      "total": 12,
+      "idsPresent": true
+    }
+  ],
+  "passed": true,
+  "implemented": false
+}

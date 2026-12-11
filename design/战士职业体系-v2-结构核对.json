@@ -1,0 +1,12 @@
+{
+  "task": "GD03",
+  "scope": "static-structure-only",
+  "skills": 24,
+  "active": 9,
+  "passive": 15,
+  "normal": 6,
+  "hidden": 6,
+  "builds": 6,
+  "errors": [],
+  "gameplayOrBalanceTested": false
+}

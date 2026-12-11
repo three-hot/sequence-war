@@ -1,0 +1,12 @@
+{
+  "task": "MODEL-ROUND-03",
+  "meshes": 107,
+  "curves": 39,
+  "native_image_textures": 0,
+  "blade_length": 1.38,
+  "blade_max_width": 0.061,
+  "blade_ratio": 22.62295081967213,
+  "views": "hero,front,side,back",
+  "clay": false,
+  "geometry_only_not_visual_approval": true
+}

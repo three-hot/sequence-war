@@ -1,0 +1,1413 @@
+{
+  "schemaVersion": "2.0.0",
+  "verification": "design_structure_offer_policy_and_state_paths_only",
+  "checks": 517,
+  "errors": [],
+  "passed": true,
+  "ChineseChars": 5436,
+  "cardCount": 30,
+  "hashes": {
+    "玩法设计-v2.md": "bb8f7dce4694c67f866dc9ae5acc579465ea455a5151b9c6e8ac3054ddf60a18",
+    "cards-v2.json": "a3048d57a232ff4b7c3852196d479eb7b095a464c4f21554b84e2b7c1f1e7106"
+  },
+  "paths": [
+    {
+      "id": "V2B01",
+      "choices": 10,
+      "final": {
+        "slots": {
+          "U": {
+            "skillId": "A01",
+            "slotRank": 1
+          },
+          "I": {
+            "skillId": "A05",
+            "slotRank": 3
+          },
+          "O": {
+            "skillId": "A08",
+            "slotRank": 1
+          }
+        },
+        "elements": {
+          "E01": 2,
+          "E02": 0,
+          "E03": 0
+        },
+        "selections": {
+          "basic": null,
+          "U": null,
+          "I": "E01",
+          "O": null
+        },
+        "physicalAttack": 40,
+        "magicAttack": 40,
+        "maxMana": 100
+      },
+      "trace": [
+        {
+          "choice": 1,
+          "cardId": "M01",
+          "slots": {
+            "U": {
+              "skillId": "A01",
+              "slotRank": 1
+            },
+            "I": {
+              "skillId": null,
+              "slotRank": 0
+            },
+            "O": {
+              "skillId": null,
+              "slotRank": 0
+            }
+          },
+          "elements": {
+            "E01": 0,
+            "E02": 0,
+            "E03": 0
+          },
+          "selections": {
+            "basic": null,
+            "U": null,
+            "I": null,
+            "O": null
+          }
+        },
+        {
+          "choice": 2,
+          "cardId": "A04",
+          "targetSlot": "I",
+          "slots": {
+            "U": {
+              "skillId": "A01",
+              "slotRank": 1
+            },
+            "I": {
+              "skillId": "A04",
+              "slotRank": 1
+            },
+            "O": {
+              "skillId": null,
+              "slotRank": 0
+            }
+          },
+          "elements": {
+            "E01": 0,
+            "E02": 0,
+            "E03": 0
+          },
+          "selections": {
+            "basic": null,
+            "U": null,
+            "I": null,
+            "O": null
+          }
+        },
+        {
+          "choice": 3,
+          "cardId": "A04",
+          "targetSlot": "I",
+          "slots": {
+            "U": {
+              "skillId": "A01",
+              "slotRank": 1
+            },
+            "I": {
+              "skillId": "A04",
+              "slotRank": 2
+            },
+            "O": {
+              "skillId": null,
+              "slotRank": 0
+            }
+          },
+          "elements": {
+            "E01": 0,
+            "E02": 0,
+            "E03": 0
+          },
+          "selections": {
+            "basic": null,
+            "U": null,
+            "I": null,
+            "O": null
+          }
+        },
+        {
+          "choice": 4,
+          "cardId": "E01",
+          "activateOn": [
+            "I"
+          ],
+          "slots": {
+            "U": {
+              "skillId": "A01",
+              "slotRank": 1
+            },
+            "I": {
+              "skillId": "A04",
+              "slotRank": 2
+            },
+            "O": {
+              "skillId": null,
+              "slotRank": 0
+            }
+          },
+          "elements": {
+            "E01": 1,
+            "E02": 0,
+            "E03": 0
+          },
+          "selections": {
+            "basic": null,
+            "U": null,
+            "I": "E01",
+            "O": null
+          }
+        },
+        {
+          "choice": 5,
+          "cardId": "A04",
+          "targetSlot": "I",
+          "slots": {
+            "U": {
+              "skillId": "A01",
+              "slotRank": 1
+            },
+            "I": {
+              "skillId": "A04",
+              "slotRank": 3
+            },
+            "O": {
+              "skillId": null,
+              "slotRank": 0
+            }
+          },
+          "elements": {
+            "E01": 1,
+            "E02": 0,
+            "E03": 0
+          },
+          "selections": {
+            "basic": null,
+            "U": null,
+            "I": "E01",
+            "O": null
+          }
+        },
+        {
+          "choice": 6,
+          "cardId": "A05",
+          "targetSlot": "I",
+          "slots": {
+            "U": {
+              "skillId": "A01",
+              "slotRank": 1
+            },
+            "I": {
+              "skillId": "A05",
+              "slotRank": 3
+            },
+            "O": {
+              "skillId": null,
+              "slotRank": 0
+            }
+          },
+          "elements": {
+            "E01": 1,
+            "E02": 0,
+            "E03": 0
+          },
+          "selections": {
+            "basic": null,
+            "U": null,
+            "I": "E01",
+            "O": null
+          }
+        },
+        {
+          "choice": 7,
+          "cardId": "E01",
+          "activateOn": [
+            "I"
+          ],
+          "slots": {
+            "U": {
+              "skillId": "A01",
+              "slotRank": 1
+            },
+            "I": {
+              "skillId": "A05",
+              "slotRank": 3
+            },
+            "O": {
+              "skillId": null,
+              "slotRank": 0
+            }
+          },
+          "elements": {
+            "E01": 2,
+            "E02": 0,
+            "E03": 0
+          },
+          "selections": {
+            "basic": null,
+            "U": null,
+            "I": "E01",
+            "O": null
+          }
+        },
+        {
+          "choice": 8,
+          "cardId": "P02",
+          "slots": {
+            "U": {
+              "skillId": "A01",
+              "slotRank": 1
+            },
+            "I": {
+              "skillId": "A05",
+              "slotRank": 3
+            },
+            "O": {
+              "skillId": null,
+              "slotRank": 0
+            }
+          },
+          "elements": {
+            "E01": 2,
+            "E02": 0,
+            "E03": 0
+          },
+          "selections": {
+            "basic": null,
+            "U": null,
+            "I": "E01",
+            "O": null
+          }
+        },
+        {
+          "choice": 9,
+          "cardId": "S01",
+          "slots": {
+            "U": {
+              "skillId": "A01",
+              "slotRank": 1
+            },
+            "I": {
+              "skillId": "A05",
+              "slotRank": 3
+            },
+            "O": {
+              "skillId": null,
+              "slotRank": 0
+            }
+          },
+          "elements": {
+            "E01": 2,
+            "E02": 0,
+            "E03": 0
+          },
+          "selections": {
+            "basic": null,
+            "U": null,
+            "I": "E01",
+            "O": null
+          }
+        },
+        {
+          "choice": 10,
+          "cardId": "A08",
+          "targetSlot": "O",
+          "slots": {
+            "U": {
+              "skillId": "A01",
+              "slotRank": 1
+            },
+            "I": {
+              "skillId": "A05",
+              "slotRank": 3
+            },
+            "O": {
+              "skillId": "A08",
+              "slotRank": 1
+            }
+          },
+          "elements": {
+            "E01": 2,
+            "E02": 0,
+            "E03": 0
+          },
+          "selections": {
+            "basic": null,
+            "U": null,
+            "I": "E01",
+            "O": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "V2B02",
+      "choices": 10,
+      "final": {
+        "slots": {
+          "U": {
+            "skillId": "A01",
+            "slotRank": 3
+          },
+          "I": {
+            "skillId": null,
+            "slotRank": 0
+          },
+          "O": {
+            "skillId": "A03",
+            "slotRank": 1
+          }
+        },
+        "elements": {
+          "E01": 0,
+          "E02": 0,
+          "E03": 0
+        },
+        "selections": {
+          "basic": "B01",
+          "U": "B01",
+          "I": null,
+          "O": "B01"
+        },
+        "physicalAttack": 60,
+        "magicAttack": 0,
+        "maxMana": 0
+      },
+      "trace": [
+        {
+          "choice": 1,
+          "cardId": "P01",
+          "slots": {
+            "U": {
+              "skillId": "A01",
+              "slotRank": 1
+            },
+            "I": {
+              "skillId": null,
+              "slotRank": 0
+            },
+            "O": {
+              "skillId": null,
+              "slotRank": 0
+            }
+          },
+          "elements": {
+            "E01": 0,
+            "E02": 0,
+            "E03": 0
+          },
+          "selections": {
+            "basic": null,
+            "U": null,
+            "I": null,
+            "O": null
+          }
+        },
+        {
+          "choice": 2,
+          "cardId": "A03",
+          "targetSlot": "O",
+          "slots": {
+            "U": {
+              "skillId": "A01",
+              "slotRank": 1
+            },
+            "I": {
+              "skillId": null,
+              "slotRank": 0
+            },
+            "O": {
+              "skillId": "A03",
+              "slotRank": 1
+            }
+          },
+          "elements": {
+            "E01": 0,
+            "E02": 0,
+            "E03": 0
+          },
+          "selections": {
+            "basic": null,
+            "U": null,
+            "I": null,
+            "O": null
+          }
+        },
+        {
+          "choice": 3,
+          "cardId": "A01",
+          "targetSlot": "U",
+          "slots": {
+            "U": {
+              "skillId": "A01",
+              "slotRank": 2
+            },
+            "I": {
+              "skillId": null,
+              "slotRank": 0
+            },
+            "O": {
+              "skillId": "A03",
+              "slotRank": 1
+            }
+          },
+          "elements": {
+            "E01": 0,
+            "E02": 0,
+            "E03": 0
+          },
+          "selections": {
+            "basic": null,
+            "U": null,
+            "I": null,
+            "O": null
+          }
+        },
+        {
+          "choice": 4,
+          "cardId": "A01",
+          "targetSlot": "U",
+          "slots": {
+            "U": {
+              "skillId": "A01",
+              "slotRank": 3
+            },
+            "I": {
+              "skillId": null,
+              "slotRank": 0
+            },
+            "O": {
+              "skillId": "A03",
+              "slotRank": 1
+            }
+          },
+          "elements": {
+            "E01": 0,
+            "E02": 0,
+            "E03": 0
+          },
+          "selections": {
+            "basic": null,
+            "U": null,
+            "I": null,
+            "O": null
+          }
+        },
+        {
+          "choice": 5,
+          "cardId": "B01",
+          "activateOn": [
+            "basic",
+            "U",
+            "O"
+          ],
+          "slots": {
+            "U": {
+              "skillId": "A01",
+              "slotRank": 3
+            },
+            "I": {
+              "skillId": null,
+              "slotRank": 0
+            },
+            "O": {
+              "skillId": "A03",
+              "slotRank": 1
+            }
+          },
+          "elements": {
+            "E01": 0,
+            "E02": 0,
+            "E03": 0
+          },
+          "selections": {
+            "basic": "B01",
+            "U": "B01",
+            "I": null,
+            "O": "B01"
+          }
+        },
+        {
+          "choice": 6,
+          "cardId": "B01",
+          "activateOn": [
+            "basic",
+            "U",
+            "O"
+          ],
+          "slots": {
+            "U": {
+              "skillId": "A01",
+              "slotRank": 3
+            },
+            "I": {
+              "skillId": null,
+              "slotRank": 0
+            },
+            "O": {
+              "skillId": "A03",
+              "slotRank": 1
+            }
+          },
+          "elements": {
+            "E01": 0,
+            "E02": 0,
+            "E03": 0
+          },
+          "selections": {
+            "basic": "B01",
+            "U": "B01",
+            "I": null,
+            "O": "B01"
+          }
+        },
+        {
+          "choice": 7,
+          "cardId": "P01",
+          "slots": {
+            "U": {
+              "skillId": "A01",
+              "slotRank": 3
+            },
+            "I": {
+              "skillId": null,
+              "slotRank": 0
+            },
+            "O": {
+              "skillId": "A03",
+              "slotRank": 1
+            }
+          },
+          "elements": {
+            "E01": 0,
+            "E02": 0,
+            "E03": 0
+          },
+          "selections": {
+            "basic": "B01",
+            "U": "B01",
+            "I": null,
+            "O": "B01"
+          }
+        },
+        {
+          "choice": 8,
+          "cardId": "B01",
+          "activateOn": [
+            "basic",
+            "U",
+            "O"
+          ],
+          "slots": {
+            "U": {
+              "skillId": "A01",
+              "slotRank": 3
+            },
+            "I": {
+              "skillId": null,
+              "slotRank": 0
+            },
+            "O": {
+              "skillId": "A03",
+              "slotRank": 1
+            }
+          },
+          "elements": {
+            "E01": 0,
+            "E02": 0,
+            "E03": 0
+          },
+          "selections": {
+            "basic": "B01",
+            "U": "B01",
+            "I": null,
+            "O": "B01"
+          }
+        },
+        {
+          "choice": 9,
+          "cardId": "S01",
+          "slots": {
+            "U": {
+              "skillId": "A01",
+              "slotRank": 3
+            },
+            "I": {
+              "skillId": null,
+              "slotRank": 0
+            },
+            "O": {
+              "skillId": "A03",
+              "slotRank": 1
+            }
+          },
+          "elements": {
+            "E01": 0,
+            "E02": 0,
+            "E03": 0
+          },
+          "selections": {
+            "basic": "B01",
+            "U": "B01",
+            "I": null,
+            "O": "B01"
+          }
+        },
+        {
+          "choice": 10,
+          "cardId": "P04",
+          "slots": {
+            "U": {
+              "skillId": "A01",
+              "slotRank": 3
+            },
+            "I": {
+              "skillId": null,
+              "slotRank": 0
+            },
+            "O": {
+              "skillId": "A03",
+              "slotRank": 1
+            }
+          },
+          "elements": {
+            "E01": 0,
+            "E02": 0,
+            "E03": 0
+          },
+          "selections": {
+            "basic": "B01",
+            "U": "B01",
+            "I": null,
+            "O": "B01"
+          }
+        }
+      ]
+    },
+    {
+      "id": "V2B03",
+      "choices": 10,
+      "final": {
+        "slots": {
+          "U": {
+            "skillId": "A01",
+            "slotRank": 1
+          },
+          "I": {
+            "skillId": "A05",
+            "slotRank": 1
+          },
+          "O": {
+            "skillId": "A08",
+            "slotRank": 1
+          }
+        },
+        "elements": {
+          "E01": 0,
+          "E02": 2,
+          "E03": 0
+        },
+        "selections": {
+          "basic": "E02",
+          "U": null,
+          "I": "B02",
+          "O": "E02"
+        },
+        "physicalAttack": 40,
+        "magicAttack": 30,
+        "maxMana": 100
+      },
+      "trace": [
+        {
+          "choice": 1,
+          "cardId": "M01",
+          "slots": {
+            "U": {
+              "skillId": "A01",
+              "slotRank": 1
+            },
+            "I": {
+              "skillId": null,
+              "slotRank": 0
+            },
+            "O": {
+              "skillId": null,
+              "slotRank": 0
+            }
+          },
+          "elements": {
+            "E01": 0,
+            "E02": 0,
+            "E03": 0
+          },
+          "selections": {
+            "basic": null,
+            "U": null,
+            "I": null,
+            "O": null
+          }
+        },
+        {
+          "choice": 2,
+          "cardId": "A05",
+          "targetSlot": "I",
+          "slots": {
+            "U": {
+              "skillId": "A01",
+              "slotRank": 1
+            },
+            "I": {
+              "skillId": "A05",
+              "slotRank": 1
+            },
+            "O": {
+              "skillId": null,
+              "slotRank": 0
+            }
+          },
+          "elements": {
+            "E01": 0,
+            "E02": 0,
+            "E03": 0
+          },
+          "selections": {
+            "basic": null,
+            "U": null,
+            "I": null,
+            "O": null
+          }
+        },
+        {
+          "choice": 3,
+          "cardId": "E02",
+          "activateOn": [
+            "basic",
+            "I"
+          ],
+          "slots": {
+            "U": {
+              "skillId": "A01",
+              "slotRank": 1
+            },
+            "I": {
+              "skillId": "A05",
+              "slotRank": 1
+            },
+            "O": {
+              "skillId": null,
+              "slotRank": 0
+            }
+          },
+          "elements": {
+            "E01": 0,
+            "E02": 1,
+            "E03": 0
+          },
+          "selections": {
+            "basic": "E02",
+            "U": null,
+            "I": "E02",
+            "O": null
+          }
+        },
+        {
+          "choice": 4,
+          "cardId": "P04",
+          "slots": {
+            "U": {
+              "skillId": "A01",
+              "slotRank": 1
+            },
+            "I": {
+              "skillId": "A05",
+              "slotRank": 1
+            },
+            "O": {
+              "skillId": null,
+              "slotRank": 0
+            }
+          },
+          "elements": {
+            "E01": 0,
+            "E02": 1,
+            "E03": 0
+          },
+          "selections": {
+            "basic": "E02",
+            "U": null,
+            "I": "E02",
+            "O": null
+          }
+        },
+        {
+          "choice": 5,
+          "cardId": "S02",
+          "slots": {
+            "U": {
+              "skillId": "A01",
+              "slotRank": 1
+            },
+            "I": {
+              "skillId": "A05",
+              "slotRank": 1
+            },
+            "O": {
+              "skillId": null,
+              "slotRank": 0
+            }
+          },
+          "elements": {
+            "E01": 0,
+            "E02": 1,
+            "E03": 0
+          },
+          "selections": {
+            "basic": "E02",
+            "U": null,
+            "I": "E02",
+            "O": null
+          }
+        },
+        {
+          "choice": 6,
+          "cardId": "P04",
+          "slots": {
+            "U": {
+              "skillId": "A01",
+              "slotRank": 1
+            },
+            "I": {
+              "skillId": "A05",
+              "slotRank": 1
+            },
+            "O": {
+              "skillId": null,
+              "slotRank": 0
+            }
+          },
+          "elements": {
+            "E01": 0,
+            "E02": 1,
+            "E03": 0
+          },
+          "selections": {
+            "basic": "E02",
+            "U": null,
+            "I": "E02",
+            "O": null
+          }
+        },
+        {
+          "choice": 7,
+          "cardId": "A08",
+          "targetSlot": "O",
+          "slots": {
+            "U": {
+              "skillId": "A01",
+              "slotRank": 1
+            },
+            "I": {
+              "skillId": "A05",
+              "slotRank": 1
+            },
+            "O": {
+              "skillId": "A08",
+              "slotRank": 1
+            }
+          },
+          "elements": {
+            "E01": 0,
+            "E02": 1,
+            "E03": 0
+          },
+          "selections": {
+            "basic": "E02",
+            "U": null,
+            "I": "E02",
+            "O": null
+          }
+        },
+        {
+          "choice": 8,
+          "cardId": "E02",
+          "activateOn": [
+            "basic",
+            "I",
+            "O"
+          ],
+          "slots": {
+            "U": {
+              "skillId": "A01",
+              "slotRank": 1
+            },
+            "I": {
+              "skillId": "A05",
+              "slotRank": 1
+            },
+            "O": {
+              "skillId": "A08",
+              "slotRank": 1
+            }
+          },
+          "elements": {
+            "E01": 0,
+            "E02": 2,
+            "E03": 0
+          },
+          "selections": {
+            "basic": "E02",
+            "U": null,
+            "I": "E02",
+            "O": "E02"
+          }
+        },
+        {
+          "choice": 9,
+          "cardId": "P03",
+          "slots": {
+            "U": {
+              "skillId": "A01",
+              "slotRank": 1
+            },
+            "I": {
+              "skillId": "A05",
+              "slotRank": 1
+            },
+            "O": {
+              "skillId": "A08",
+              "slotRank": 1
+            }
+          },
+          "elements": {
+            "E01": 0,
+            "E02": 2,
+            "E03": 0
+          },
+          "selections": {
+            "basic": "E02",
+            "U": null,
+            "I": "E02",
+            "O": "E02"
+          }
+        },
+        {
+          "choice": 10,
+          "cardId": "B02",
+          "activateOn": [
+            "I"
+          ],
+          "slots": {
+            "U": {
+              "skillId": "A01",
+              "slotRank": 1
+            },
+            "I": {
+              "skillId": "A05",
+              "slotRank": 1
+            },
+            "O": {
+              "skillId": "A08",
+              "slotRank": 1
+            }
+          },
+          "elements": {
+            "E01": 0,
+            "E02": 2,
+            "E03": 0
+          },
+          "selections": {
+            "basic": "E02",
+            "U": null,
+            "I": "B02",
+            "O": "E02"
+          }
+        }
+      ]
+    },
+    {
+      "id": "V2B04",
+      "choices": 10,
+      "final": {
+        "slots": {
+          "U": {
+            "skillId": "A01",
+            "slotRank": 1
+          },
+          "I": {
+            "skillId": "A06",
+            "slotRank": 1
+          },
+          "O": {
+            "skillId": "A09",
+            "slotRank": 1
+          }
+        },
+        "elements": {
+          "E01": 0,
+          "E02": 2,
+          "E03": 1
+        },
+        "selections": {
+          "basic": "E02",
+          "U": null,
+          "I": "E02",
+          "O": "E03"
+        },
+        "physicalAttack": 40,
+        "magicAttack": 40,
+        "maxMana": 120
+      },
+      "trace": [
+        {
+          "choice": 1,
+          "cardId": "M01",
+          "slots": {
+            "U": {
+              "skillId": "A01",
+              "slotRank": 1
+            },
+            "I": {
+              "skillId": null,
+              "slotRank": 0
+            },
+            "O": {
+              "skillId": null,
+              "slotRank": 0
+            }
+          },
+          "elements": {
+            "E01": 0,
+            "E02": 0,
+            "E03": 0
+          },
+          "selections": {
+            "basic": null,
+            "U": null,
+            "I": null,
+            "O": null
+          }
+        },
+        {
+          "choice": 2,
+          "cardId": "A06",
+          "targetSlot": "I",
+          "slots": {
+            "U": {
+              "skillId": "A01",
+              "slotRank": 1
+            },
+            "I": {
+              "skillId": "A06",
+              "slotRank": 1
+            },
+            "O": {
+              "skillId": null,
+              "slotRank": 0
+            }
+          },
+          "elements": {
+            "E01": 0,
+            "E02": 0,
+            "E03": 0
+          },
+          "selections": {
+            "basic": null,
+            "U": null,
+            "I": null,
+            "O": null
+          }
+        },
+        {
+          "choice": 3,
+          "cardId": "E01",
+          "activateOn": [
+            "basic",
+            "I"
+          ],
+          "slots": {
+            "U": {
+              "skillId": "A01",
+              "slotRank": 1
+            },
+            "I": {
+              "skillId": "A06",
+              "slotRank": 1
+            },
+            "O": {
+              "skillId": null,
+              "slotRank": 0
+            }
+          },
+          "elements": {
+            "E01": 1,
+            "E02": 0,
+            "E03": 0
+          },
+          "selections": {
+            "basic": "E01",
+            "U": null,
+            "I": "E01",
+            "O": null
+          }
+        },
+        {
+          "choice": 4,
+          "cardId": "E01",
+          "activateOn": [
+            "basic",
+            "I"
+          ],
+          "slots": {
+            "U": {
+              "skillId": "A01",
+              "slotRank": 1
+            },
+            "I": {
+              "skillId": "A06",
+              "slotRank": 1
+            },
+            "O": {
+              "skillId": null,
+              "slotRank": 0
+            }
+          },
+          "elements": {
+            "E01": 2,
+            "E02": 0,
+            "E03": 0
+          },
+          "selections": {
+            "basic": "E01",
+            "U": null,
+            "I": "E01",
+            "O": null
+          }
+        },
+        {
+          "choice": 5,
+          "cardId": "C01",
+          "sourceId": "E01",
+          "targetId": "E02",
+          "slots": {
+            "U": {
+              "skillId": "A01",
+              "slotRank": 1
+            },
+            "I": {
+              "skillId": "A06",
+              "slotRank": 1
+            },
+            "O": {
+              "skillId": null,
+              "slotRank": 0
+            }
+          },
+          "elements": {
+            "E01": 0,
+            "E02": 2,
+            "E03": 0
+          },
+          "selections": {
+            "basic": "E02",
+            "U": null,
+            "I": "E02",
+            "O": null
+          }
+        },
+        {
+          "choice": 6,
+          "cardId": "P02",
+          "slots": {
+            "U": {
+              "skillId": "A01",
+              "slotRank": 1
+            },
+            "I": {
+              "skillId": "A06",
+              "slotRank": 1
+            },
+            "O": {
+              "skillId": null,
+              "slotRank": 0
+            }
+          },
+          "elements": {
+            "E01": 0,
+            "E02": 2,
+            "E03": 0
+          },
+          "selections": {
+            "basic": "E02",
+            "U": null,
+            "I": "E02",
+            "O": null
+          }
+        },
+        {
+          "choice": 7,
+          "cardId": "A09",
+          "targetSlot": "O",
+          "slots": {
+            "U": {
+              "skillId": "A01",
+              "slotRank": 1
+            },
+            "I": {
+              "skillId": "A06",
+              "slotRank": 1
+            },
+            "O": {
+              "skillId": "A09",
+              "slotRank": 1
+            }
+          },
+          "elements": {
+            "E01": 0,
+            "E02": 2,
+            "E03": 0
+          },
+          "selections": {
+            "basic": "E02",
+            "U": null,
+            "I": "E02",
+            "O": null
+          }
+        },
+        {
+          "choice": 8,
+          "cardId": "E03",
+          "activateOn": [
+            "O"
+          ],
+          "slots": {
+            "U": {
+              "skillId": "A01",
+              "slotRank": 1
+            },
+            "I": {
+              "skillId": "A06",
+              "slotRank": 1
+            },
+            "O": {
+              "skillId": "A09",
+              "slotRank": 1
+            }
+          },
+          "elements": {
+            "E01": 0,
+            "E02": 2,
+            "E03": 1
+          },
+          "selections": {
+            "basic": "E02",
+            "U": null,
+            "I": "E02",
+            "O": "E03"
+          }
+        },
+        {
+          "choice": 9,
+          "cardId": "S03",
+          "slots": {
+            "U": {
+              "skillId": "A01",
+              "slotRank": 1
+            },
+            "I": {
+              "skillId": "A06",
+              "slotRank": 1
+            },
+            "O": {
+              "skillId": "A09",
+              "slotRank": 1
+            }
+          },
+          "elements": {
+            "E01": 0,
+            "E02": 2,
+            "E03": 1
+          },
+          "selections": {
+            "basic": "E02",
+            "U": null,
+            "I": "E02",
+            "O": "E03"
+          }
+        },
+        {
+          "choice": 10,
+          "cardId": "P08",
+          "slots": {
+            "U": {
+              "skillId": "A01",
+              "slotRank": 1
+            },
+            "I": {
+              "skillId": "A06",
+              "slotRank": 1
+            },
+            "O": {
+              "skillId": "A09",
+              "slotRank": 1
+            }
+          },
+          "elements": {
+            "E01": 0,
+            "E02": 2,
+            "E03": 1
+          },
+          "selections": {
+            "basic": "E02",
+            "U": null,
+            "I": "E02",
+            "O": "E03"
+          }
+        }
+      ]
+    }
+  ],
+  "probabilityExample": {
+    "fixedEligibleCount": 8,
+    "atLeastOneOffer": 0.33657956871093775,
+    "notSelectionProbability": true
+  },
+  "implemented": false,
+  "gameplaySimulationRun": false,
+  "balanceProven": false,
+  "baseChecks": 513,
+  "supplementalChecks": [
+    {
+      "name": "specialist_single_host_text",
+      "passed": true
+    },
+    {
+      "name": "specialist_single_host_data",
+      "passed": true
+    },
+    {
+      "name": "length_after_review",
+      "passed": true
+    },
+    {
+      "name": "new_path_rare_priority_retained",
+      "passed": true
+    }
+  ],
+  "metadataClosure": {
+    "status": "root_accepted_for_user_discussion",
+    "scope": "only_metadata_and_hash_updated_no_full_check_rerun",
+    "rulesChanged": false,
+    "rootReportedIndependentChecks": 299,
+    "rootReportedIndependentErrors": [],
+    "rootReportedExperienceReview": "no_remaining_static_blockers",
+    "userDecisionsPending": true
+  }
+}

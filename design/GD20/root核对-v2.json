@@ -1,0 +1,141 @@
+{
+  "schema": "2.0.0",
+  "checks": 299,
+  "errors": [],
+  "results": [
+    {
+      "id": "V2B01",
+      "selections": 10,
+      "slots": {
+        "U": {
+          "skillId": "A01",
+          "slotRank": 1
+        },
+        "I": {
+          "skillId": "A05",
+          "slotRank": 3
+        },
+        "O": {
+          "skillId": "A08",
+          "slotRank": 1
+        }
+      },
+      "elements": {
+        "E01": 2,
+        "E02": 0,
+        "E03": 0
+      },
+      "sockets": {
+        "basic": null,
+        "U": null,
+        "I": "E01",
+        "O": null
+      }
+    },
+    {
+      "id": "V2B02",
+      "selections": 10,
+      "slots": {
+        "U": {
+          "skillId": "A01",
+          "slotRank": 3
+        },
+        "I": {
+          "skillId": null,
+          "slotRank": 0
+        },
+        "O": {
+          "skillId": "A03",
+          "slotRank": 1
+        }
+      },
+      "elements": {
+        "E01": 0,
+        "E02": 0,
+        "E03": 0
+      },
+      "sockets": {
+        "basic": "B01",
+        "U": "B01",
+        "I": null,
+        "O": "B01"
+      }
+    },
+    {
+      "id": "V2B03",
+      "selections": 10,
+      "slots": {
+        "U": {
+          "skillId": "A01",
+          "slotRank": 1
+        },
+        "I": {
+          "skillId": "A05",
+          "slotRank": 1
+        },
+        "O": {
+          "skillId": "A08",
+          "slotRank": 1
+        }
+      },
+      "elements": {
+        "E01": 0,
+        "E02": 2,
+        "E03": 0
+      },
+      "sockets": {
+        "basic": "E02",
+        "U": null,
+        "I": "B02",
+        "O": "E02"
+      }
+    },
+    {
+      "id": "V2B04",
+      "selections": 10,
+      "slots": {
+        "U": {
+          "skillId": "A01",
+          "slotRank": 1
+        },
+        "I": {
+          "skillId": "A06",
+          "slotRank": 1
+        },
+        "O": {
+          "skillId": "A09",
+          "slotRank": 1
+        }
+      },
+      "elements": {
+        "E01": 0,
+        "E02": 2,
+        "E03": 1
+      },
+      "sockets": {
+        "basic": "E02",
+        "U": null,
+        "I": "E02",
+        "O": "E03"
+      }
+    }
+  ],
+  "atLeastOneConversionForEightEligible": 0.33657956871093775,
+  "scope": "v2_design_structure_offer_and_state_paths_not_gameplay",
+  "sourceHashAtExecution": "49aad79f7b0a2d515c6ffc4706fa4468267a099559b1d533de01bf5a66ff4439",
+  "finalDesignSha256": "bb8f7dce4694c67f866dc9ae5acc579465ea455a5151b9c6e8ac3054ddf60a18",
+  "finalCatalogSha256": "a3048d57a232ff4b7c3852196d479eb7b095a464c4f21554b84e2b7c1f1e7106",
+  "metadataOnlyFinalizationVerified": true,
+  "userPendingDecisions": [
+    {
+      "id": "conversion_probability_denominator",
+      "status": "proposed_not_user_approved",
+      "recommendation": "5%按每次合格升级整组三张首次生成时判定一次，刷新沿用本次结果，不重新判定。"
+    },
+    {
+      "id": "conversion_target_ownership",
+      "status": "proposed_not_user_approved",
+      "recommendation": "目标仅限未拥有元素；同级移除源并迁移源镶嵌，不合并已拥有目标，三种元素全拥有时转换不入池。"
+    }
+  ]
+}

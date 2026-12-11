@@ -1,0 +1,8 @@
+﻿<!doctype html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=1280,height=720">
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<style>*{margin:0;box-sizing:border-box}html,body{width:1280px;height:720px;overflow:hidden;background:#25323c}#root{width:100%;height:100%}canvas{width:1280px;height:720px;display:block}</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="14" data-width="1280" data-height="720"><canvas id="scene" class="clip" data-start="0" data-duration="14" data-track-index="0" width="1280" height="720"></canvas></div>
+<script src="scene.js"></script><script src="atlas-config.js"></script><script>
+const sheet=new Image();sheet.src='assets/slash-12frames.png';
+sheet.onload=()=>{const c=document.getElementById('scene').getContext('2d');const state={t:0};const tl=gsap.timeline({paused:true});tl.to(state,{t:14,duration:14,ease:'none',onUpdate:()=>SlashScene.draw(c,state.t,sheet,ATLAS)});SlashScene.draw(c,0,sheet,ATLAS);window.__timelines['main']=tl;};
+</script></body></html>

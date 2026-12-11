@@ -1,0 +1,13 @@
+{
+  "skeletonUnchanged": true,
+  "videoSha256": "a039feb7f6d78856a91ec2a17e472859224f80cf75bf1dcecf88052309e32530",
+  "videoBytes": 7184758,
+  "sourceSha256": "570a64ffc3f84d4333acc96178b13160de50c5127593f53dc4e58a18262752d2",
+  "impactDuration": 0.28,
+  "debrisCount": 11,
+  "samplesAfterHit": [
+    0.05,
+    0.15,
+    0.25
+  ]
+}

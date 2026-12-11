@@ -1,0 +1,167 @@
+[
+  {
+    "frame": 1,
+    "file": "frames/run-01.png",
+    "source": "before-v1/frames/run-01.png",
+    "scale": 1,
+    "translation": [
+      0,
+      0
+    ],
+    "boundsAlphaGt8": [
+      51,
+      66,
+      459,
+      453
+    ],
+    "borderPixelsAlphaGt8": 0,
+    "transparentPixels": 190543
+  },
+  {
+    "frame": 2,
+    "file": "frames/run-02.png",
+    "source": "before-v1/frames/run-02.png",
+    "scale": 1,
+    "translation": [
+      0,
+      0
+    ],
+    "boundsAlphaGt8": [
+      43,
+      66,
+      440,
+      458
+    ],
+    "borderPixelsAlphaGt8": 0,
+    "transparentPixels": 189306
+  },
+  {
+    "frame": 3,
+    "file": "frames/run-03.png",
+    "source": "source-03-04.png",
+    "sourceRect": [
+      0,
+      0,
+      887,
+      887
+    ],
+    "scale": 0.5772266065388951,
+    "translation": [
+      0,
+      0
+    ],
+    "boundsAlphaGt8": [
+      33,
+      64,
+      465,
+      463
+    ],
+    "borderPixelsAlphaGt8": 0,
+    "transparentPixels": 194643
+  },
+  {
+    "frame": 4,
+    "file": "frames/run-04.png",
+    "source": "source-03-04.png",
+    "sourceRect": [
+      887,
+      0,
+      887,
+      887
+    ],
+    "scale": 0.5772266065388951,
+    "translation": [
+      0,
+      0
+    ],
+    "boundsAlphaGt8": [
+      37,
+      62,
+      474,
+      443
+    ],
+    "borderPixelsAlphaGt8": 0,
+    "transparentPixels": 195219
+  },
+  {
+    "frame": 5,
+    "file": "frames/run-05.png",
+    "source": "source-05-complete.png",
+    "scale": 0.4082934609250399,
+    "translation": [
+      0,
+      0
+    ],
+    "boundsAlphaGt8": [
+      36,
+      54,
+      487,
+      464
+    ],
+    "borderPixelsAlphaGt8": 0,
+    "transparentPixels": 192422
+  },
+  {
+    "frame": 6,
+    "file": "frames/run-06.png",
+    "source": "source-05-08-candidate.png",
+    "component": 2,
+    "commonSlotOrigin": 543,
+    "scale": 0.75,
+    "translation": [
+      39,
+      -5
+    ],
+    "extraction": "whole connected character, nearest-owner alpha preservation",
+    "boundsAlphaGt8": [
+      17,
+      53,
+      397,
+      457
+    ],
+    "borderPixelsAlphaGt8": 0,
+    "transparentPixels": 196880
+  },
+  {
+    "frame": 7,
+    "file": "frames/run-07.png",
+    "source": "source-05-08-candidate.png",
+    "component": 3,
+    "commonSlotOrigin": 1086,
+    "scale": 0.75,
+    "translation": [
+      39,
+      -5
+    ],
+    "extraction": "whole connected character, nearest-owner alpha preservation",
+    "boundsAlphaGt8": [
+      17,
+      53,
+      437,
+      454
+    ],
+    "borderPixelsAlphaGt8": 0,
+    "transparentPixels": 194018
+  },
+  {
+    "frame": 8,
+    "file": "frames/run-08.png",
+    "source": "source-05-08-candidate.png",
+    "component": 4,
+    "commonSlotOrigin": 1629,
+    "scale": 0.75,
+    "translation": [
+      39,
+      -5
+    ],
+    "extraction": "whole connected character, nearest-owner alpha preservation",
+    "boundsAlphaGt8": [
+      38,
+      53,
+      442,
+      430
+    ],
+    "borderPixelsAlphaGt8": 0,
+    "transparentPixels": 197032
+  }
+]

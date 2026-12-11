@@ -1,0 +1,195 @@
+{
+  "inputSha256": "bbf2c418d3796d00231b4c438b594d2f68eddd2d65a274f6630f061ca590472d",
+  "kind": "bounded-resource-arithmetic-only",
+  "gameplaySimulationRun": false,
+  "balanceProven": false,
+  "assumptions": [
+    "120-second stationary target availability or explicitly missed attacks; no enemy movement/death/interrupt model.",
+    "Imported MP limits, hit gain cap, basic interval, action lock and skill CD from manifest.",
+    "Effect coefficients below are explicit transcriptions of current skill descriptions, not separately authoritative mechanics.",
+    "A cast pauses the basic attack countdown for its action lock; no simultaneous full-rate basics.",
+    "Mana/CD commit at accepted start; missed committed casts remain paid. Failed affordability attempts do not spend, lock or start CD."
+  ],
+  "scenarios": [
+    {
+      "buildId": "M_BUILD_RE",
+      "classId": "M_H01",
+      "seconds": 120,
+      "rootHits": "all available root basic and active attacks hit",
+      "stationary": true,
+      "casts": 13,
+      "chargedCasts": 4,
+      "affordabilityDeniedFrames": 1600,
+      "totalManaPaid": 630,
+      "totalRootHitManaReturned": 312,
+      "endingMana": 21.98,
+      "minimumMana": 0,
+      "interpretation": "not indefinitely sustainable at requested cooldown cadence in this scenario"
+    },
+    {
+      "buildId": "M_BUILD_RE",
+      "classId": "M_H01",
+      "seconds": 120,
+      "rootHits": "all root basic and active attacks miss",
+      "stationary": false,
+      "casts": 7,
+      "chargedCasts": 0,
+      "affordabilityDeniedFrames": 6400,
+      "totalManaPaid": 322,
+      "totalRootHitManaReturned": 0,
+      "endingMana": 17.98,
+      "minimumMana": 0,
+      "interpretation": "not indefinitely sustainable at requested cooldown cadence in this scenario"
+    },
+    {
+      "buildId": "M_BUILD_RA",
+      "classId": "M_H02",
+      "seconds": 120,
+      "rootHits": "all available root basic and active attacks hit",
+      "stationary": true,
+      "casts": 15,
+      "chargedCasts": 14,
+      "affordabilityDeniedFrames": 0,
+      "totalManaPaid": 375,
+      "totalRootHitManaReturned": 309,
+      "endingMana": 100,
+      "minimumMana": 75,
+      "interpretation": "no affordability stall in this bounded scenario; not proof of permanent real combat uptime"
+    },
+    {
+      "buildId": "M_BUILD_RA",
+      "classId": "M_H02",
+      "seconds": 120,
+      "rootHits": "all root basic and active attacks miss",
+      "stationary": false,
+      "casts": 13,
+      "chargedCasts": 0,
+      "affordabilityDeniedFrames": 2770,
+      "totalManaPaid": 325,
+      "totalRootHitManaReturned": 0,
+      "endingMana": 14.98,
+      "minimumMana": 0,
+      "interpretation": "not indefinitely sustainable at requested cooldown cadence in this scenario"
+    },
+    {
+      "buildId": "M_BUILD_RC",
+      "classId": "M_H03",
+      "seconds": 120,
+      "rootHits": "all available root basic and active attacks hit",
+      "stationary": true,
+      "casts": 14,
+      "chargedCasts": 0,
+      "affordabilityDeniedFrames": 0,
+      "totalManaPaid": 336,
+      "totalRootHitManaReturned": 312,
+      "endingMana": 90.98,
+      "minimumMana": 76,
+      "interpretation": "no affordability stall in this bounded scenario; not proof of permanent real combat uptime"
+    },
+    {
+      "buildId": "M_BUILD_RC",
+      "classId": "M_H03",
+      "seconds": 120,
+      "rootHits": "all root basic and active attacks miss",
+      "stationary": false,
+      "casts": 14,
+      "chargedCasts": 0,
+      "affordabilityDeniedFrames": 100,
+      "totalManaPaid": 336,
+      "totalRootHitManaReturned": 0,
+      "endingMana": 3.98,
+      "minimumMana": 0,
+      "interpretation": "not indefinitely sustainable at requested cooldown cadence in this scenario"
+    }
+  ],
+  "sourceDocumentSha256": "76914e327b4f323743103f95d5fed620edf9d1611b3e31baa7476255a7f951f4",
+  "manaFloorCheck": {
+    "base": 22,
+    "discount": 100,
+    "chargedSurcharge": 8,
+    "actual": 16,
+    "rule": "floor merged base cost first, then charged-core surcharge"
+  },
+  "shieldBudgetExample": {
+    "oldRemaining": 200,
+    "consumeFraction": 0.8,
+    "consumed": 200,
+    "remainingAfterConsume": 0,
+    "rawDerived": 160,
+    "healFromConsumed": 0
+  },
+  "dotBudgetExample": {
+    "remainingBudget": 120,
+    "cashoutFraction": 0.5,
+    "cashout": 60,
+    "remainingAfter": 60
+  },
+  "curseCashoutTiming": {
+    "source": "manifest.formulas.curseCashoutExample",
+    "thirdRootActiveTime": 18,
+    "nextRootBasicTime": 18.4,
+    "firstNewDotTick": 19,
+    "remainingRawBudget": 0.752,
+    "cashoutRaw": 0.376,
+    "afterCashoutRaw": 0.376,
+    "oldFailureAvoided": "cashout is a root-basic window before first tick, not the next nine-second active cooldown",
+    "targetResistanceApplications": 1
+  },
+  "paladinTotalBudgetDistribution": [
+    {
+      "actuallyHitRootTargets": 0,
+      "consumedShield": 200,
+      "totalRawDamage": 0,
+      "perTargetRaw": 0,
+      "newTargetsSelected": 0
+    },
+    {
+      "actuallyHitRootTargets": 1,
+      "consumedShield": 200,
+      "totalRawDamage": 160,
+      "perTargetRaw": 160,
+      "newTargetsSelected": 0
+    },
+    {
+      "actuallyHitRootTargets": 2,
+      "consumedShield": 200,
+      "totalRawDamage": 160,
+      "perTargetRaw": 80,
+      "newTargetsSelected": 0
+    },
+    {
+      "actuallyHitRootTargets": 3,
+      "consumedShield": 200,
+      "totalRawDamage": 160,
+      "perTargetRaw": 53.333333333333336,
+      "newTargetsSelected": 0
+    }
+  ],
+  "magePerActualHitTarget": [
+    {
+      "actuallyHitRootTargets": 1,
+      "panelS": 64,
+      "perTargetRaw": 38.4,
+      "totalRaw": 38.4,
+      "newTargetsSelected": 0,
+      "scope": "M_H01/M_H02 same root actually hit set only; max3; no separate radius"
+    },
+    {
+      "actuallyHitRootTargets": 2,
+      "panelS": 64,
+      "perTargetRaw": 38.4,
+      "totalRaw": 76.8,
+      "newTargetsSelected": 0,
+      "scope": "M_H01/M_H02 same root actually hit set only; max3; no separate radius"
+    },
+    {
+      "actuallyHitRootTargets": 3,
+      "panelS": 64,
+      "perTargetRaw": 38.4,
+      "totalRaw": 115.19999999999999,
+      "newTargetsSelected": 0,
+      "scope": "M_H01/M_H02 same root actually hit set only; max3; no separate radius"
+    }
+  ],
+  "passedArithmeticBounds": true
+}

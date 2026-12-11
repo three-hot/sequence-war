@@ -1,0 +1,55 @@
+{
+  "width": 512,
+  "height": 512,
+  "columns": 4,
+  "rows": 2,
+  "fps": 12.5,
+  "loopMs": 640,
+  "loop": true,
+  "groundY": 460,
+  "anchor": {
+    "x": 256,
+    "y": 460
+  },
+  "scale": 1,
+  "rootMotion": "in-place",
+  "atlas": "run-atlas.png",
+  "frames": [
+    {
+      "file": "frames/run-01.png",
+      "durationMs": 80
+    },
+    {
+      "file": "frames/run-02.png",
+      "durationMs": 80
+    },
+    {
+      "file": "frames/run-03.png",
+      "durationMs": 80
+    },
+    {
+      "file": "frames/run-04.png",
+      "durationMs": 80
+    },
+    {
+      "file": "frames/run-05.png",
+      "durationMs": 80
+    },
+    {
+      "file": "frames/run-06.png",
+      "durationMs": 80
+    },
+    {
+      "file": "frames/run-07.png",
+      "durationMs": 80
+    },
+    {
+      "file": "frames/run-08.png",
+      "durationMs": 80
+    }
+  ],
+  "note": "User-approved poses preserved. Whole sprite integer vertical translation only using explicit stance sole/toe contact; phases4/8 remain airborne.",
+  "revision": "run-user-approved-tachi-v1",
+  "referenceFile": "reference-approved.png",
+  "referenceSHA256": "2325dd850a23fa6c68fda29cf426cf45c1e52c5d235633ebf716a34b7589255d"
+}

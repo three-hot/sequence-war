@@ -1,0 +1,464 @@
+﻿{
+    "project":  "system-awakening-20261021",
+    "task":  "GD03",
+    "status":  "discussion-draft-not-implemented",
+    "source":  "战士职业体系-v2.md",
+    "normalClassRule":  "Only route and level are required; recommended equipment is not an unlock recipe.",
+    "skills":  [
+                   {
+                       "id":  "A01",
+                       "name":  "裂地挥击",
+                       "type":  "active",
+                       "routes":  [
+                                      "进攻",
+                                      "均衡",
+                                      "防御"
+                                  ]
+                   },
+                   {
+                       "id":  "A02",
+                       "name":  "誓光震击",
+                       "type":  "active",
+                       "routes":  [
+                                      "均衡",
+                                      "防御"
+                                  ]
+                   },
+                   {
+                       "id":  "A03",
+                       "name":  "回锋突扫",
+                       "type":  "active",
+                       "routes":  [
+                                      "进攻",
+                                      "均衡",
+                                      "防御"
+                                  ]
+                   },
+                   {
+                       "id":  "A04",
+                       "name":  "落岳断击",
+                       "type":  "active",
+                       "routes":  [
+                                      "进攻",
+                                      "均衡",
+                                      "防御"
+                                  ]
+                   },
+                   {
+                       "id":  "A05",
+                       "name":  "穿阵直刺",
+                       "type":  "active",
+                       "routes":  [
+                                      "进攻",
+                                      "均衡",
+                                      "防御"
+                                  ]
+                   },
+                   {
+                       "id":  "A06",
+                       "name":  "折线掠刃",
+                       "type":  "active",
+                       "routes":  [
+                                      "进攻",
+                                      "均衡",
+                                      "防御"
+                                  ]
+                   },
+                   {
+                       "id":  "A07",
+                       "name":  "定垒冲击",
+                       "type":  "active",
+                       "routes":  [
+                                      "均衡",
+                                      "防御"
+                                  ]
+                   },
+                   {
+                       "id":  "A08",
+                       "name":  "牵锋震荡",
+                       "type":  "active",
+                       "routes":  [
+                                      "进攻",
+                                      "均衡",
+                                      "防御"
+                                  ]
+                   },
+                   {
+                       "id":  "A09",
+                       "name":  "环壁扫击",
+                       "type":  "active",
+                       "routes":  [
+                                      "均衡",
+                                      "防御"
+                                  ]
+                   },
+                   {
+                       "id":  "P01",
+                       "name":  "灼血",
+                       "type":  "passive",
+                       "routes":  [
+                                      "进攻",
+                                      "均衡",
+                                      "防御"
+                                  ]
+                   },
+                   {
+                       "id":  "P02",
+                       "name":  "余势",
+                       "type":  "passive",
+                       "routes":  [
+                                      "进攻",
+                                      "均衡",
+                                      "防御"
+                                  ]
+                   },
+                   {
+                       "id":  "P03",
+                       "name":  "铁幕",
+                       "type":  "passive",
+                       "routes":  [
+                                      "均衡",
+                                      "防御"
+                                  ]
+                   },
+                   {
+                       "id":  "P04",
+                       "name":  "续誓",
+                       "type":  "passive",
+                       "routes":  [
+                                      "均衡",
+                                      "防御"
+                                  ]
+                   },
+                   {
+                       "id":  "P05",
+                       "name":  "重锋",
+                       "type":  "passive",
+                       "routes":  [
+                                      "进攻",
+                                      "均衡",
+                                      "防御"
+                                  ]
+                   },
+                   {
+                       "id":  "P06",
+                       "name":  "游步",
+                       "type":  "passive",
+                       "routes":  [
+                                      "进攻",
+                                      "均衡",
+                                      "防御"
+                                  ]
+                   },
+                   {
+                       "id":  "P07",
+                       "name":  "贯势",
+                       "type":  "passive",
+                       "routes":  [
+                                      "进攻",
+                                      "均衡",
+                                      "防御"
+                                  ]
+                   },
+                   {
+                       "id":  "P08",
+                       "name":  "定息",
+                       "type":  "passive",
+                       "routes":  [
+                                      "进攻",
+                                      "均衡",
+                                      "防御"
+                                  ]
+                   },
+                   {
+                       "id":  "P09",
+                       "name":  "回响",
+                       "type":  "passive",
+                       "routes":  [
+                                      "进攻",
+                                      "均衡",
+                                      "防御"
+                                  ]
+                   },
+                   {
+                       "id":  "P10",
+                       "name":  "追隙",
+                       "type":  "passive",
+                       "routes":  [
+                                      "进攻",
+                                      "均衡",
+                                      "防御"
+                                  ]
+                   },
+                   {
+                       "id":  "P11",
+                       "name":  "锚步",
+                       "type":  "passive",
+                       "routes":  [
+                                      "均衡",
+                                      "防御"
+                                  ]
+                   },
+                   {
+                       "id":  "P12",
+                       "name":  "震壁",
+                       "type":  "passive",
+                       "routes":  [
+                                      "均衡",
+                                      "防御"
+                                  ]
+                   },
+                   {
+                       "id":  "P13",
+                       "name":  "猎痕",
+                       "type":  "passive",
+                       "routes":  [
+                                      "进攻",
+                                      "均衡",
+                                      "防御"
+                                  ]
+                   },
+                   {
+                       "id":  "P14",
+                       "name":  "断流",
+                       "type":  "passive",
+                       "routes":  [
+                                      "进攻",
+                                      "均衡",
+                                      "防御"
+                                  ]
+                   },
+                   {
+                       "id":  "P15",
+                       "name":  "坚心",
+                       "type":  "passive",
+                       "routes":  [
+                                      "均衡",
+                                      "防御"
+                                  ]
+                   }
+               ],
+    "classes":  [
+                    {
+                        "id":  "C01",
+                        "name":  "裂阵统领",
+                        "routes":  [
+                                       "进攻"
+                                   ],
+                        "hidden":  false,
+                        "requiredSkillIds":  [
+
+                                             ]
+                    },
+                    {
+                        "id":  "C02",
+                        "name":  "逐猎锐士",
+                        "routes":  [
+                                       "进攻"
+                                   ],
+                        "hidden":  false,
+                        "requiredSkillIds":  [
+
+                                             ]
+                    },
+                    {
+                        "id":  "C03",
+                        "name":  "行锋卫长",
+                        "routes":  [
+                                       "均衡"
+                                   ],
+                        "hidden":  false,
+                        "requiredSkillIds":  [
+
+                                             ]
+                    },
+                    {
+                        "id":  "C04",
+                        "name":  "折锋裁士",
+                        "routes":  [
+                                       "均衡"
+                                   ],
+                        "hidden":  false,
+                        "requiredSkillIds":  [
+
+                                             ]
+                    },
+                    {
+                        "id":  "C05",
+                        "name":  "壁垒骑领",
+                        "routes":  [
+                                       "防御"
+                                   ],
+                        "hidden":  false,
+                        "requiredSkillIds":  [
+
+                                             ]
+                    },
+                    {
+                        "id":  "C06",
+                        "name":  "返誓守卫",
+                        "routes":  [
+                                       "防御"
+                                   ],
+                        "hidden":  false,
+                        "requiredSkillIds":  [
+
+                                             ]
+                    },
+                    {
+                        "id":  "H01",
+                        "name":  "狂战士",
+                        "routes":  [
+                                       "进攻",
+                                       "均衡"
+                                   ],
+                        "hidden":  true,
+                        "requiredSkillIds":  [
+                                                 "P01",
+                                                 "P02"
+                                             ]
+                    },
+                    {
+                        "id":  "H02",
+                        "name":  "圣骑士",
+                        "routes":  [
+                                       "均衡",
+                                       "防御"
+                                   ],
+                        "hidden":  true,
+                        "requiredSkillIds":  [
+                                                 "P03",
+                                                 "P04"
+                                             ]
+                    },
+                    {
+                        "id":  "H03",
+                        "name":  "御锋行者",
+                        "routes":  [
+                                       "均衡",
+                                       "防御"
+                                   ],
+                        "hidden":  true,
+                        "requiredSkillIds":  [
+                                                 "P02",
+                                                 "P03"
+                                             ]
+                    },
+                    {
+                        "id":  "H04",
+                        "name":  "碎岳执刃",
+                        "routes":  [
+                                       "进攻"
+                                   ],
+                        "hidden":  true,
+                        "requiredSkillIds":  [
+                                                 "P05",
+                                                 "P07"
+                                             ]
+                    },
+                    {
+                        "id":  "H05",
+                        "name":  "回轮剑师",
+                        "routes":  [
+                                       "均衡"
+                                   ],
+                        "hidden":  true,
+                        "requiredSkillIds":  [
+                                                 "P06",
+                                                 "P09"
+                                             ]
+                    },
+                    {
+                        "id":  "H06",
+                        "name":  "铸垒镇卫",
+                        "routes":  [
+                                       "防御"
+                                   ],
+                        "hidden":  true,
+                        "requiredSkillIds":  [
+                                                 "P11",
+                                                 "P12"
+                                             ]
+                    }
+                ],
+    "builds":  [
+                   {
+                       "id":  "B01",
+                       "name":  "血潮重刃",
+                       "route":  "进攻",
+                       "weapon":  "重刃",
+                       "active":  "A01",
+                       "passives":  [
+                                        "P01",
+                                        "P02",
+                                        "P05"
+                                    ],
+                       "targetClass":  "H01"
+                   },
+                   {
+                       "id":  "B02",
+                       "name":  "裂岳重刃",
+                       "route":  "进攻",
+                       "weapon":  "重刃",
+                       "active":  "A04",
+                       "passives":  [
+                                        "P05",
+                                        "P07",
+                                        "P08"
+                                    ],
+                       "targetClass":  "H04"
+                   },
+                   {
+                       "id":  "B03",
+                       "name":  "锋盾轮转",
+                       "route":  "均衡",
+                       "weapon":  "剑盾",
+                       "active":  "A03",
+                       "passives":  [
+                                        "P02",
+                                        "P03",
+                                        "P09"
+                                    ],
+                       "targetClass":  "H03"
+                   },
+                   {
+                       "id":  "B04",
+                       "name":  "回轮双刃",
+                       "route":  "均衡",
+                       "weapon":  "双刃",
+                       "active":  "A06",
+                       "passives":  [
+                                        "P06",
+                                        "P09",
+                                        "P10"
+                                    ],
+                       "targetClass":  "H05"
+                   },
+                   {
+                       "id":  "B05",
+                       "name":  "余光剑盾",
+                       "route":  "防御",
+                       "weapon":  "剑盾",
+                       "active":  "A02",
+                       "passives":  [
+                                        "P03",
+                                        "P04",
+                                        "P15"
+                                    ],
+                       "targetClass":  "H02"
+                   },
+                   {
+                       "id":  "B06",
+                       "name":  "守点剑盾",
+                       "route":  "防御",
+                       "weapon":  "剑盾",
+                       "active":  "A07",
+                       "passives":  [
+                                        "P11",
+                                        "P12",
+                                        "P15"
+                                    ],
+                       "targetClass":  "C05"
+                   }
+               ]
+}

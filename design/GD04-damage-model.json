@@ -1,0 +1,12 @@
+{
+  "task":"GD04",
+  "status":"illustrative-design-assumptions-not-balanced-not-implemented",
+  "shared":{"weaponBase":100,"strength":20,"strengthCoefficient":2,"critChance":0.1,"critMultiplier":1.5,"targetArmor":50,"baseAttackIntervalSeconds":1,"skillCooldownSeconds":8,"skillActionLockSeconds":0.4,"playerHp":1000,"incomingRawDps":50},
+  "routes":[
+    {"id":"offense","name":"进攻","damageCoefficient":1.2,"attackSpeedBonus":0.1,"skillMultiplier":3.5,"armor":20,"incomingVulnerability":0.15},
+    {"id":"balanced","name":"均衡","damageCoefficient":1,"attackSpeedBonus":0.05,"skillMultiplier":2.8,"armor":60,"incomingVulnerability":0},
+    {"id":"defense","name":"防御","damageCoefficient":0.85,"attackSpeedBonus":0,"skillMultiplier":2.4,"armor":120,"incomingVulnerability":0}
+  ],
+  "conditionalExamples":{"berserker":{"startingHp":1000,"currentHpCostFraction":0.06,"paidCastsRequired":3,"bonusRootAttacks":3,"extraStrikeMultiplier":0.6},"paladin":{"remainingShield":200,"shieldToRawDamage":0.8,"optionalEquippedShieldExpiryHealFraction":0.25},"guard":{"extraStrikeMultiplier":0.45,"shieldBefore":50,"shieldCap":100,"shieldTopUp":30}},
+  "limits":["The route baselines exclude awakening effects, shields, healing, enemy AI, missed attacks and target downtime.","Damage coefficients describe hypothetical final loadouts, not per-skill-point grants or equal-budget balance proof.","Skill occupies the basic-attack timeline; no free simultaneous full-rate attack and cast.","Armor is applied once. Incoming armor mitigation occurs before shield absorption.","Derived shield damage and follow-up strikes cannot crit again, lifesteal or recursively generate resources in these examples."]
+}

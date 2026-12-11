@@ -1,0 +1,19 @@
+{
+  "date": "2026-10-24T10:06:29.821Z",
+  "browser": "155.0.8059.85",
+  "url": "http://127.0.0.1:56713/",
+  "info": {
+    "width": 1280,
+    "height": 720,
+    "duration": 10.24,
+    "muted": true,
+    "loop": true,
+    "paused": false,
+    "canPlay": "probably",
+    "time": 0.248596,
+    "error": null
+  },
+  "afterLoop": 0.020507,
+  "errors": [],
+  "scope": "Actual muted autoplay, MP4 dimensions/duration and end-to-start video loop; not a judgment of animation quality."
+}

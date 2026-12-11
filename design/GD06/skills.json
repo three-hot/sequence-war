@@ -1,0 +1,606 @@
+{
+  "projectId": "system-awakening-20261021",
+  "taskId": "GD06",
+  "version": 1,
+  "status": "design_proposal_unimplemented_unbalanced",
+  "comparison": {
+    "level": 10,
+    "activeRank": 1,
+    "passiveRanks": [
+      2,
+      2,
+      1
+    ],
+    "specializationRank": 1,
+    "warriorS": 68,
+    "mageS": 64,
+    "oldGD05BudgetValidated": false
+  },
+  "skills": [
+    {
+      "id": "W_RO_small1",
+      "routeId": "W_RO",
+      "sourceSkillId": "W_A05",
+      "name": "穿阵直刺",
+      "slot": "small1",
+      "displayRank": 1,
+      "cooldownSeconds": 3,
+      "baseDamageS": 1.5,
+      "castSeconds": 0.4,
+      "range": "长4.5米×宽1.2米直线",
+      "targetCap": 3,
+      "baseMana": 0,
+      "referencePaidMana": 0,
+      "hpCost": "狂战内核/灼血生效时，每次合法主动提交扣当前生命6%，非致死，仅一次；其他0",
+      "effect": "短窗口穿线；无破甲",
+      "shieldEligible": false
+    },
+    {
+      "id": "W_RO_small2",
+      "routeId": "W_RO",
+      "sourceSkillId": "W_A01",
+      "name": "裂地挥击",
+      "slot": "small2",
+      "displayRank": 1,
+      "cooldownSeconds": 5,
+      "baseDamageS": 2.2,
+      "castSeconds": 0.4,
+      "range": "前方3米、120°扇形",
+      "targetCap": 3,
+      "baseMana": 0,
+      "referencePaidMana": 0,
+      "hpCost": "狂战内核/灼血生效时，每次合法主动提交扣当前生命6%，非致死，仅一次；其他0",
+      "effect": "清近群；无护盾",
+      "shieldEligible": false
+    },
+    {
+      "id": "W_RO_ultimate",
+      "routeId": "W_RO",
+      "sourceSkillId": "W_A04",
+      "name": "血锋断界",
+      "slot": "ultimate",
+      "displayRank": 1,
+      "cooldownSeconds": 18,
+      "baseDamageS": 5.8,
+      "castSeconds": 0.8,
+      "range": "提交时自身为中心半径3米",
+      "targetCap": 3,
+      "baseMana": 0,
+      "referencePaidMana": 0,
+      "hpCost": "狂战内核/灼血生效时，每次合法主动提交扣当前生命6%，非致死，仅一次；其他0",
+      "effect": "蓄力重击；无无敌、无硬打断",
+      "shieldEligible": false
+    },
+    {
+      "id": "W_RB_small1",
+      "routeId": "W_RB",
+      "sourceSkillId": "W_A05",
+      "name": "穿阵直刺",
+      "slot": "small1",
+      "displayRank": 1,
+      "cooldownSeconds": 3,
+      "baseDamageS": 1.5,
+      "castSeconds": 0.4,
+      "range": "长4.5米×宽1.2米直线",
+      "targetCap": 3,
+      "baseMana": 0,
+      "referencePaidMana": 0,
+      "hpCost": "0",
+      "effect": "短窗口直刺；无破甲",
+      "shieldEligible": true
+    },
+    {
+      "id": "W_RB_small2",
+      "routeId": "W_RB",
+      "sourceSkillId": "W_A03",
+      "name": "回锋突扫",
+      "slot": "small2",
+      "displayRank": 1,
+      "cooldownSeconds": 5,
+      "baseDamageS": 2,
+      "castSeconds": 0.4,
+      "range": "前移2米、扫宽2米",
+      "targetCap": 3,
+      "baseMana": 0,
+      "referencePaidMana": 0,
+      "hpCost": "0",
+      "effect": "向锁定目标方向短移；不无敌",
+      "shieldEligible": true
+    },
+    {
+      "id": "W_RB_ultimate",
+      "routeId": "W_RB",
+      "sourceSkillId": "W_A04",
+      "name": "落岳断击",
+      "slot": "ultimate",
+      "displayRank": 1,
+      "cooldownSeconds": 18,
+      "baseDamageS": 5.5,
+      "castSeconds": 0.8,
+      "range": "提交时自身为中心半径3米",
+      "targetCap": 3,
+      "baseMana": 0,
+      "referencePaidMana": 0,
+      "hpCost": "0",
+      "effect": "蓄力范围重击；无硬打断",
+      "shieldEligible": true
+    },
+    {
+      "id": "W_RD_small1",
+      "routeId": "W_RD",
+      "sourceSkillId": "W_A05",
+      "name": "穿阵直刺",
+      "slot": "small1",
+      "displayRank": 1,
+      "cooldownSeconds": 4,
+      "baseDamageS": 1.4,
+      "castSeconds": 0.4,
+      "range": "长4.5米×宽1.2米直线",
+      "targetCap": 3,
+      "baseMana": 0,
+      "referencePaidMana": 0,
+      "hpCost": "0",
+      "effect": "守距轻刺；无破甲",
+      "shieldEligible": true
+    },
+    {
+      "id": "W_RD_small2",
+      "routeId": "W_RD",
+      "sourceSkillId": "W_A02",
+      "name": "誓光震击",
+      "slot": "small2",
+      "displayRank": 1,
+      "cooldownSeconds": 6,
+      "baseDamageS": 1.9,
+      "castSeconds": 0.4,
+      "range": "自身半径2.5米",
+      "targetCap": 3,
+      "baseMana": 0,
+      "referencePaidMana": 0,
+      "hpCost": "0",
+      "effect": "命中尝试生0.2S盾，纳入共享生盾门控",
+      "shieldEligible": true
+    },
+    {
+      "id": "W_RD_ultimate",
+      "routeId": "W_RD",
+      "sourceSkillId": "W_A04",
+      "name": "誓壁镇阵",
+      "slot": "ultimate",
+      "displayRank": 1,
+      "cooldownSeconds": 20,
+      "baseDamageS": 4.5,
+      "castSeconds": 0.8,
+      "range": "提交时自身为中心半径3米",
+      "targetCap": 3,
+      "baseMana": 0,
+      "referencePaidMana": 0,
+      "hpCost": "0",
+      "effect": "命中候选0.9S/4秒盾，共享6秒生盾门控；门控未好仍伤害、不补盾，UI提示；无消盾转伤",
+      "shieldEligible": true
+    },
+    {
+      "id": "M_RE_small1",
+      "routeId": "M_RE",
+      "sourceSkillId": "M_A00",
+      "name": "琥珀星弹",
+      "slot": "small1",
+      "displayRank": 1,
+      "cooldownSeconds": 3,
+      "baseDamageS": 1.4,
+      "castSeconds": 0.4,
+      "range": "7米单体",
+      "targetCap": 1,
+      "baseMana": 12,
+      "referencePaidMana": 15,
+      "hpCost": "0",
+      "effect": "低费用补伤",
+      "shieldEligible": false
+    },
+    {
+      "id": "M_RE_small2",
+      "routeId": "M_RE",
+      "sourceSkillId": "M_A01",
+      "name": "炎环跃爆",
+      "slot": "small2",
+      "displayRank": 1,
+      "cooldownSeconds": 6,
+      "baseDamageS": 2.3,
+      "castSeconds": 0.4,
+      "range": "锁定目标提交位置半径2.5米，中心射程7米",
+      "targetCap": 3,
+      "baseMana": 22,
+      "referencePaidMana": 27,
+      "hpCost": "0",
+      "effect": "范围爆发；无额外位移",
+      "shieldEligible": false
+    },
+    {
+      "id": "M_RE_ultimate",
+      "routeId": "M_RE",
+      "sourceSkillId": "M_A04",
+      "name": "碎辉落核",
+      "slot": "ultimate",
+      "displayRank": 1,
+      "cooldownSeconds": 20,
+      "baseDamageS": 6,
+      "castSeconds": 0.8,
+      "range": "锁定目标提交位置半径3米，中心射程7米",
+      "targetCap": 3,
+      "baseMana": 45,
+      "referencePaidMana": 54,
+      "hpCost": "0",
+      "effect": "0.8秒后落地；敌人可走出",
+      "shieldEligible": false
+    },
+    {
+      "id": "M_RA_small1",
+      "routeId": "M_RA",
+      "sourceSkillId": "M_A00",
+      "name": "琥珀星弹",
+      "slot": "small1",
+      "displayRank": 1,
+      "cooldownSeconds": 3,
+      "baseDamageS": 1.2,
+      "castSeconds": 0.4,
+      "range": "7米单体",
+      "targetCap": 1,
+      "baseMana": 10,
+      "referencePaidMana": 11,
+      "hpCost": "0",
+      "effect": "低费补伤",
+      "shieldEligible": false
+    },
+    {
+      "id": "M_RA_small2",
+      "routeId": "M_RA",
+      "sourceSkillId": "M_A02",
+      "name": "流光穿梭",
+      "slot": "small2",
+      "displayRank": 1,
+      "cooldownSeconds": 5,
+      "baseDamageS": 1.8,
+      "castSeconds": 0.4,
+      "range": "长7米×宽1米直线",
+      "targetCap": 3,
+      "baseMana": 18,
+      "referencePaidMana": 19,
+      "hpCost": "0",
+      "effect": "穿线；原名穿梭不授予位移",
+      "shieldEligible": false
+    },
+    {
+      "id": "M_RA_ultimate",
+      "routeId": "M_RA",
+      "sourceSkillId": "M_A05",
+      "name": "折返晶束",
+      "slot": "ultimate",
+      "displayRank": 1,
+      "cooldownSeconds": 18,
+      "baseDamageS": 4.8,
+      "castSeconds": 0.8,
+      "range": "从提交起点发长7米×宽1米法束，短移2米",
+      "targetCap": 3,
+      "baseMana": 36,
+      "referencePaidMana": 37,
+      "hpCost": "0",
+      "effect": "移动方向按方向输入，无输入后撤；无无敌",
+      "shieldEligible": false
+    },
+    {
+      "id": "M_RC_small1",
+      "routeId": "M_RC",
+      "sourceSkillId": "M_A00",
+      "name": "琥珀星弹",
+      "slot": "small1",
+      "displayRank": 1,
+      "cooldownSeconds": 3,
+      "baseDamageS": 1.2,
+      "castSeconds": 0.4,
+      "range": "7米单体",
+      "targetCap": 1,
+      "baseMana": 12,
+      "referencePaidMana": 12,
+      "hpCost": "0",
+      "effect": "维持主目标、补伤",
+      "shieldEligible": false
+    },
+    {
+      "id": "M_RC_small2",
+      "routeId": "M_RC",
+      "sourceSkillId": "M_A03",
+      "name": "缚纹结界",
+      "slot": "small2",
+      "displayRank": 1,
+      "cooldownSeconds": 6,
+      "baseDamageS": 1.6,
+      "castSeconds": 0.4,
+      "range": "锁定目标提交位置半径2.5米，中心射程7米",
+      "targetCap": 3,
+      "baseMana": 20,
+      "referencePaidMana": 20,
+      "hpCost": "0",
+      "effect": "经缚印材料施加普通敌减速/首领缚痕",
+      "shieldEligible": false
+    },
+    {
+      "id": "M_RC_ultimate",
+      "routeId": "M_RC",
+      "sourceSkillId": "M_A06",
+      "name": "蚀印流岚",
+      "slot": "ultimate",
+      "displayRank": 1,
+      "cooldownSeconds": 18,
+      "baseDamageS": 3.8,
+      "castSeconds": 0.8,
+      "range": "锁定目标提交位置半径2.5米，中心射程7米",
+      "targetCap": 3,
+      "baseMana": 40,
+      "referencePaidMana": 40,
+      "hpCost": "0",
+      "effect": "另施6秒侵蚀，每秒0.3S；与材料同名取强，延咒另延时",
+      "shieldEligible": false
+    }
+  ],
+  "builds": [
+    {
+      "routeId": "W_RO",
+      "routeName": "进攻",
+      "passives": [
+        [
+          "W_P01",
+          2,
+          "灼血：主动根直击增伤20%，每次合法提交耗当前生命6%，非致死"
+        ],
+        [
+          "W_P02",
+          2,
+          "余势：三次根普攻存一次下一主动增伤20%"
+        ],
+        [
+          "W_P07",
+          1,
+          "贯势：普攻忽略10%护甲"
+        ]
+      ],
+      "specialization": [
+        "W_T01",
+        1,
+        "重锋：普攻增伤8%、间隔增加5%"
+      ],
+      "normal": "W_C01",
+      "hidden": "W_H01"
+    },
+    {
+      "routeId": "W_RB",
+      "routeName": "均衡",
+      "passives": [
+        [
+          "W_P02",
+          2,
+          "余势：三次根普攻存一次下一主动增伤20%"
+        ],
+        [
+          "W_P03",
+          2,
+          "铁幕：根主动命中尝试生成0.6S、4秒盾"
+        ],
+        [
+          "W_P09",
+          1,
+          "回响：合法主动提交后存下一普攻+0.1S，不叠存"
+        ]
+      ],
+      "specialization": [
+        "W_T03",
+        1,
+        "积势：三普攻充能被下一主动兑现时另增伤5%"
+      ],
+      "normal": "W_C03",
+      "hidden": "W_H03"
+    },
+    {
+      "routeId": "W_RD",
+      "routeName": "防御",
+      "passives": [
+        [
+          "W_P03",
+          2,
+          "铁幕：根主动命中尝试生成0.6S、4秒盾"
+        ],
+        [
+          "W_P04",
+          2,
+          "续誓：主动命中来源盾自然到期按余盾20%回血"
+        ],
+        [
+          "W_P11",
+          1,
+          "锚步：修订为停步时新盾量+10%，不延长4秒期限"
+        ]
+      ],
+      "specialization": [
+        "W_T05",
+        1,
+        "盾容：新盾量+10%、主动根直击-2%"
+      ],
+      "normal": "W_C05",
+      "hidden": "W_H02"
+    },
+    {
+      "routeId": "M_RE",
+      "routeName": "元素",
+      "passives": [
+        [
+          "M_P01",
+          2,
+          "燃注：主动根直击+20%，基础蓝耗×1.2后向上取整"
+        ],
+        [
+          "M_P02",
+          2,
+          "余烬：3秒每秒0.3S灼烧"
+        ],
+        [
+          "M_P07",
+          1,
+          "聚焰：根直击暴击率+3个百分点"
+        ]
+      ],
+      "specialization": [
+        "M_T01",
+        1,
+        "猛燃：根直击+8%，本轮不加费"
+      ],
+      "normal": "M_C01",
+      "hidden": "M_H01"
+    },
+    {
+      "routeId": "M_RA",
+      "routeName": "奥术",
+      "passives": [
+        [
+          "M_P03",
+          2,
+          "节律：三次根普攻存下一主动折费8蓝"
+        ],
+        [
+          "M_P04",
+          2,
+          "织流：合法主动提交后存下一普攻+0.2S"
+        ],
+        [
+          "M_P08",
+          1,
+          "明晰：停步1秒后每秒额外回0.5蓝，移动失效"
+        ]
+      ],
+      "specialization": [
+        "M_T03",
+        1,
+        "促流：三招各减0.3秒冷却、费用各+1蓝"
+      ],
+      "normal": "M_C02",
+      "hidden": "M_H02"
+    },
+    {
+      "routeId": "M_RC",
+      "routeName": "咒术",
+      "passives": [
+        [
+          "M_P05",
+          2,
+          "缚印：普通敌减速25%共2秒；首领改2秒法术易伤3%"
+        ],
+        [
+          "M_P06",
+          2,
+          "侵蚀：3秒每秒0.2S侵蚀"
+        ],
+        [
+          "M_P09",
+          1,
+          "延咒：侵蚀时长+1秒、秒伤不变"
+        ]
+      ],
+      "specialization": [
+        "M_T05",
+        1,
+        "缠缚：普通减速/首领缚痕延长0.3秒，侵蚀伤害-2%"
+      ],
+      "normal": "M_C03",
+      "hidden": "M_H03"
+    }
+  ],
+  "rules": {
+    "targeting": "手动锁定一个主目标；有效锁定不随最近敌变化；无锁定自动最近、同距按ID。目标死亡/主动改锁清咒术链；失射程不自动换锁。范围次目标按距离/ID，主目标优先，最多3。",
+    "actionLock": "共享动作锁，三技能不并行；各自CD从合法提交起；动作占时冻结普攻倒计时，完成续原倒计时；不强制技能后普攻。",
+    "shield": {
+      "sharedIcdSeconds": 6,
+      "durationSeconds": 4,
+      "scope": "同一角色全部技能/材料/内核新生盾；同一次命中候选取最大后才占用一次ICD；御锋补现盾不算新生，不能续期",
+      "progressionOverride": "锚步不再延长期限，改停步新盾量+10%",
+      "icdStart": "命中型技能/材料/内核由根主目标实际命中触发；周期盾由8秒周期事件触发，两类共用6秒门控。就绪时汇总该事件候选取大后提交即占6秒，即使旧盾胜出也占机会并保留原期限。未就绪跳过、不刷新任何计时。同帧先旧盾到期，再周期盾，再主动命中生盾。"
+    },
+    "charging": "存在三普攻机制的路线，其三普攻进度不因施法清零，满3存1份不继续累计；对应主动提交消费充能，落空不退。元素烬冠按三次根主动主目标命中计，不按普攻。追击/强化普攻/回响各只存1份，新主动刷新不叠次数，同次nextbasic各结算一次。",
+    "manaFormula": {
+      "M_RE": "ceil(baseMana*1.2)+爆燃就绪提交附费8；猛燃不加费",
+      "M_RA": "max(8,baseMana+1-节律就绪时8)+星轨就绪时8",
+      "M_RC": "max(8,baseMana)；内核/所选专精无附费"
+    },
+    "regen": "上限100；自然2/秒；根普攻命中回3、全局每秒帽3；明晰额外0.5/秒；派生不回蓝。",
+    "damage": "S=武器+2主属性；本轮rank1倍率只用表内值，不再乘GD05的rank3系数；战士路线系数进攻1.15/均衡1/防御0.9，法师1；同类根增伤加算，减伤另结算。",
+    "dot": "同名同源不叠；同次材料/内核/大招候选按单跳伤害再时长取强一份。新DOT单跳伤害低于现存DOT则不覆盖、不延时、不补跳；同强或更强才替换为新DOT、丢旧剩余。派生不回蓝递归。"
+  },
+  "manaAudit": [
+    {
+      "routeId": "M_RE",
+      "base": [
+        12,
+        22,
+        45
+      ],
+      "paidUncharged": [
+        15,
+        27,
+        54
+      ],
+      "total": 96,
+      "remainingFrom100WithoutRegen": 4,
+      "chargedSurcharge": 8,
+      "chargedCosts": [
+        23,
+        35,
+        62
+      ],
+      "openingChargedPossible": false
+    },
+    {
+      "routeId": "M_RA",
+      "base": [
+        10,
+        18,
+        36
+      ],
+      "paidUncharged": [
+        11,
+        19,
+        37
+      ],
+      "total": 67,
+      "remainingFrom100WithoutRegen": 33,
+      "discountOnly": [
+        8,
+        11,
+        29
+      ],
+      "discountAndHiddenCharge": [
+        16,
+        19,
+        37
+      ],
+      "hiddenChargeOnly": [
+        19,
+        27,
+        45
+      ],
+      "openingChargedPossible": false
+    },
+    {
+      "routeId": "M_RC",
+      "base": [
+        12,
+        20,
+        40
+      ],
+      "paidUncharged": [
+        12,
+        20,
+        40
+      ],
+      "total": 72,
+      "remainingFrom100WithoutRegen": 28,
+      "openingChargedPossible": false
+    }
+  ]
+}

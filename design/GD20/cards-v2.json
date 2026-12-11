@@ -1,0 +1,1787 @@
+{
+  "schemaVersion": "2.0.0",
+  "status": "first_implemented_probability_user_approved_target_pending_unbalanced",
+  "projectId": "system-awakening-20261021",
+  "cardCount": 30,
+  "sourceOfTruth": "修订方向-v2.md",
+  "model": {
+    "slotRank": {
+      "slots": [
+        "U",
+        "I",
+        "O"
+      ],
+      "max": 3,
+      "multiplierByRank": [
+        0,
+        1,
+        1.2,
+        1.4
+      ],
+      "repeatCurrentSkill": "slotRank+1",
+      "replaceDifferentSkill": "inheritSlotRankNoIncrement",
+      "learnNeverUsedEmpty": "onePickSetsSlotRank1",
+      "discardedSkill": "notRetained",
+      "uniqueSkillId": true,
+      "swap": "onlyTwoOccupiedSmallSlotsSwapOccupantsRanksRemainAtSlots",
+      "moveToEmpty": "disabled",
+      "swapCooldown": "two destinations both get max(previous U remaining, previous I remaining); replacement preserves destination remaining"
+    },
+    "globalElementRank": {
+      "ids": [
+        "E01",
+        "E02",
+        "E03"
+      ],
+      "max": 3,
+      "coefficientByRank": [
+        0,
+        0.35,
+        0.55,
+        0.75
+      ],
+      "nativeElementDoesNotGrantOwnership": true
+    },
+    "singleAugment": {
+      "objects": [
+        "basic",
+        "U",
+        "I",
+        "O"
+      ],
+      "capacityPerObject": 1,
+      "options": "one owned M01 neutral magic enchant OR one owned element OR one owned B/D option OR empty",
+      "editing": "direct target choice on acquisition; optional free post-choice arrangement or explicitly paused playing arrangement",
+      "nativeElement": "doesNotOccupySocketAndMayDiffer",
+      "follow": "socket follows object/slot if compatible; incompatible clears selection without losing owned ability"
+    },
+    "ownedRank": "非主动卡等级表示全局拥有等级；element与augment使用各自progression.kind，不使用skill本体rank。",
+    "prerequisites": "allOf全部满足，非空anyOf至少一项；ownedRank只查当前全局持有能力；firstAcquisition用于新装技能，已装备重复卡升级不再检查小招先修。",
+    "availability": "先枚举至少一个可以实际应用的目标。已装主动只供原槽升级，满槽级过滤同ID；未装主动可装空槽或替换同类型槽，即使槽已满级。socketOption须至少一处当前兼容宿主且可提高全局等级/新解锁后立即选择该选项，不因一处满级或不兼容剔除整个卡。",
+    "nativeState": "原生元素与附加元素可以不同；相同元素状态每根每目标只应用一次。",
+    "damageSnapshot": "At attack submission snapshot physical/magic stats, slotRank, native element and augment type/global rank; existing DOT/shock retains original type and remaining budget; conversion only affects later submissions."
+  },
+  "initial": {
+    "weapon": "broadblade",
+    "level": 1,
+    "physicalAttack": 40,
+    "magicAttack": 0,
+    "maxHealth": 300,
+    "health": 300,
+    "armor": 0,
+    "magicResistance": 0,
+    "physicalCrit": 0,
+    "magicCrit": 0,
+    "critMultiplier": 1.5,
+    "mana": 0,
+    "maxMana": 0,
+    "manaRegenPerSecond": 0,
+    "slots": {
+      "U": {
+        "skillId": "A01",
+        "slotRank": 1
+      },
+      "I": {
+        "skillId": null,
+        "slotRank": 0
+      },
+      "O": {
+        "skillId": null,
+        "slotRank": 0
+      }
+    },
+    "ownedRanks": {},
+    "globalElementRanks": {
+      "E01": 0,
+      "E02": 0,
+      "E03": 0
+    },
+    "socketSelections": {
+      "basic": null,
+      "U": null,
+      "I": null,
+      "O": null
+    },
+    "freeSkills": [
+      "A01"
+    ],
+    "refreshTokens": 2
+  },
+  "progression": {
+    "normalCount": 18,
+    "normalXp": 10,
+    "eliteCount": 3,
+    "eliteXp": 40,
+    "xpPerLevel": 30,
+    "preBossChoices": 10,
+    "bossXp": 0,
+    "bossScore": 50,
+    "automaticAttackPerLevel": 0,
+    "attributePointsPerLevel": 0,
+    "skillPointsPerLevel": 0
+  },
+  "offerPolicy": {
+    "firstOffer": [
+      "P01",
+      "M01",
+      "S02"
+    ],
+    "laterSlots": {
+      "1": "attributeOrEntry",
+      "2": "active",
+      "3": "elementAugmentSpecialistSurvivalOrConversion"
+    },
+    "conversion": "if eligible roll 0.05 once before whole-offer creation; success forces C01 slot3; refresh keeps same result",
+    "rareActiveChoiceIndices": [
+      4,
+      7,
+      10
+    ],
+    "rareActivePlacement": "slot2, first prefer one eligible rare active; no rare elsewhere or outside windows",
+    "tagWeights": {
+      "matching": 2,
+      "other": 1,
+      "eligibleTags": [
+        "physical",
+        "magic",
+        "fire",
+        "ice",
+        "lightning"
+      ]
+    },
+    "distinctCardIds": true,
+    "rerolls": 2,
+    "rerollConversionRoll": false,
+    "skip": "consume choice; P03 rank+1 if not max else heal30; full health may forfeit",
+    "fallback": "show remaining legal cards then repeat emergencyHeal30 UI action, not new card"
+  },
+  "cards": [
+    {
+      "id": "P01",
+      "name": "磨砺锋刃",
+      "category": "attribute",
+      "rarity": "common",
+      "progression": {
+        "kind": "ownedRank",
+        "maxRank": 3
+      },
+      "prerequisitePhase": "everyOffer",
+      "prerequisites": {
+        "allOf": [],
+        "anyOf": []
+      },
+      "binding": {
+        "kind": "global"
+      },
+      "effect": [
+        {
+          "rank": 1,
+          "rule": "物攻累计+10"
+        },
+        {
+          "rank": 2,
+          "rule": "物攻累计+20"
+        },
+        {
+          "rank": 3,
+          "rule": "物攻累计+30"
+        }
+      ],
+      "tags": [
+        "physical"
+      ]
+    },
+    {
+      "id": "P02",
+      "name": "魔力增幅",
+      "category": "attribute",
+      "rarity": "common",
+      "progression": {
+        "kind": "ownedRank",
+        "maxRank": 3
+      },
+      "prerequisitePhase": "everyOffer",
+      "prerequisites": {
+        "allOf": [
+          {
+            "type": "ownedRank",
+            "cardId": "M01",
+            "minRank": 1
+          },
+          {
+            "type": "stat",
+            "stat": "magicAttack",
+            "operator": ">",
+            "value": 0
+          }
+        ],
+        "anyOf": []
+      },
+      "binding": {
+        "kind": "global"
+      },
+      "effect": [
+        {
+          "rank": 1,
+          "rule": "魔攻累计+10"
+        },
+        {
+          "rank": 2,
+          "rule": "魔攻累计+20"
+        },
+        {
+          "rank": 3,
+          "rule": "魔攻累计+30"
+        }
+      ],
+      "tags": [
+        "magic"
+      ]
+    },
+    {
+      "id": "P03",
+      "name": "强健体魄",
+      "category": "attribute",
+      "rarity": "common",
+      "progression": {
+        "kind": "ownedRank",
+        "maxRank": 3
+      },
+      "prerequisitePhase": "everyOffer",
+      "prerequisites": {
+        "allOf": [],
+        "anyOf": []
+      },
+      "binding": {
+        "kind": "global"
+      },
+      "effect": [
+        {
+          "rank": 1,
+          "rule": "生命上限累计+60，当前生命+60"
+        },
+        {
+          "rank": 2,
+          "rule": "上限累计+120，本次当前生命+60"
+        },
+        {
+          "rank": 3,
+          "rule": "上限累计+180，本次当前生命+60"
+        }
+      ],
+      "tags": [
+        "defense"
+      ]
+    },
+    {
+      "id": "P04",
+      "name": "钢铁皮肤",
+      "category": "attribute",
+      "rarity": "common",
+      "progression": {
+        "kind": "ownedRank",
+        "maxRank": 3
+      },
+      "prerequisitePhase": "everyOffer",
+      "prerequisites": {
+        "allOf": [],
+        "anyOf": []
+      },
+      "binding": {
+        "kind": "global"
+      },
+      "effect": [
+        {
+          "rank": 1,
+          "rule": "护甲累计+15"
+        },
+        {
+          "rank": 2,
+          "rule": "护甲累计+30"
+        },
+        {
+          "rank": 3,
+          "rule": "护甲累计+45"
+        }
+      ],
+      "tags": [
+        "defense"
+      ]
+    },
+    {
+      "id": "P05",
+      "name": "元素抗性",
+      "category": "attribute",
+      "rarity": "common",
+      "progression": {
+        "kind": "ownedRank",
+        "maxRank": 3
+      },
+      "prerequisitePhase": "everyOffer",
+      "prerequisites": {
+        "allOf": [],
+        "anyOf": []
+      },
+      "binding": {
+        "kind": "global"
+      },
+      "effect": [
+        {
+          "rank": 1,
+          "rule": "魔法抗性累计+15"
+        },
+        {
+          "rank": 2,
+          "rule": "魔法抗性累计+30"
+        },
+        {
+          "rank": 3,
+          "rule": "魔法抗性累计+45"
+        }
+      ],
+      "tags": [
+        "defense"
+      ]
+    },
+    {
+      "id": "P06",
+      "name": "精确打击",
+      "category": "attribute",
+      "rarity": "common",
+      "progression": {
+        "kind": "ownedRank",
+        "maxRank": 3
+      },
+      "prerequisitePhase": "everyOffer",
+      "prerequisites": {
+        "allOf": [],
+        "anyOf": []
+      },
+      "binding": {
+        "kind": "global"
+      },
+      "effect": [
+        {
+          "rank": 1,
+          "rule": "物理暴击率累计+5个百分点"
+        },
+        {
+          "rank": 2,
+          "rule": "累计+10个百分点"
+        },
+        {
+          "rank": 3,
+          "rule": "累计+15个百分点"
+        }
+      ],
+      "tags": [
+        "physical"
+      ]
+    },
+    {
+      "id": "P07",
+      "name": "法术洞察",
+      "category": "attribute",
+      "rarity": "common",
+      "progression": {
+        "kind": "ownedRank",
+        "maxRank": 3
+      },
+      "prerequisitePhase": "everyOffer",
+      "prerequisites": {
+        "allOf": [
+          {
+            "type": "ownedRank",
+            "cardId": "M01",
+            "minRank": 1
+          },
+          {
+            "type": "stat",
+            "stat": "magicAttack",
+            "operator": ">",
+            "value": 0
+          }
+        ],
+        "anyOf": []
+      },
+      "binding": {
+        "kind": "global"
+      },
+      "effect": [
+        {
+          "rank": 1,
+          "rule": "魔法暴击率累计+5个百分点"
+        },
+        {
+          "rank": 2,
+          "rule": "累计+10个百分点"
+        },
+        {
+          "rank": 3,
+          "rule": "累计+15个百分点"
+        }
+      ],
+      "tags": [
+        "magic"
+      ]
+    },
+    {
+      "id": "P08",
+      "name": "魔力循环",
+      "category": "attribute",
+      "rarity": "common",
+      "progression": {
+        "kind": "ownedRank",
+        "maxRank": 3
+      },
+      "prerequisitePhase": "everyOffer",
+      "prerequisites": {
+        "allOf": [
+          {
+            "type": "ownedRank",
+            "cardId": "M01",
+            "minRank": 1
+          },
+          {
+            "type": "stat",
+            "stat": "magicAttack",
+            "operator": ">",
+            "value": 0
+          }
+        ],
+        "anyOf": []
+      },
+      "binding": {
+        "kind": "global"
+      },
+      "effect": [
+        {
+          "rank": 1,
+          "rule": "法力上限累计+20，当前法力本次+20，每秒回复累计+1"
+        },
+        {
+          "rank": 2,
+          "rule": "上限累计+40，当前法力本次+20，回复累计+2/秒"
+        },
+        {
+          "rank": 3,
+          "rule": "上限累计+60，当前法力本次+20，回复累计+3/秒"
+        }
+      ],
+      "tags": [
+        "magic",
+        "resource"
+      ]
+    },
+    {
+      "id": "M01",
+      "name": "魔力附魔",
+      "category": "entry",
+      "rarity": "common",
+      "progression": {
+        "kind": "ownedRank",
+        "maxRank": 1
+      },
+      "prerequisitePhase": "everyOffer",
+      "prerequisites": {
+        "allOf": [],
+        "anyOf": []
+      },
+      "binding": {
+        "kind": "socketOption",
+        "socket": "singleAugment",
+        "allowedObjects": [
+          "basic",
+          "U",
+          "I",
+          "O"
+        ],
+        "multipleObjects": true
+      },
+      "effect": [
+        {
+          "rank": 1,
+          "rule": "魔攻从0变30；最大及当前法力100；自然回复3/秒；所选普攻或已学技能附加0.35×魔攻的无元素魔法伤害，不暴击、不吸血、不递归；与元素和芯共用唯一附加槽"
+        }
+      ],
+      "tags": [
+        "magic"
+      ],
+      "activation": "选卡确认时至少为一个已学对象选择附魔；不占主动或被动槽。旧已学M01无绑定仍保留入口属性，可在暂停调整附魔中绑定，不自动覆盖已有元素。"
+    },
+    {
+      "id": "A01",
+      "name": "回身斩",
+      "category": "active",
+      "rarity": "common",
+      "progression": {
+        "kind": "slotRank",
+        "maxSlotRank": 3,
+        "repeat": "upgradeCurrentlyEquippedSlot",
+        "newSkill": "inheritDestinationRankWithoutIncrement",
+        "empty": "onePickSetsRank1",
+        "rankMultipliers": [
+          1,
+          1.2,
+          1.4
+        ]
+      },
+      "prerequisitePhase": "firstAcquisition",
+      "prerequisites": {
+        "allOf": [],
+        "anyOf": []
+      },
+      "binding": {
+        "kind": "activeSlot",
+        "slotType": "small"
+      },
+      "effect": {
+        "baseCoefficient": 1.2,
+        "damageType": "physical",
+        "nativeElement": null,
+        "cdSeconds": 6,
+        "manaCost": 0,
+        "geometry": {
+          "shape": "sector",
+          "angle": 120,
+          "radius": 110,
+          "maxTargets": 3
+        },
+        "rule": "本体直接伤害=对应攻击×基础系数×目标槽等级倍率；卡本体没有独立rank"
+      },
+      "tags": [
+        "physical"
+      ]
+    },
+    {
+      "id": "A02",
+      "name": "破阵刺",
+      "category": "active",
+      "rarity": "common",
+      "progression": {
+        "kind": "slotRank",
+        "maxSlotRank": 3,
+        "repeat": "upgradeCurrentlyEquippedSlot",
+        "newSkill": "inheritDestinationRankWithoutIncrement",
+        "empty": "onePickSetsRank1",
+        "rankMultipliers": [
+          1,
+          1.2,
+          1.4
+        ]
+      },
+      "prerequisitePhase": "firstAcquisition",
+      "prerequisites": {
+        "allOf": [],
+        "anyOf": []
+      },
+      "binding": {
+        "kind": "activeSlot",
+        "slotType": "small"
+      },
+      "effect": {
+        "baseCoefficient": 1.8,
+        "damageType": "physical",
+        "nativeElement": null,
+        "cdSeconds": 5,
+        "manaCost": 0,
+        "geometry": {
+          "shape": "line",
+          "length": 180,
+          "width": 35,
+          "maxTargets": 3
+        },
+        "rule": "本体直接伤害=对应攻击×基础系数×目标槽等级倍率；卡本体没有独立rank"
+      },
+      "tags": [
+        "physical"
+      ]
+    },
+    {
+      "id": "A03",
+      "name": "震地重击",
+      "category": "active",
+      "rarity": "common",
+      "progression": {
+        "kind": "slotRank",
+        "maxSlotRank": 3,
+        "repeat": "upgradeCurrentlyEquippedSlot",
+        "newSkill": "inheritDestinationRankWithoutIncrement",
+        "empty": "onePickSetsRank1",
+        "rankMultipliers": [
+          1,
+          1.2,
+          1.4
+        ]
+      },
+      "prerequisitePhase": "firstAcquisition",
+      "prerequisites": {
+        "allOf": [],
+        "anyOf": []
+      },
+      "binding": {
+        "kind": "activeSlot",
+        "slotType": "ultimate"
+      },
+      "effect": {
+        "baseCoefficient": 3,
+        "damageType": "physical",
+        "nativeElement": null,
+        "cdSeconds": 16,
+        "manaCost": 0,
+        "geometry": {
+          "shape": "circle",
+          "offset": 80,
+          "radius": 110,
+          "maxTargets": 3
+        },
+        "rule": "本体直接伤害=对应攻击×基础系数×目标槽等级倍率；卡本体没有独立rank"
+      },
+      "tags": [
+        "physical"
+      ]
+    },
+    {
+      "id": "A04",
+      "name": "火球",
+      "category": "active",
+      "rarity": "common",
+      "progression": {
+        "kind": "slotRank",
+        "maxSlotRank": 3,
+        "repeat": "upgradeCurrentlyEquippedSlot",
+        "newSkill": "inheritDestinationRankWithoutIncrement",
+        "empty": "onePickSetsRank1",
+        "rankMultipliers": [
+          1,
+          1.2,
+          1.4
+        ]
+      },
+      "prerequisitePhase": "firstAcquisition",
+      "prerequisites": {
+        "allOf": [
+          {
+            "type": "ownedRank",
+            "cardId": "M01",
+            "minRank": 1
+          },
+          {
+            "type": "stat",
+            "stat": "magicAttack",
+            "operator": ">",
+            "value": 0
+          }
+        ],
+        "anyOf": []
+      },
+      "binding": {
+        "kind": "activeSlot",
+        "slotType": "small"
+      },
+      "effect": {
+        "baseCoefficient": 2,
+        "damageType": "magic",
+        "nativeElement": "fire",
+        "cdSeconds": 5,
+        "manaCost": 10,
+        "geometry": {
+          "shape": "projectile",
+          "length": 350,
+          "width": 30,
+          "maxTargets": 1
+        },
+        "rule": "本体直接伤害=对应攻击×基础系数×目标槽等级倍率；卡本体没有独立rank"
+      },
+      "tags": [
+        "magic",
+        "fire"
+      ]
+    },
+    {
+      "id": "A05",
+      "name": "冰锥",
+      "category": "active",
+      "rarity": "common",
+      "progression": {
+        "kind": "slotRank",
+        "maxSlotRank": 3,
+        "repeat": "upgradeCurrentlyEquippedSlot",
+        "newSkill": "inheritDestinationRankWithoutIncrement",
+        "empty": "onePickSetsRank1",
+        "rankMultipliers": [
+          1,
+          1.2,
+          1.4
+        ]
+      },
+      "prerequisitePhase": "firstAcquisition",
+      "prerequisites": {
+        "allOf": [
+          {
+            "type": "ownedRank",
+            "cardId": "M01",
+            "minRank": 1
+          },
+          {
+            "type": "stat",
+            "stat": "magicAttack",
+            "operator": ">",
+            "value": 0
+          }
+        ],
+        "anyOf": []
+      },
+      "binding": {
+        "kind": "activeSlot",
+        "slotType": "small"
+      },
+      "effect": {
+        "baseCoefficient": 1.5,
+        "damageType": "magic",
+        "nativeElement": "ice",
+        "cdSeconds": 6,
+        "manaCost": 12,
+        "geometry": {
+          "shape": "sector",
+          "radius": 300,
+          "angle": 60,
+          "maxTargets": 3
+        },
+        "rule": "本体直接伤害=对应攻击×基础系数×目标槽等级倍率；卡本体没有独立rank"
+      },
+      "tags": [
+        "magic",
+        "ice"
+      ]
+    },
+    {
+      "id": "A06",
+      "name": "雷矢",
+      "category": "active",
+      "rarity": "common",
+      "progression": {
+        "kind": "slotRank",
+        "maxSlotRank": 3,
+        "repeat": "upgradeCurrentlyEquippedSlot",
+        "newSkill": "inheritDestinationRankWithoutIncrement",
+        "empty": "onePickSetsRank1",
+        "rankMultipliers": [
+          1,
+          1.2,
+          1.4
+        ]
+      },
+      "prerequisitePhase": "firstAcquisition",
+      "prerequisites": {
+        "allOf": [
+          {
+            "type": "ownedRank",
+            "cardId": "M01",
+            "minRank": 1
+          },
+          {
+            "type": "stat",
+            "stat": "magicAttack",
+            "operator": ">",
+            "value": 0
+          }
+        ],
+        "anyOf": []
+      },
+      "binding": {
+        "kind": "activeSlot",
+        "slotType": "small"
+      },
+      "effect": {
+        "baseCoefficient": 1.4,
+        "damageType": "magic",
+        "nativeElement": "lightning",
+        "cdSeconds": 4,
+        "manaCost": 10,
+        "geometry": {
+          "shape": "line",
+          "length": 350,
+          "width": 25,
+          "maxTargets": 3
+        },
+        "rule": "本体直接伤害=对应攻击×基础系数×目标槽等级倍率；卡本体没有独立rank"
+      },
+      "tags": [
+        "magic",
+        "lightning"
+      ]
+    },
+    {
+      "id": "A07",
+      "name": "烈焰爆",
+      "category": "active",
+      "rarity": "rare",
+      "progression": {
+        "kind": "slotRank",
+        "maxSlotRank": 3,
+        "repeat": "upgradeCurrentlyEquippedSlot",
+        "newSkill": "inheritDestinationRankWithoutIncrement",
+        "empty": "onePickSetsRank1",
+        "rankMultipliers": [
+          1,
+          1.2,
+          1.4
+        ]
+      },
+      "prerequisitePhase": "firstAcquisition",
+      "prerequisites": {
+        "allOf": [
+          {
+            "type": "ownedRank",
+            "cardId": "M01",
+            "minRank": 1
+          },
+          {
+            "type": "equippedSkillIn",
+            "skillIds": [
+              "A04"
+            ]
+          }
+        ],
+        "anyOf": []
+      },
+      "binding": {
+        "kind": "activeSlot",
+        "slotType": "ultimate"
+      },
+      "effect": {
+        "baseCoefficient": 4,
+        "damageType": "magic",
+        "nativeElement": "fire",
+        "cdSeconds": 16,
+        "manaCost": 30,
+        "geometry": {
+          "shape": "circle",
+          "maxDistance": 350,
+          "radius": 100,
+          "maxTargets": 3
+        },
+        "rule": "本体直接伤害=对应攻击×基础系数×目标槽等级倍率；卡本体没有独立rank"
+      },
+      "tags": [
+        "magic",
+        "fire"
+      ]
+    },
+    {
+      "id": "A08",
+      "name": "霜环",
+      "category": "active",
+      "rarity": "rare",
+      "progression": {
+        "kind": "slotRank",
+        "maxSlotRank": 3,
+        "repeat": "upgradeCurrentlyEquippedSlot",
+        "newSkill": "inheritDestinationRankWithoutIncrement",
+        "empty": "onePickSetsRank1",
+        "rankMultipliers": [
+          1,
+          1.2,
+          1.4
+        ]
+      },
+      "prerequisitePhase": "firstAcquisition",
+      "prerequisites": {
+        "allOf": [
+          {
+            "type": "ownedRank",
+            "cardId": "M01",
+            "minRank": 1
+          },
+          {
+            "type": "equippedSkillIn",
+            "skillIds": [
+              "A05"
+            ]
+          }
+        ],
+        "anyOf": []
+      },
+      "binding": {
+        "kind": "activeSlot",
+        "slotType": "ultimate"
+      },
+      "effect": {
+        "baseCoefficient": 2.8,
+        "damageType": "magic",
+        "nativeElement": "ice",
+        "cdSeconds": 18,
+        "manaCost": 28,
+        "geometry": {
+          "shape": "circle",
+          "radius": 140,
+          "maxTargets": 3
+        },
+        "rule": "本体直接伤害=对应攻击×基础系数×目标槽等级倍率；卡本体没有独立rank"
+      },
+      "tags": [
+        "magic",
+        "ice"
+      ]
+    },
+    {
+      "id": "A09",
+      "name": "雷跃",
+      "category": "active",
+      "rarity": "rare",
+      "progression": {
+        "kind": "slotRank",
+        "maxSlotRank": 3,
+        "repeat": "upgradeCurrentlyEquippedSlot",
+        "newSkill": "inheritDestinationRankWithoutIncrement",
+        "empty": "onePickSetsRank1",
+        "rankMultipliers": [
+          1,
+          1.2,
+          1.4
+        ]
+      },
+      "prerequisitePhase": "firstAcquisition",
+      "prerequisites": {
+        "allOf": [
+          {
+            "type": "ownedRank",
+            "cardId": "M01",
+            "minRank": 1
+          },
+          {
+            "type": "equippedSkillIn",
+            "skillIds": [
+              "A06"
+            ]
+          }
+        ],
+        "anyOf": []
+      },
+      "binding": {
+        "kind": "activeSlot",
+        "slotType": "ultimate"
+      },
+      "effect": {
+        "baseCoefficient": 3.2,
+        "damageType": "magic",
+        "nativeElement": "lightning",
+        "cdSeconds": 15,
+        "manaCost": 32,
+        "geometry": {
+          "shape": "circle",
+          "dashDistance": 90,
+          "radius": 90,
+          "maxTargets": 3,
+          "invincible": false,
+          "wallStops": true
+        },
+        "rule": "本体直接伤害=对应攻击×基础系数×目标槽等级倍率；卡本体没有独立rank"
+      },
+      "tags": [
+        "magic",
+        "lightning"
+      ]
+    },
+    {
+      "id": "E01",
+      "name": "余烬能力",
+      "category": "element",
+      "rarity": "common",
+      "progression": {
+        "kind": "globalElementRank",
+        "maxRank": 3
+      },
+      "prerequisitePhase": "everyOffer",
+      "prerequisites": {
+        "allOf": [
+          {
+            "type": "ownedRank",
+            "cardId": "M01",
+            "minRank": 1
+          },
+          {
+            "type": "stat",
+            "stat": "magicAttack",
+            "operator": ">",
+            "value": 0
+          }
+        ],
+        "anyOf": []
+      },
+      "binding": {
+        "kind": "socketOption",
+        "socket": "singleAugment",
+        "allowedObjects": [
+          "basic",
+          "U",
+          "I",
+          "O"
+        ],
+        "element": "fire",
+        "sharedRank": true,
+        "multipleObjects": true
+      },
+      "effect": [
+        {
+          "rank": 1,
+          "rule": "同元素附加系数0.35×魔攻"
+        },
+        {
+          "rank": 2,
+          "rule": "附加系数替换为0.55×魔攻"
+        },
+        {
+          "rank": 3,
+          "rule": "附加系数替换为0.75×魔攻"
+        }
+      ],
+      "tags": [
+        "magic",
+        "fire"
+      ],
+      "activation": "选卡确认时至少给一个合格对象选择该镶嵌；之后仅升级整理界面免费分配。原生同元素技能不视作拥有本卡。"
+    },
+    {
+      "id": "E02",
+      "name": "寒霜能力",
+      "category": "element",
+      "rarity": "common",
+      "progression": {
+        "kind": "globalElementRank",
+        "maxRank": 3
+      },
+      "prerequisitePhase": "everyOffer",
+      "prerequisites": {
+        "allOf": [
+          {
+            "type": "ownedRank",
+            "cardId": "M01",
+            "minRank": 1
+          },
+          {
+            "type": "stat",
+            "stat": "magicAttack",
+            "operator": ">",
+            "value": 0
+          }
+        ],
+        "anyOf": []
+      },
+      "binding": {
+        "kind": "socketOption",
+        "socket": "singleAugment",
+        "allowedObjects": [
+          "basic",
+          "U",
+          "I",
+          "O"
+        ],
+        "element": "ice",
+        "sharedRank": true,
+        "multipleObjects": true
+      },
+      "effect": [
+        {
+          "rank": 1,
+          "rule": "同元素附加系数0.35×魔攻"
+        },
+        {
+          "rank": 2,
+          "rule": "附加系数替换为0.55×魔攻"
+        },
+        {
+          "rank": 3,
+          "rule": "附加系数替换为0.75×魔攻"
+        }
+      ],
+      "tags": [
+        "magic",
+        "ice"
+      ],
+      "activation": "选卡确认时至少给一个合格对象选择该镶嵌；之后仅升级整理界面免费分配。原生同元素技能不视作拥有本卡。"
+    },
+    {
+      "id": "E03",
+      "name": "电弧能力",
+      "category": "element",
+      "rarity": "common",
+      "progression": {
+        "kind": "globalElementRank",
+        "maxRank": 3
+      },
+      "prerequisitePhase": "everyOffer",
+      "prerequisites": {
+        "allOf": [
+          {
+            "type": "ownedRank",
+            "cardId": "M01",
+            "minRank": 1
+          },
+          {
+            "type": "stat",
+            "stat": "magicAttack",
+            "operator": ">",
+            "value": 0
+          }
+        ],
+        "anyOf": []
+      },
+      "binding": {
+        "kind": "socketOption",
+        "socket": "singleAugment",
+        "allowedObjects": [
+          "basic",
+          "U",
+          "I",
+          "O"
+        ],
+        "element": "lightning",
+        "sharedRank": true,
+        "multipleObjects": true
+      },
+      "effect": [
+        {
+          "rank": 1,
+          "rule": "同元素附加系数0.35×魔攻"
+        },
+        {
+          "rank": 2,
+          "rule": "附加系数替换为0.55×魔攻"
+        },
+        {
+          "rank": 3,
+          "rule": "附加系数替换为0.75×魔攻"
+        }
+      ],
+      "tags": [
+        "magic",
+        "lightning"
+      ],
+      "activation": "选卡确认时至少给一个合格对象选择该镶嵌；之后仅升级整理界面免费分配。原生同元素技能不视作拥有本卡。"
+    },
+    {
+      "id": "B01",
+      "name": "重刃芯",
+      "category": "augment",
+      "rarity": "common",
+      "progression": {
+        "kind": "globalAugmentRank",
+        "maxRank": 3
+      },
+      "prerequisitePhase": "everyOffer",
+      "prerequisites": {
+        "allOf": [],
+        "anyOf": []
+      },
+      "binding": {
+        "kind": "socketOption",
+        "socket": "singleAugment",
+        "allowedObjects": [
+          "basic",
+          "U",
+          "I",
+          "O"
+        ],
+        "multipleObjects": true
+      },
+      "effect": [
+        {
+          "rank": 1,
+          "rule": "附加0.35×物攻物理伤害，不暴击不吸血"
+        },
+        {
+          "rank": 2,
+          "rule": "系数替换为0.55"
+        },
+        {
+          "rank": 3,
+          "rule": "系数替换为0.75"
+        }
+      ],
+      "tags": [
+        "physical"
+      ]
+    },
+    {
+      "id": "B02",
+      "name": "扩域芯",
+      "category": "augment",
+      "rarity": "common",
+      "progression": {
+        "kind": "ownedRank",
+        "maxRank": 1
+      },
+      "prerequisitePhase": "everyOffer",
+      "prerequisites": {
+        "allOf": [
+          {
+            "type": "equippedSkillIn",
+            "skillIds": [
+              "A01",
+              "A03",
+              "A05",
+              "A07",
+              "A08",
+              "A09"
+            ]
+          }
+        ],
+        "anyOf": []
+      },
+      "binding": {
+        "kind": "socketOption",
+        "socket": "singleAugment",
+        "allowedObjects": [
+          "U",
+          "I",
+          "O"
+        ],
+        "allowedHostIds": [
+          "A01",
+          "A03",
+          "A05",
+          "A07",
+          "A08",
+          "A09"
+        ],
+        "multipleObjects": true
+      },
+      "effect": [
+        {
+          "rank": 1,
+          "rule": "所选宿主圆/扇形半径×1.25；角度、目标数、伤害不变"
+        }
+      ],
+      "tags": [
+        "shape"
+      ]
+    },
+    {
+      "id": "B03",
+      "name": "贯穿芯",
+      "category": "augment",
+      "rarity": "common",
+      "progression": {
+        "kind": "ownedRank",
+        "maxRank": 1
+      },
+      "prerequisitePhase": "everyOffer",
+      "prerequisites": {
+        "allOf": [
+          {
+            "type": "equippedSkillIn",
+            "skillIds": [
+              "A02",
+              "A04",
+              "A06"
+            ]
+          }
+        ],
+        "anyOf": []
+      },
+      "binding": {
+        "kind": "socketOption",
+        "socket": "singleAugment",
+        "allowedObjects": [
+          "U",
+          "I"
+        ],
+        "allowedHostIds": [
+          "A02",
+          "A04",
+          "A06"
+        ],
+        "multipleObjects": true
+      },
+      "effect": [
+        {
+          "rank": 1,
+          "rule": "所选宿主最多直接命中目标数+1；火球穿过首目标再命中第二目标；不增伤"
+        }
+      ],
+      "tags": [
+        "shape"
+      ]
+    },
+    {
+      "id": "D01",
+      "name": "回身重压",
+      "category": "specialist",
+      "rarity": "common",
+      "progression": {
+        "kind": "ownedRank",
+        "maxRank": 1
+      },
+      "prerequisitePhase": "everyOffer",
+      "prerequisites": {
+        "allOf": [
+          {
+            "type": "equippedSkillIn",
+            "skillIds": [
+              "A01"
+            ]
+          }
+        ],
+        "anyOf": []
+      },
+      "binding": {
+        "kind": "socketOption",
+        "socket": "singleAugment",
+        "allowedObjects": [
+          "U",
+          "I"
+        ],
+        "allowedHostIds": [
+          "A01"
+        ],
+        "multipleObjects": false
+      },
+      "effect": [
+        {
+          "rank": 1,
+          "rule": "回身斩本体直接物理伤害×1.25；取代该对象其他附加效果"
+        }
+      ],
+      "tags": [
+        "physical"
+      ]
+    },
+    {
+      "id": "D02",
+      "name": "火球爆裂",
+      "category": "specialist",
+      "rarity": "common",
+      "progression": {
+        "kind": "ownedRank",
+        "maxRank": 1
+      },
+      "prerequisitePhase": "everyOffer",
+      "prerequisites": {
+        "allOf": [
+          {
+            "type": "ownedRank",
+            "cardId": "M01",
+            "minRank": 1
+          },
+          {
+            "type": "equippedSkillIn",
+            "skillIds": [
+              "A04"
+            ]
+          }
+        ],
+        "anyOf": []
+      },
+      "binding": {
+        "kind": "socketOption",
+        "socket": "singleAugment",
+        "allowedObjects": [
+          "U",
+          "I"
+        ],
+        "allowedHostIds": [
+          "A04"
+        ],
+        "multipleObjects": false
+      },
+      "effect": [
+        {
+          "rank": 1,
+          "rule": "火球首个实际命中处半径60爆裂；最多3目标各结算一次本体伤害；不送全局火能力、不增加系数"
+        }
+      ],
+      "tags": [
+        "magic",
+        "fire"
+      ]
+    },
+    {
+      "id": "S01",
+      "name": "直击吸血",
+      "category": "survival",
+      "rarity": "common",
+      "progression": {
+        "kind": "ownedRank",
+        "maxRank": 3
+      },
+      "prerequisitePhase": "everyOffer",
+      "prerequisites": {
+        "allOf": [],
+        "anyOf": []
+      },
+      "binding": {
+        "kind": "passiveSlot",
+        "maxSlots": 3
+      },
+      "effect": [
+        {
+          "rank": 1,
+          "rule": "根直接实际扣血3%吸血，根上限为生命上限5%"
+        },
+        {
+          "rank": 2,
+          "rule": "替换为5%吸血，根上限不变"
+        },
+        {
+          "rank": 3,
+          "rule": "替换为7%吸血，根上限不变"
+        }
+      ],
+      "tags": [
+        "sustain"
+      ]
+    },
+    {
+      "id": "S02",
+      "name": "战隙回复",
+      "category": "survival",
+      "rarity": "common",
+      "progression": {
+        "kind": "ownedRank",
+        "maxRank": 3
+      },
+      "prerequisitePhase": "everyOffer",
+      "prerequisites": {
+        "allOf": [],
+        "anyOf": []
+      },
+      "binding": {
+        "kind": "passiveSlot",
+        "maxSlots": 3
+      },
+      "effect": [
+        {
+          "rank": 1,
+          "rule": "连续4秒未受生命伤害，每秒恢复上限1%"
+        },
+        {
+          "rank": 2,
+          "rule": "替换为1.5%/秒"
+        },
+        {
+          "rank": 3,
+          "rule": "替换为2%/秒"
+        }
+      ],
+      "tags": [
+        "sustain",
+        "defense"
+      ]
+    },
+    {
+      "id": "S03",
+      "name": "守势回蓝",
+      "category": "survival",
+      "rarity": "common",
+      "progression": {
+        "kind": "ownedRank",
+        "maxRank": 2
+      },
+      "prerequisitePhase": "everyOffer",
+      "prerequisites": {
+        "allOf": [
+          {
+            "type": "ownedRank",
+            "cardId": "M01",
+            "minRank": 1
+          },
+          {
+            "type": "stat",
+            "stat": "magicAttack",
+            "operator": ">",
+            "value": 0
+          }
+        ],
+        "anyOf": []
+      },
+      "binding": {
+        "kind": "passiveSlot",
+        "maxSlots": 3
+      },
+      "effect": [
+        {
+          "rank": 1,
+          "rule": "K实际成功减伤回复8蓝，共享内置冷却2秒"
+        },
+        {
+          "rank": 2,
+          "rule": "替换为12蓝，仍2秒"
+        }
+      ],
+      "tags": [
+        "magic",
+        "defense"
+      ]
+    },
+    {
+      "id": "C01",
+      "name": "元素转译",
+      "category": "conversion",
+      "rarity": "special",
+      "progression": {
+        "kind": "conversionTransaction",
+        "repeat": "onlyIfEligible",
+        "rankDelta": 0
+      },
+      "prerequisitePhase": "everyOffer",
+      "prerequisites": {
+        "allOf": [
+          {
+            "type": "ownedElementCount",
+            "min": 1,
+            "max": 2
+          }
+        ],
+        "anyOf": []
+      },
+      "binding": {
+        "kind": "conversionAction",
+        "source": "ownedElement",
+        "target": "unownedElement",
+        "preserveRank": true,
+        "removeSource": true,
+        "migrateAllSourceBindings": true,
+        "mergeOwnedTarget": false
+      },
+      "effect": {
+        "rule": "消耗本次升级选择；同级将一种已拥有元素变为一种未拥有元素，移除源并迁移全部源镶嵌；不得复制、合并或加级；本体元素与槽等级不变",
+        "atomicFields": [
+          "sourceGlobalRankToZero",
+          "targetGlobalRankCreateEqualToSource",
+          "migrateEverySourceSocketReference"
+        ]
+      },
+      "tags": [
+        "conversion"
+      ],
+      "opportunity": {
+        "probability": 0.05,
+        "denominator": "eachEligibleUpgradeFirstGenerationWholeOffer",
+        "rollOnce": true,
+        "rerollPolicy": "reuseStoredOpportunity",
+        "candidateSlot": 3
+      }
+    }
+  ],
+  "exampleBuilds": [
+    {
+      "id": "V2B01",
+      "name": "三级火球换三级冰锥",
+      "choices": [
+        {
+          "cardId": "M01"
+        },
+        {
+          "cardId": "A04",
+          "targetSlot": "I"
+        },
+        {
+          "cardId": "A04",
+          "targetSlot": "I"
+        },
+        {
+          "cardId": "E01",
+          "activateOn": [
+            "I"
+          ]
+        },
+        {
+          "cardId": "A04",
+          "targetSlot": "I"
+        },
+        {
+          "cardId": "A05",
+          "targetSlot": "I"
+        },
+        {
+          "cardId": "E01",
+          "activateOn": [
+            "I"
+          ]
+        },
+        {
+          "cardId": "P02"
+        },
+        {
+          "cardId": "S01"
+        },
+        {
+          "cardId": "A08",
+          "targetSlot": "O"
+        }
+      ]
+    },
+    {
+      "id": "V2B02",
+      "name": "纯物理重压",
+      "choices": [
+        {
+          "cardId": "P01"
+        },
+        {
+          "cardId": "A03",
+          "targetSlot": "O"
+        },
+        {
+          "cardId": "A01",
+          "targetSlot": "U"
+        },
+        {
+          "cardId": "A01",
+          "targetSlot": "U"
+        },
+        {
+          "cardId": "B01",
+          "activateOn": [
+            "basic",
+            "U",
+            "O"
+          ]
+        },
+        {
+          "cardId": "B01",
+          "activateOn": [
+            "basic",
+            "U",
+            "O"
+          ]
+        },
+        {
+          "cardId": "P01"
+        },
+        {
+          "cardId": "B01",
+          "activateOn": [
+            "basic",
+            "U",
+            "O"
+          ]
+        },
+        {
+          "cardId": "S01"
+        },
+        {
+          "cardId": "P04"
+        }
+      ]
+    },
+    {
+      "id": "V2B03",
+      "name": "寒霜守卫",
+      "choices": [
+        {
+          "cardId": "M01"
+        },
+        {
+          "cardId": "A05",
+          "targetSlot": "I"
+        },
+        {
+          "cardId": "E02",
+          "activateOn": [
+            "basic",
+            "I"
+          ]
+        },
+        {
+          "cardId": "P04"
+        },
+        {
+          "cardId": "S02"
+        },
+        {
+          "cardId": "P04"
+        },
+        {
+          "cardId": "A08",
+          "targetSlot": "O"
+        },
+        {
+          "cardId": "E02",
+          "activateOn": [
+            "basic",
+            "I",
+            "O"
+          ]
+        },
+        {
+          "cardId": "P03"
+        },
+        {
+          "cardId": "B02",
+          "activateOn": [
+            "I"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "V2B04",
+      "name": "同级转译的雷跃",
+      "requiresOpportunityAtChoice": 5,
+      "choices": [
+        {
+          "cardId": "M01"
+        },
+        {
+          "cardId": "A06",
+          "targetSlot": "I"
+        },
+        {
+          "cardId": "E01",
+          "activateOn": [
+            "basic",
+            "I"
+          ]
+        },
+        {
+          "cardId": "E01",
+          "activateOn": [
+            "basic",
+            "I"
+          ]
+        },
+        {
+          "cardId": "C01",
+          "sourceId": "E01",
+          "targetId": "E02"
+        },
+        {
+          "cardId": "P02"
+        },
+        {
+          "cardId": "A09",
+          "targetSlot": "O"
+        },
+        {
+          "cardId": "E03",
+          "activateOn": [
+            "O"
+          ]
+        },
+        {
+          "cardId": "S03"
+        },
+        {
+          "cardId": "P08"
+        }
+      ]
+    }
+  ],
+  "pendingDecisions": [
+    {
+      "id": "conversion_probability_denominator",
+      "status": "user_approved",
+      "recommendation": "每次合格升级首次生成整组三张候选时独立判定5%；命中时三选一中含一张转换卡，仍需玩家选择。",
+      "userQuote": "每次升级有5%概率出现一张转换卡（推荐）",
+      "confirmedAt": "2026-10-22"
+    },
+    {
+      "id": "conversion_target_ownership",
+      "status": "proposed_not_user_approved",
+      "recommendation": "目标仅限未拥有元素；同级移除源并迁移源镶嵌，不合并已拥有目标，三种元素全拥有时转换不入池。"
+    }
+  ]
+}

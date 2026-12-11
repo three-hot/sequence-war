@@ -1,0 +1,3728 @@
+{
+  "task": "RUN-USER-MP4-QA-02",
+  "date": "2026-10-24T10:06:22.660Z",
+  "referenceSha256": "2325dd850a23fa6c68fda29cf426cf45c1e52c5d235633ebf716a34b7589255d",
+  "sourceCleanSha256": "fe8494b26d415107cdea1654537f4bb2f5cac7c0f3dd45d055fe90a86fc8f54e",
+  "manifestSha256": "f4987dbe260b37e46efbce09e37c1707fd868a491a87d9e27f01174924ae4de3",
+  "videoSha256": "b4cd927302cc230edfa4ad030a97743aa1658a90a66dea8fe8200e94c9631602",
+  "inputFrames": [
+    {
+      "file": "frames/run-01.png",
+      "sha256": "c572ba7c9c9344d47682adebef547e2e08e5cdcdfdc06acb86e482415e1f17a8"
+    },
+    {
+      "file": "frames/run-02.png",
+      "sha256": "3642214d2b4296d82ee10aae3b48ba374d35bedbe992f683a93db87385288cdc"
+    },
+    {
+      "file": "frames/run-03.png",
+      "sha256": "9b060aa58a3a354c5a79046189e8ab85a87139c92b2f93f672930ef6fe1bdd1e"
+    },
+    {
+      "file": "frames/run-04.png",
+      "sha256": "3d1b93b9d39b9b59a2b7fe66b8013d150b7743556e2e6e2a108d4ca214dd4866"
+    },
+    {
+      "file": "frames/run-05.png",
+      "sha256": "fcfdb0a9fd7be2454ccb4327d19031912dcd1209c7c72a22ed64b85ccc8d6ff1"
+    },
+    {
+      "file": "frames/run-06.png",
+      "sha256": "b7e530b6c4f10e3481f702af03db9655bbaf948d49981735de23ea3bbbfa1eac"
+    },
+    {
+      "file": "frames/run-07.png",
+      "sha256": "f55dac78d83416cd14a9bf6cc30cc633e67fa2204fb0b4c21aea6104ddd3c5c6"
+    },
+    {
+      "file": "frames/run-08.png",
+      "sha256": "82a35aeffcdd6b954f7502e8d7fe5e92dd29f0a37ba5299779958b4f205d7f1f"
+    }
+  ],
+  "probe": {
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "mime_codec_string": "avc1.640020",
+        "width": 1280,
+        "height": 720,
+        "coded_width": 1280,
+        "coded_height": 720,
+        "has_b_frames": 2,
+        "pix_fmt": "yuv420p",
+        "level": 32,
+        "color_range": "tv",
+        "color_transfer": "iec61966-2-1",
+        "color_primaries": "bt709",
+        "chroma_location": "left",
+        "field_order": "progressive",
+        "refs": 4,
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "50/1",
+        "avg_frame_rate": "50/1",
+        "time_base": "1/12800",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 131072,
+        "duration": "10.240000",
+        "bit_rate": "1298076",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "512",
+        "nb_read_frames": "512",
+        "extradata_size": 48,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "VideoHandler",
+          "encoder": "Lavc63.1.101 libx264"
+        }
+      }
+    ],
+    "format": {
+      "filename": "E:\\project\\硅基拍档-output\\研究\\序列战争风格-H5-20261020\\design\\奔跑MP4-用户确认帧-20261024\\exports\\细长太刀-奔跑连续演示.mp4",
+      "nb_streams": 1,
+      "nb_programs": 0,
+      "nb_stream_groups": 0,
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "format_long_name": "QuickTime / MOV",
+      "start_time": "0.000000",
+      "duration": "10.240000",
+      "size": "1668538",
+      "bit_rate": "1303545",
+      "probe_score": 100,
+      "tags": {
+        "major_brand": "isom",
+        "minor_version": "512",
+        "compatible_brands": "isomiso2avc1mp41",
+        "encoder": "Lavf63.1.101"
+      }
+    }
+  },
+  "fullDecode": "PASS",
+  "sequenceCheck": {
+    "decodedOutputFrames": 512,
+    "referenceRenderPoses": 8,
+    "matchedExpectedFrames": 512,
+    "framesPerPose": 4,
+    "poseDurationMs": 80,
+    "loops": 16,
+    "maxMeanAbsRgb": 1.3883101851851851,
+    "minimumSecondBestMargin": 4.707465277777778,
+    "method": "All 512 decoded frames compared in RGB at128x72 to each of8 full-size rendered source poses; nearest pose must equal floor(frame/4)%8+1. Compression allowed; semantic/anatomical quality requires visual review."
+  },
+  "classification": [
+    {
+      "outputFrame": 0,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3656684027777777,
+      "secondBestMargin": 7.650860821759259
+    },
+    {
+      "outputFrame": 1,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3647641782407407,
+      "secondBestMargin": 7.6508608217592595
+    },
+    {
+      "outputFrame": 2,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3646556712962963,
+      "secondBestMargin": 7.6508608217592595
+    },
+    {
+      "outputFrame": 3,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3646556712962963,
+      "secondBestMargin": 7.6508608217592595
+    },
+    {
+      "outputFrame": 4,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3516710069444444,
+      "secondBestMargin": 7.6572265625
+    },
+    {
+      "outputFrame": 5,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3509114583333333,
+      "secondBestMargin": 7.658094618055556
+    },
+    {
+      "outputFrame": 6,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3511646412037037,
+      "secondBestMargin": 7.658166956018517
+    },
+    {
+      "outputFrame": 7,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3511646412037037,
+      "secondBestMargin": 7.658166956018517
+    },
+    {
+      "outputFrame": 8,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3883101851851851,
+      "secondBestMargin": 6.2143373842592595
+    },
+    {
+      "outputFrame": 9,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3878399884259258,
+      "secondBestMargin": 6.214626736111112
+    },
+    {
+      "outputFrame": 10,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3881655092592593,
+      "secondBestMargin": 6.214626736111111
+    },
+    {
+      "outputFrame": 11,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3879846643518519,
+      "secondBestMargin": 6.214482060185185
+    },
+    {
+      "outputFrame": 12,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.356517650462963,
+      "secondBestMargin": 6.2436342592592595
+    },
+    {
+      "outputFrame": 13,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3561921296296295,
+      "secondBestMargin": 6.2436342592592595
+    },
+    {
+      "outputFrame": 14,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.356517650462963,
+      "secondBestMargin": 6.2436342592592595
+    },
+    {
+      "outputFrame": 15,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.356517650462963,
+      "secondBestMargin": 6.2436342592592595
+    },
+    {
+      "outputFrame": 16,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3829210069444444,
+      "secondBestMargin": 4.984157986111111
+    },
+    {
+      "outputFrame": 17,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3823061342592593,
+      "secondBestMargin": 4.985315393518518
+    },
+    {
+      "outputFrame": 18,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3824146412037037,
+      "secondBestMargin": 4.985460069444445
+    },
+    {
+      "outputFrame": 19,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3821614583333333,
+      "secondBestMargin": 4.985243055555556
+    },
+    {
+      "outputFrame": 20,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3653790509259258,
+      "secondBestMargin": 6.553964120370371
+    },
+    {
+      "outputFrame": 21,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3651258680555556,
+      "secondBestMargin": 6.554542824074074
+    },
+    {
+      "outputFrame": 22,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3650896990740742,
+      "secondBestMargin": 6.5545428240740735
+    },
+    {
+      "outputFrame": 23,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3650896990740742,
+      "secondBestMargin": 6.5545428240740735
+    },
+    {
+      "outputFrame": 24,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3765914351851851,
+      "secondBestMargin": 4.737485532407407
+    },
+    {
+      "outputFrame": 25,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3760850694444444,
+      "secondBestMargin": 4.737702546296296
+    },
+    {
+      "outputFrame": 26,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3765190972222223,
+      "secondBestMargin": 4.737630208333333
+    },
+    {
+      "outputFrame": 27,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3765914351851851,
+      "secondBestMargin": 4.737413194444445
+    },
+    {
+      "outputFrame": 28,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3580367476851851,
+      "secondBestMargin": 4.70970775462963
+    },
+    {
+      "outputFrame": 29,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3560474537037037,
+      "secondBestMargin": 4.710720486111111
+    },
+    {
+      "outputFrame": 30,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3564814814814814,
+      "secondBestMargin": 4.710286458333334
+    },
+    {
+      "outputFrame": 31,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3564814814814814,
+      "secondBestMargin": 4.710286458333334
+    },
+    {
+      "outputFrame": 32,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3662109375,
+      "secondBestMargin": 7.651728877314815
+    },
+    {
+      "outputFrame": 33,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3658854166666667,
+      "secondBestMargin": 7.652307581018518
+    },
+    {
+      "outputFrame": 34,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3661024305555556,
+      "secondBestMargin": 7.652235243055555
+    },
+    {
+      "outputFrame": 35,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3659939236111112,
+      "secondBestMargin": 7.652235243055555
+    },
+    {
+      "outputFrame": 36,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3503327546296295,
+      "secondBestMargin": 7.66236255787037
+    },
+    {
+      "outputFrame": 37,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3503689236111112,
+      "secondBestMargin": 7.662724247685185
+    },
+    {
+      "outputFrame": 38,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3505859375,
+      "secondBestMargin": 7.662217881944445
+    },
+    {
+      "outputFrame": 39,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3505859375,
+      "secondBestMargin": 7.662073206018519
+    },
+    {
+      "outputFrame": 40,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3870081018518519,
+      "secondBestMargin": 6.215205439814815
+    },
+    {
+      "outputFrame": 41,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3864655671296295,
+      "secondBestMargin": 6.215133101851852
+    },
+    {
+      "outputFrame": 42,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.38671875,
+      "secondBestMargin": 6.214916087962963
+    },
+    {
+      "outputFrame": 43,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3865017361111112,
+      "secondBestMargin": 6.215133101851851
+    },
+    {
+      "outputFrame": 44,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3548177083333333,
+      "secondBestMargin": 6.245008680555556
+    },
+    {
+      "outputFrame": 45,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3534794560185186,
+      "secondBestMargin": 6.245659722222221
+    },
+    {
+      "outputFrame": 46,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3536241319444444,
+      "secondBestMargin": 6.245298032407407
+    },
+    {
+      "outputFrame": 47,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3536241319444444,
+      "secondBestMargin": 6.245298032407407
+    },
+    {
+      "outputFrame": 48,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3804615162037037,
+      "secondBestMargin": 4.9877748842592595
+    },
+    {
+      "outputFrame": 49,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3802083333333333,
+      "secondBestMargin": 4.988570601851852
+    },
+    {
+      "outputFrame": 50,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3803891782407407,
+      "secondBestMargin": 4.988208912037037
+    },
+    {
+      "outputFrame": 51,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3803891782407407,
+      "secondBestMargin": 4.988208912037037
+    },
+    {
+      "outputFrame": 52,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3688151041666667,
+      "secondBestMargin": 6.55345775462963
+    },
+    {
+      "outputFrame": 53,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3675130208333333,
+      "secondBestMargin": 6.555049189814815
+    },
+    {
+      "outputFrame": 54,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3677662037037037,
+      "secondBestMargin": 6.554398148148149
+    },
+    {
+      "outputFrame": 55,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3676576967592593,
+      "secondBestMargin": 6.554759837962963
+    },
+    {
+      "outputFrame": 56,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3790509259259258,
+      "secondBestMargin": 4.734085648148149
+    },
+    {
+      "outputFrame": 57,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3777488425925926,
+      "secondBestMargin": 4.734664351851852
+    },
+    {
+      "outputFrame": 58,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3782190393518519,
+      "secondBestMargin": 4.734447337962963
+    },
+    {
+      "outputFrame": 59,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3782190393518519,
+      "secondBestMargin": 4.734447337962963
+    },
+    {
+      "outputFrame": 60,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3578559027777777,
+      "secondBestMargin": 4.710069444444445
+    },
+    {
+      "outputFrame": 61,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3570963541666667,
+      "secondBestMargin": 4.710865162037036
+    },
+    {
+      "outputFrame": 62,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.357494212962963,
+      "secondBestMargin": 4.7104311342592595
+    },
+    {
+      "outputFrame": 63,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3572048611111112,
+      "secondBestMargin": 4.710720486111111
+    },
+    {
+      "outputFrame": 64,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3654875578703705,
+      "secondBestMargin": 7.649558738425926
+    },
+    {
+      "outputFrame": 65,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.365234375,
+      "secondBestMargin": 7.649197048611111
+    },
+    {
+      "outputFrame": 66,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.365234375,
+      "secondBestMargin": 7.649631076388889
+    },
+    {
+      "outputFrame": 67,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.365234375,
+      "secondBestMargin": 7.649269386574074
+    },
+    {
+      "outputFrame": 68,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3493923611111112,
+      "secondBestMargin": 7.658094618055555
+    },
+    {
+      "outputFrame": 69,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3491030092592593,
+      "secondBestMargin": 7.6586733217592595
+    },
+    {
+      "outputFrame": 70,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3490668402777777,
+      "secondBestMargin": 7.658890335648148
+    },
+    {
+      "outputFrame": 71,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3490668402777777,
+      "secondBestMargin": 7.658890335648148
+    },
+    {
+      "outputFrame": 72,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.387767650462963,
+      "secondBestMargin": 6.211154513888889
+    },
+    {
+      "outputFrame": 73,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3874059606481481,
+      "secondBestMargin": 6.211371527777778
+    },
+    {
+      "outputFrame": 74,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.387622974537037,
+      "secondBestMargin": 6.2114438657407405
+    },
+    {
+      "outputFrame": 75,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3874421296296295,
+      "secondBestMargin": 6.211371527777778
+    },
+    {
+      "outputFrame": 76,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3549623842592593,
+      "secondBestMargin": 6.244212962962963
+    },
+    {
+      "outputFrame": 77,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3545283564814814,
+      "secondBestMargin": 6.244429976851851
+    },
+    {
+      "outputFrame": 78,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3546730324074074,
+      "secondBestMargin": 6.244140625
+    },
+    {
+      "outputFrame": 79,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3546730324074074,
+      "secondBestMargin": 6.244140625
+    },
+    {
+      "outputFrame": 80,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3828125,
+      "secondBestMargin": 4.985315393518518
+    },
+    {
+      "outputFrame": 81,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3825954861111112,
+      "secondBestMargin": 4.9858217592592595
+    },
+    {
+      "outputFrame": 82,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.382740162037037,
+      "secondBestMargin": 4.98560474537037
+    },
+    {
+      "outputFrame": 83,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3825954861111112,
+      "secondBestMargin": 4.985243055555555
+    },
+    {
+      "outputFrame": 84,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3686342592592593,
+      "secondBestMargin": 6.551432291666666
+    },
+    {
+      "outputFrame": 85,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3674406828703705,
+      "secondBestMargin": 6.552445023148148
+    },
+    {
+      "outputFrame": 86,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3676215277777777,
+      "secondBestMargin": 6.55201099537037
+    },
+    {
+      "outputFrame": 87,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3674045138888888,
+      "secondBestMargin": 6.552662037037036
+    },
+    {
+      "outputFrame": 88,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3763382523148149,
+      "secondBestMargin": 4.736906828703703
+    },
+    {
+      "outputFrame": 89,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3758680555555556,
+      "secondBestMargin": 4.736979166666667
+    },
+    {
+      "outputFrame": 90,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3757957175925926,
+      "secondBestMargin": 4.736979166666667
+    },
+    {
+      "outputFrame": 91,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3756510416666667,
+      "secondBestMargin": 4.73705150462963
+    },
+    {
+      "outputFrame": 92,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3577112268518519,
+      "secondBestMargin": 4.708116319444445
+    },
+    {
+      "outputFrame": 93,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3569516782407407,
+      "secondBestMargin": 4.708767361111112
+    },
+    {
+      "outputFrame": 94,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3572410300925926,
+      "secondBestMargin": 4.708550347222222
+    },
+    {
+      "outputFrame": 95,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3570601851851851,
+      "secondBestMargin": 4.708839699074074
+    },
+    {
+      "outputFrame": 96,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.364330150462963,
+      "secondBestMargin": 7.649775752314816
+    },
+    {
+      "outputFrame": 97,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3639322916666667,
+      "secondBestMargin": 7.649848090277778
+    },
+    {
+      "outputFrame": 98,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3642939814814814,
+      "secondBestMargin": 7.649703414351853
+    },
+    {
+      "outputFrame": 99,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3642939814814814,
+      "secondBestMargin": 7.649703414351853
+    },
+    {
+      "outputFrame": 100,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.352466724537037,
+      "secondBestMargin": 7.657732928240741
+    },
+    {
+      "outputFrame": 101,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3519241898148149,
+      "secondBestMargin": 7.658528645833334
+    },
+    {
+      "outputFrame": 102,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3521050347222223,
+      "secondBestMargin": 7.658311631944444
+    },
+    {
+      "outputFrame": 103,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3521050347222223,
+      "secondBestMargin": 7.658311631944444
+    },
+    {
+      "outputFrame": 104,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3860677083333333,
+      "secondBestMargin": 6.21556712962963
+    },
+    {
+      "outputFrame": 105,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3859230324074074,
+      "secondBestMargin": 6.215277777777778
+    },
+    {
+      "outputFrame": 106,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3859953703703705,
+      "secondBestMargin": 6.215422453703704
+    },
+    {
+      "outputFrame": 107,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3860315393518519,
+      "secondBestMargin": 6.215277777777778
+    },
+    {
+      "outputFrame": 108,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3539134837962963,
+      "secondBestMargin": 6.2433449074074066
+    },
+    {
+      "outputFrame": 109,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3536241319444444,
+      "secondBestMargin": 6.243634259259259
+    },
+    {
+      "outputFrame": 110,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3537326388888888,
+      "secondBestMargin": 6.243344907407408
+    },
+    {
+      "outputFrame": 111,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3537326388888888,
+      "secondBestMargin": 6.243344907407408
+    },
+    {
+      "outputFrame": 112,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3822337962962963,
+      "secondBestMargin": 4.981843171296296
+    },
+    {
+      "outputFrame": 113,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3820891203703705,
+      "secondBestMargin": 4.981843171296297
+    },
+    {
+      "outputFrame": 114,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3821252893518519,
+      "secondBestMargin": 4.981553819444445
+    },
+    {
+      "outputFrame": 115,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3821252893518519,
+      "secondBestMargin": 4.981553819444445
+    },
+    {
+      "outputFrame": 116,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3666449652777777,
+      "secondBestMargin": 6.553747106481482
+    },
+    {
+      "outputFrame": 117,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3656322337962963,
+      "secondBestMargin": 6.5546875
+    },
+    {
+      "outputFrame": 118,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3656322337962963,
+      "secondBestMargin": 6.5546875
+    },
+    {
+      "outputFrame": 119,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3655237268518519,
+      "secondBestMargin": 6.555049189814815
+    },
+    {
+      "outputFrame": 120,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3781467013888888,
+      "secondBestMargin": 4.7377748842592595
+    },
+    {
+      "outputFrame": 121,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3773148148148149,
+      "secondBestMargin": 4.737919560185185
+    },
+    {
+      "outputFrame": 122,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3774594907407407,
+      "secondBestMargin": 4.737847222222222
+    },
+    {
+      "outputFrame": 123,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3773871527777777,
+      "secondBestMargin": 4.73755787037037
+    },
+    {
+      "outputFrame": 124,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3550347222222223,
+      "secondBestMargin": 4.708984375
+    },
+    {
+      "outputFrame": 125,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.354564525462963,
+      "secondBestMargin": 4.709273726851852
+    },
+    {
+      "outputFrame": 126,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3543836805555556,
+      "secondBestMargin": 4.709273726851852
+    },
+    {
+      "outputFrame": 127,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3548538773148149,
+      "secondBestMargin": 4.709346064814815
+    },
+    {
+      "outputFrame": 128,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3486689814814814,
+      "secondBestMargin": 7.65990306712963
+    },
+    {
+      "outputFrame": 129,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3483434606481481,
+      "secondBestMargin": 7.659903067129631
+    },
+    {
+      "outputFrame": 130,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3483434606481481,
+      "secondBestMargin": 7.659903067129631
+    },
+    {
+      "outputFrame": 131,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3483434606481481,
+      "secondBestMargin": 7.659903067129631
+    },
+    {
+      "outputFrame": 132,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3367332175925926,
+      "secondBestMargin": 7.659975405092593
+    },
+    {
+      "outputFrame": 133,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3365162037037037,
+      "secondBestMargin": 7.66040943287037
+    },
+    {
+      "outputFrame": 134,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3365162037037037,
+      "secondBestMargin": 7.66040943287037
+    },
+    {
+      "outputFrame": 135,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3365162037037037,
+      "secondBestMargin": 7.66040943287037
+    },
+    {
+      "outputFrame": 136,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3704788773148149,
+      "secondBestMargin": 6.217375578703703
+    },
+    {
+      "outputFrame": 137,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3700086805555556,
+      "secondBestMargin": 6.217664930555555
+    },
+    {
+      "outputFrame": 138,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3706235532407407,
+      "secondBestMargin": 6.217230902777778
+    },
+    {
+      "outputFrame": 139,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3704065393518519,
+      "secondBestMargin": 6.217230902777778
+    },
+    {
+      "outputFrame": 140,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3390480324074074,
+      "secondBestMargin": 6.243778935185185
+    },
+    {
+      "outputFrame": 141,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3381076388888888,
+      "secondBestMargin": 6.244212962962964
+    },
+    {
+      "outputFrame": 142,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3381799768518519,
+      "secondBestMargin": 6.244140625
+    },
+    {
+      "outputFrame": 143,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3381438078703705,
+      "secondBestMargin": 6.244068287037037
+    },
+    {
+      "outputFrame": 144,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3643663194444444,
+      "secondBestMargin": 4.983506944444445
+    },
+    {
+      "outputFrame": 145,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3640769675925926,
+      "secondBestMargin": 4.984157986111111
+    },
+    {
+      "outputFrame": 146,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3640769675925926,
+      "secondBestMargin": 4.984447337962963
+    },
+    {
+      "outputFrame": 147,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3642939814814814,
+      "secondBestMargin": 4.983506944444445
+    },
+    {
+      "outputFrame": 148,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3510923032407407,
+      "secondBestMargin": 6.551359953703704
+    },
+    {
+      "outputFrame": 149,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3502604166666667,
+      "secondBestMargin": 6.552445023148148
+    },
+    {
+      "outputFrame": 150,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3502242476851851,
+      "secondBestMargin": 6.552372685185185
+    },
+    {
+      "outputFrame": 151,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3502242476851851,
+      "secondBestMargin": 6.552372685185185
+    },
+    {
+      "outputFrame": 152,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3588686342592593,
+      "secondBestMargin": 4.740234375
+    },
+    {
+      "outputFrame": 153,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3586516203703705,
+      "secondBestMargin": 4.739800347222222
+    },
+    {
+      "outputFrame": 154,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3589771412037037,
+      "secondBestMargin": 4.739655671296296
+    },
+    {
+      "outputFrame": 155,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3590856481481481,
+      "secondBestMargin": 4.739655671296297
+    },
+    {
+      "outputFrame": 156,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3370587384259258,
+      "secondBestMargin": 4.712818287037037
+    },
+    {
+      "outputFrame": 157,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3365885416666667,
+      "secondBestMargin": 4.712456597222222
+    },
+    {
+      "outputFrame": 158,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3373480902777777,
+      "secondBestMargin": 4.712601273148148
+    },
+    {
+      "outputFrame": 159,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.336986400462963,
+      "secondBestMargin": 4.712601273148148
+    },
+    {
+      "outputFrame": 160,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3512369791666667,
+      "secondBestMargin": 7.652452256944444
+    },
+    {
+      "outputFrame": 161,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3509114583333333,
+      "secondBestMargin": 7.652669270833333
+    },
+    {
+      "outputFrame": 162,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3508752893518519,
+      "secondBestMargin": 7.652958622685184
+    },
+    {
+      "outputFrame": 163,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3508752893518519,
+      "secondBestMargin": 7.652958622685184
+    },
+    {
+      "outputFrame": 164,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3327184606481481,
+      "secondBestMargin": 7.662651909722222
+    },
+    {
+      "outputFrame": 165,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3326099537037037,
+      "secondBestMargin": 7.662868923611111
+    },
+    {
+      "outputFrame": 166,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3325737847222223,
+      "secondBestMargin": 7.663013599537037
+    },
+    {
+      "outputFrame": 167,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3325737847222223,
+      "secondBestMargin": 7.663013599537037
+    },
+    {
+      "outputFrame": 168,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3694299768518519,
+      "secondBestMargin": 6.214626736111111
+    },
+    {
+      "outputFrame": 169,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3690321180555556,
+      "secondBestMargin": 6.214699074074074
+    },
+    {
+      "outputFrame": 170,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3689236111111112,
+      "secondBestMargin": 6.214699074074074
+    },
+    {
+      "outputFrame": 171,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3690321180555556,
+      "secondBestMargin": 6.214699074074074
+    },
+    {
+      "outputFrame": 172,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3353587962962963,
+      "secondBestMargin": 6.2505063657407405
+    },
+    {
+      "outputFrame": 173,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3351056134259258,
+      "secondBestMargin": 6.250940393518519
+    },
+    {
+      "outputFrame": 174,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3351056134259258,
+      "secondBestMargin": 6.250940393518519
+    },
+    {
+      "outputFrame": 175,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3351417824074074,
+      "secondBestMargin": 6.250940393518518
+    },
+    {
+      "outputFrame": 176,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3608579282407407,
+      "secondBestMargin": 4.983723958333334
+    },
+    {
+      "outputFrame": 177,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3606409143518519,
+      "secondBestMargin": 4.98365162037037
+    },
+    {
+      "outputFrame": 178,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3609664351851851,
+      "secondBestMargin": 4.983362268518518
+    },
+    {
+      "outputFrame": 179,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3610387731481481,
+      "secondBestMargin": 4.983072916666667
+    },
+    {
+      "outputFrame": 180,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.350658275462963,
+      "secondBestMargin": 6.553168402777778
+    },
+    {
+      "outputFrame": 181,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3495732060185186,
+      "secondBestMargin": 6.5541811342592595
+    },
+    {
+      "outputFrame": 182,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3495732060185186,
+      "secondBestMargin": 6.5541811342592595
+    },
+    {
+      "outputFrame": 183,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3494646990740742,
+      "secondBestMargin": 6.5545428240740735
+    },
+    {
+      "outputFrame": 184,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3582175925925926,
+      "secondBestMargin": 4.739945023148148
+    },
+    {
+      "outputFrame": 185,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3578197337962963,
+      "secondBestMargin": 4.740017361111111
+    },
+    {
+      "outputFrame": 186,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3581452546296295,
+      "secondBestMargin": 4.7397280092592595
+    },
+    {
+      "outputFrame": 187,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3578197337962963,
+      "secondBestMargin": 4.739945023148149
+    },
+    {
+      "outputFrame": 188,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3370949074074074,
+      "secondBestMargin": 4.711226851851852
+    },
+    {
+      "outputFrame": 189,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.336009837962963,
+      "secondBestMargin": 4.712818287037037
+    },
+    {
+      "outputFrame": 190,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3362630208333333,
+      "secondBestMargin": 4.712601273148149
+    },
+    {
+      "outputFrame": 191,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3360821759259258,
+      "secondBestMargin": 4.712890625
+    },
+    {
+      "outputFrame": 192,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3508391203703705,
+      "secondBestMargin": 7.655128761574074
+    },
+    {
+      "outputFrame": 193,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3504050925925926,
+      "secondBestMargin": 7.655273437500001
+    },
+    {
+      "outputFrame": 194,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3503689236111112,
+      "secondBestMargin": 7.655418113425926
+    },
+    {
+      "outputFrame": 195,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3503689236111112,
+      "secondBestMargin": 7.655418113425926
+    },
+    {
+      "outputFrame": 196,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3335865162037037,
+      "secondBestMargin": 7.665400752314815
+    },
+    {
+      "outputFrame": 197,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3333695023148149,
+      "secondBestMargin": 7.66576244212963
+    },
+    {
+      "outputFrame": 198,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3333695023148149,
+      "secondBestMargin": 7.66576244212963
+    },
+    {
+      "outputFrame": 199,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3333695023148149,
+      "secondBestMargin": 7.66576244212963
+    },
+    {
+      "outputFrame": 200,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3691044560185186,
+      "secondBestMargin": 6.216796875
+    },
+    {
+      "outputFrame": 201,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3685619212962963,
+      "secondBestMargin": 6.217086226851851
+    },
+    {
+      "outputFrame": 202,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3683810763888888,
+      "secondBestMargin": 6.217086226851851
+    },
+    {
+      "outputFrame": 203,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3685980902777777,
+      "secondBestMargin": 6.216869212962963
+    },
+    {
+      "outputFrame": 204,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3361906828703705,
+      "secondBestMargin": 6.244719328703704
+    },
+    {
+      "outputFrame": 205,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3352864583333333,
+      "secondBestMargin": 6.245008680555556
+    },
+    {
+      "outputFrame": 206,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3356119791666667,
+      "secondBestMargin": 6.245081018518518
+    },
+    {
+      "outputFrame": 207,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3356119791666667,
+      "secondBestMargin": 6.245081018518518
+    },
+    {
+      "outputFrame": 208,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3646556712962963,
+      "secondBestMargin": 4.985749421296296
+    },
+    {
+      "outputFrame": 209,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3643663194444444,
+      "secondBestMargin": 4.985821759259259
+    },
+    {
+      "outputFrame": 210,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3643663194444444,
+      "secondBestMargin": 4.985315393518518
+    },
+    {
+      "outputFrame": 211,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3644386574074074,
+      "secondBestMargin": 4.985532407407407
+    },
+    {
+      "outputFrame": 212,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3471860532407407,
+      "secondBestMargin": 6.553819444444445
+    },
+    {
+      "outputFrame": 213,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3459924768518519,
+      "secondBestMargin": 6.554253472222222
+    },
+    {
+      "outputFrame": 214,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3461009837962963,
+      "secondBestMargin": 6.554253472222221
+    },
+    {
+      "outputFrame": 215,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3458839699074074,
+      "secondBestMargin": 6.554615162037037
+    },
+    {
+      "outputFrame": 216,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3608217592592593,
+      "secondBestMargin": 4.738208912037037
+    },
+    {
+      "outputFrame": 217,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3600260416666667,
+      "secondBestMargin": 4.738859953703703
+    },
+    {
+      "outputFrame": 218,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3598451967592593,
+      "secondBestMargin": 4.7387876157407405
+    },
+    {
+      "outputFrame": 219,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3600983796296295,
+      "secondBestMargin": 4.738498263888888
+    },
+    {
+      "outputFrame": 220,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3361545138888888,
+      "secondBestMargin": 4.711950231481481
+    },
+    {
+      "outputFrame": 221,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3352502893518519,
+      "secondBestMargin": 4.712818287037037
+    },
+    {
+      "outputFrame": 222,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3353949652777777,
+      "secondBestMargin": 4.712673611111112
+    },
+    {
+      "outputFrame": 223,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3352141203703705,
+      "secondBestMargin": 4.712962962962963
+    },
+    {
+      "outputFrame": 224,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3484157986111112,
+      "secondBestMargin": 7.657660590277779
+    },
+    {
+      "outputFrame": 225,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3483072916666667,
+      "secondBestMargin": 7.657660590277778
+    },
+    {
+      "outputFrame": 226,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3484157986111112,
+      "secondBestMargin": 7.657660590277779
+    },
+    {
+      "outputFrame": 227,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3484157986111112,
+      "secondBestMargin": 7.657660590277779
+    },
+    {
+      "outputFrame": 228,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3361906828703705,
+      "secondBestMargin": 7.659830729166666
+    },
+    {
+      "outputFrame": 229,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3362268518518519,
+      "secondBestMargin": 7.659686053240741
+    },
+    {
+      "outputFrame": 230,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3361545138888888,
+      "secondBestMargin": 7.659830729166666
+    },
+    {
+      "outputFrame": 231,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3361183449074074,
+      "secondBestMargin": 7.659975405092593
+    },
+    {
+      "outputFrame": 232,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3678385416666667,
+      "secondBestMargin": 6.218822337962963
+    },
+    {
+      "outputFrame": 233,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3676215277777777,
+      "secondBestMargin": 6.21875
+    },
+    {
+      "outputFrame": 234,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3676215277777777,
+      "secondBestMargin": 6.21875
+    },
+    {
+      "outputFrame": 235,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3676576967592593,
+      "secondBestMargin": 6.218822337962963
+    },
+    {
+      "outputFrame": 236,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3344545717592593,
+      "secondBestMargin": 6.25
+    },
+    {
+      "outputFrame": 237,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3341290509259258,
+      "secondBestMargin": 6.2501446759259265
+    },
+    {
+      "outputFrame": 238,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3341290509259258,
+      "secondBestMargin": 6.2501446759259265
+    },
+    {
+      "outputFrame": 239,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3341290509259258,
+      "secondBestMargin": 6.2501446759259265
+    },
+    {
+      "outputFrame": 240,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.366283275462963,
+      "secondBestMargin": 4.98509837962963
+    },
+    {
+      "outputFrame": 241,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3654875578703705,
+      "secondBestMargin": 4.985894097222222
+    },
+    {
+      "outputFrame": 242,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3653790509259258,
+      "secondBestMargin": 4.985532407407407
+    },
+    {
+      "outputFrame": 243,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3653790509259258,
+      "secondBestMargin": 4.985749421296297
+    },
+    {
+      "outputFrame": 244,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3507306134259258,
+      "secondBestMargin": 6.552806712962964
+    },
+    {
+      "outputFrame": 245,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3498263888888888,
+      "secondBestMargin": 6.553313078703704
+    },
+    {
+      "outputFrame": 246,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3498987268518519,
+      "secondBestMargin": 6.553168402777778
+    },
+    {
+      "outputFrame": 247,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3497902199074074,
+      "secondBestMargin": 6.553530092592593
+    },
+    {
+      "outputFrame": 248,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3589048032407407,
+      "secondBestMargin": 4.738642939814815
+    },
+    {
+      "outputFrame": 249,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3581814236111112,
+      "secondBestMargin": 4.73900462962963
+    },
+    {
+      "outputFrame": 250,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3581814236111112,
+      "secondBestMargin": 4.739293981481481
+    },
+    {
+      "outputFrame": 251,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3582537615740742,
+      "secondBestMargin": 4.739366319444444
+    },
+    {
+      "outputFrame": 252,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3408203125,
+      "secondBestMargin": 4.70775462962963
+    },
+    {
+      "outputFrame": 253,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3406756365740742,
+      "secondBestMargin": 4.707754629629629
+    },
+    {
+      "outputFrame": 254,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3401331018518519,
+      "secondBestMargin": 4.707971643518518
+    },
+    {
+      "outputFrame": 255,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3405309606481481,
+      "secondBestMargin": 4.708116319444445
+    },
+    {
+      "outputFrame": 256,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3486689814814814,
+      "secondBestMargin": 7.65990306712963
+    },
+    {
+      "outputFrame": 257,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3483434606481481,
+      "secondBestMargin": 7.659903067129631
+    },
+    {
+      "outputFrame": 258,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3483434606481481,
+      "secondBestMargin": 7.659903067129631
+    },
+    {
+      "outputFrame": 259,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3483434606481481,
+      "secondBestMargin": 7.659903067129631
+    },
+    {
+      "outputFrame": 260,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3367332175925926,
+      "secondBestMargin": 7.659975405092593
+    },
+    {
+      "outputFrame": 261,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3365162037037037,
+      "secondBestMargin": 7.66040943287037
+    },
+    {
+      "outputFrame": 262,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3365162037037037,
+      "secondBestMargin": 7.66040943287037
+    },
+    {
+      "outputFrame": 263,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3365162037037037,
+      "secondBestMargin": 7.66040943287037
+    },
+    {
+      "outputFrame": 264,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3704788773148149,
+      "secondBestMargin": 6.217375578703703
+    },
+    {
+      "outputFrame": 265,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3700086805555556,
+      "secondBestMargin": 6.217664930555555
+    },
+    {
+      "outputFrame": 266,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3706235532407407,
+      "secondBestMargin": 6.217230902777778
+    },
+    {
+      "outputFrame": 267,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3704065393518519,
+      "secondBestMargin": 6.217230902777778
+    },
+    {
+      "outputFrame": 268,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3390480324074074,
+      "secondBestMargin": 6.243778935185185
+    },
+    {
+      "outputFrame": 269,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3381076388888888,
+      "secondBestMargin": 6.244212962962964
+    },
+    {
+      "outputFrame": 270,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3381799768518519,
+      "secondBestMargin": 6.244140625
+    },
+    {
+      "outputFrame": 271,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3381438078703705,
+      "secondBestMargin": 6.244068287037037
+    },
+    {
+      "outputFrame": 272,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3643663194444444,
+      "secondBestMargin": 4.983506944444445
+    },
+    {
+      "outputFrame": 273,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3640769675925926,
+      "secondBestMargin": 4.984157986111111
+    },
+    {
+      "outputFrame": 274,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3640769675925926,
+      "secondBestMargin": 4.984447337962963
+    },
+    {
+      "outputFrame": 275,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3642939814814814,
+      "secondBestMargin": 4.983506944444445
+    },
+    {
+      "outputFrame": 276,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3510923032407407,
+      "secondBestMargin": 6.551359953703704
+    },
+    {
+      "outputFrame": 277,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3502604166666667,
+      "secondBestMargin": 6.552445023148148
+    },
+    {
+      "outputFrame": 278,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3502242476851851,
+      "secondBestMargin": 6.552372685185185
+    },
+    {
+      "outputFrame": 279,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3502242476851851,
+      "secondBestMargin": 6.552372685185185
+    },
+    {
+      "outputFrame": 280,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3588686342592593,
+      "secondBestMargin": 4.740234375
+    },
+    {
+      "outputFrame": 281,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3586516203703705,
+      "secondBestMargin": 4.739800347222222
+    },
+    {
+      "outputFrame": 282,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3589771412037037,
+      "secondBestMargin": 4.739655671296296
+    },
+    {
+      "outputFrame": 283,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3590856481481481,
+      "secondBestMargin": 4.739655671296297
+    },
+    {
+      "outputFrame": 284,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3370587384259258,
+      "secondBestMargin": 4.712818287037037
+    },
+    {
+      "outputFrame": 285,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3365885416666667,
+      "secondBestMargin": 4.712456597222222
+    },
+    {
+      "outputFrame": 286,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3373480902777777,
+      "secondBestMargin": 4.712601273148148
+    },
+    {
+      "outputFrame": 287,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.336986400462963,
+      "secondBestMargin": 4.712601273148148
+    },
+    {
+      "outputFrame": 288,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3512369791666667,
+      "secondBestMargin": 7.652452256944444
+    },
+    {
+      "outputFrame": 289,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3509114583333333,
+      "secondBestMargin": 7.652669270833333
+    },
+    {
+      "outputFrame": 290,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3508752893518519,
+      "secondBestMargin": 7.652958622685184
+    },
+    {
+      "outputFrame": 291,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3508752893518519,
+      "secondBestMargin": 7.652958622685184
+    },
+    {
+      "outputFrame": 292,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3327184606481481,
+      "secondBestMargin": 7.662651909722222
+    },
+    {
+      "outputFrame": 293,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3326099537037037,
+      "secondBestMargin": 7.662868923611111
+    },
+    {
+      "outputFrame": 294,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3325737847222223,
+      "secondBestMargin": 7.663013599537037
+    },
+    {
+      "outputFrame": 295,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3325737847222223,
+      "secondBestMargin": 7.663013599537037
+    },
+    {
+      "outputFrame": 296,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3694299768518519,
+      "secondBestMargin": 6.214626736111111
+    },
+    {
+      "outputFrame": 297,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3690321180555556,
+      "secondBestMargin": 6.214699074074074
+    },
+    {
+      "outputFrame": 298,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3689236111111112,
+      "secondBestMargin": 6.214699074074074
+    },
+    {
+      "outputFrame": 299,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3690321180555556,
+      "secondBestMargin": 6.214699074074074
+    },
+    {
+      "outputFrame": 300,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3353587962962963,
+      "secondBestMargin": 6.2505063657407405
+    },
+    {
+      "outputFrame": 301,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3351056134259258,
+      "secondBestMargin": 6.250940393518519
+    },
+    {
+      "outputFrame": 302,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3351056134259258,
+      "secondBestMargin": 6.250940393518519
+    },
+    {
+      "outputFrame": 303,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3351417824074074,
+      "secondBestMargin": 6.250940393518518
+    },
+    {
+      "outputFrame": 304,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3608579282407407,
+      "secondBestMargin": 4.983723958333334
+    },
+    {
+      "outputFrame": 305,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3606409143518519,
+      "secondBestMargin": 4.98365162037037
+    },
+    {
+      "outputFrame": 306,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3609664351851851,
+      "secondBestMargin": 4.983362268518518
+    },
+    {
+      "outputFrame": 307,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3610387731481481,
+      "secondBestMargin": 4.983072916666667
+    },
+    {
+      "outputFrame": 308,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.350658275462963,
+      "secondBestMargin": 6.553168402777778
+    },
+    {
+      "outputFrame": 309,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3495732060185186,
+      "secondBestMargin": 6.5541811342592595
+    },
+    {
+      "outputFrame": 310,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3495732060185186,
+      "secondBestMargin": 6.5541811342592595
+    },
+    {
+      "outputFrame": 311,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3494646990740742,
+      "secondBestMargin": 6.5545428240740735
+    },
+    {
+      "outputFrame": 312,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3582175925925926,
+      "secondBestMargin": 4.739945023148148
+    },
+    {
+      "outputFrame": 313,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3578197337962963,
+      "secondBestMargin": 4.740017361111111
+    },
+    {
+      "outputFrame": 314,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3581452546296295,
+      "secondBestMargin": 4.7397280092592595
+    },
+    {
+      "outputFrame": 315,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3578197337962963,
+      "secondBestMargin": 4.739945023148149
+    },
+    {
+      "outputFrame": 316,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3370949074074074,
+      "secondBestMargin": 4.711226851851852
+    },
+    {
+      "outputFrame": 317,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.336009837962963,
+      "secondBestMargin": 4.712818287037037
+    },
+    {
+      "outputFrame": 318,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3362630208333333,
+      "secondBestMargin": 4.712601273148149
+    },
+    {
+      "outputFrame": 319,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3360821759259258,
+      "secondBestMargin": 4.712890625
+    },
+    {
+      "outputFrame": 320,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3508391203703705,
+      "secondBestMargin": 7.655128761574074
+    },
+    {
+      "outputFrame": 321,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3504050925925926,
+      "secondBestMargin": 7.655273437500001
+    },
+    {
+      "outputFrame": 322,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3503689236111112,
+      "secondBestMargin": 7.655418113425926
+    },
+    {
+      "outputFrame": 323,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3503689236111112,
+      "secondBestMargin": 7.655418113425926
+    },
+    {
+      "outputFrame": 324,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3335865162037037,
+      "secondBestMargin": 7.665400752314815
+    },
+    {
+      "outputFrame": 325,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3333695023148149,
+      "secondBestMargin": 7.66576244212963
+    },
+    {
+      "outputFrame": 326,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3333695023148149,
+      "secondBestMargin": 7.66576244212963
+    },
+    {
+      "outputFrame": 327,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3333695023148149,
+      "secondBestMargin": 7.66576244212963
+    },
+    {
+      "outputFrame": 328,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3691044560185186,
+      "secondBestMargin": 6.216796875
+    },
+    {
+      "outputFrame": 329,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3685619212962963,
+      "secondBestMargin": 6.217086226851851
+    },
+    {
+      "outputFrame": 330,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3683810763888888,
+      "secondBestMargin": 6.217086226851851
+    },
+    {
+      "outputFrame": 331,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3685980902777777,
+      "secondBestMargin": 6.216869212962963
+    },
+    {
+      "outputFrame": 332,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3361906828703705,
+      "secondBestMargin": 6.244719328703704
+    },
+    {
+      "outputFrame": 333,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3352864583333333,
+      "secondBestMargin": 6.245008680555556
+    },
+    {
+      "outputFrame": 334,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3356119791666667,
+      "secondBestMargin": 6.245081018518518
+    },
+    {
+      "outputFrame": 335,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3356119791666667,
+      "secondBestMargin": 6.245081018518518
+    },
+    {
+      "outputFrame": 336,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3646556712962963,
+      "secondBestMargin": 4.985749421296296
+    },
+    {
+      "outputFrame": 337,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3643663194444444,
+      "secondBestMargin": 4.985821759259259
+    },
+    {
+      "outputFrame": 338,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3643663194444444,
+      "secondBestMargin": 4.985315393518518
+    },
+    {
+      "outputFrame": 339,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3644386574074074,
+      "secondBestMargin": 4.985532407407407
+    },
+    {
+      "outputFrame": 340,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3471860532407407,
+      "secondBestMargin": 6.553819444444445
+    },
+    {
+      "outputFrame": 341,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3459924768518519,
+      "secondBestMargin": 6.554253472222222
+    },
+    {
+      "outputFrame": 342,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3461009837962963,
+      "secondBestMargin": 6.554253472222221
+    },
+    {
+      "outputFrame": 343,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3458839699074074,
+      "secondBestMargin": 6.554615162037037
+    },
+    {
+      "outputFrame": 344,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3608217592592593,
+      "secondBestMargin": 4.738208912037037
+    },
+    {
+      "outputFrame": 345,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3600260416666667,
+      "secondBestMargin": 4.738859953703703
+    },
+    {
+      "outputFrame": 346,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3598451967592593,
+      "secondBestMargin": 4.7387876157407405
+    },
+    {
+      "outputFrame": 347,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3600983796296295,
+      "secondBestMargin": 4.738498263888888
+    },
+    {
+      "outputFrame": 348,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3361545138888888,
+      "secondBestMargin": 4.711950231481481
+    },
+    {
+      "outputFrame": 349,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3352502893518519,
+      "secondBestMargin": 4.712818287037037
+    },
+    {
+      "outputFrame": 350,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3353949652777777,
+      "secondBestMargin": 4.712673611111112
+    },
+    {
+      "outputFrame": 351,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3352141203703705,
+      "secondBestMargin": 4.712962962962963
+    },
+    {
+      "outputFrame": 352,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3484157986111112,
+      "secondBestMargin": 7.657660590277779
+    },
+    {
+      "outputFrame": 353,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3483072916666667,
+      "secondBestMargin": 7.657660590277778
+    },
+    {
+      "outputFrame": 354,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3484157986111112,
+      "secondBestMargin": 7.657660590277779
+    },
+    {
+      "outputFrame": 355,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3484157986111112,
+      "secondBestMargin": 7.657660590277779
+    },
+    {
+      "outputFrame": 356,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3361906828703705,
+      "secondBestMargin": 7.659830729166666
+    },
+    {
+      "outputFrame": 357,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3362268518518519,
+      "secondBestMargin": 7.659686053240741
+    },
+    {
+      "outputFrame": 358,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3361545138888888,
+      "secondBestMargin": 7.659830729166666
+    },
+    {
+      "outputFrame": 359,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3361183449074074,
+      "secondBestMargin": 7.659975405092593
+    },
+    {
+      "outputFrame": 360,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3678385416666667,
+      "secondBestMargin": 6.218822337962963
+    },
+    {
+      "outputFrame": 361,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3676215277777777,
+      "secondBestMargin": 6.21875
+    },
+    {
+      "outputFrame": 362,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3676215277777777,
+      "secondBestMargin": 6.21875
+    },
+    {
+      "outputFrame": 363,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3676576967592593,
+      "secondBestMargin": 6.218822337962963
+    },
+    {
+      "outputFrame": 364,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3344545717592593,
+      "secondBestMargin": 6.25
+    },
+    {
+      "outputFrame": 365,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3341290509259258,
+      "secondBestMargin": 6.2501446759259265
+    },
+    {
+      "outputFrame": 366,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3341290509259258,
+      "secondBestMargin": 6.2501446759259265
+    },
+    {
+      "outputFrame": 367,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3341290509259258,
+      "secondBestMargin": 6.2501446759259265
+    },
+    {
+      "outputFrame": 368,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.366283275462963,
+      "secondBestMargin": 4.98509837962963
+    },
+    {
+      "outputFrame": 369,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3654875578703705,
+      "secondBestMargin": 4.985894097222222
+    },
+    {
+      "outputFrame": 370,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3653790509259258,
+      "secondBestMargin": 4.985532407407407
+    },
+    {
+      "outputFrame": 371,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3653790509259258,
+      "secondBestMargin": 4.985749421296297
+    },
+    {
+      "outputFrame": 372,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3507306134259258,
+      "secondBestMargin": 6.552806712962964
+    },
+    {
+      "outputFrame": 373,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3498263888888888,
+      "secondBestMargin": 6.553313078703704
+    },
+    {
+      "outputFrame": 374,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3498987268518519,
+      "secondBestMargin": 6.553168402777778
+    },
+    {
+      "outputFrame": 375,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3497902199074074,
+      "secondBestMargin": 6.553530092592593
+    },
+    {
+      "outputFrame": 376,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3589048032407407,
+      "secondBestMargin": 4.738642939814815
+    },
+    {
+      "outputFrame": 377,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3581814236111112,
+      "secondBestMargin": 4.73900462962963
+    },
+    {
+      "outputFrame": 378,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3581814236111112,
+      "secondBestMargin": 4.739293981481481
+    },
+    {
+      "outputFrame": 379,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3582537615740742,
+      "secondBestMargin": 4.739366319444444
+    },
+    {
+      "outputFrame": 380,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3408203125,
+      "secondBestMargin": 4.70775462962963
+    },
+    {
+      "outputFrame": 381,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3406756365740742,
+      "secondBestMargin": 4.707754629629629
+    },
+    {
+      "outputFrame": 382,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3401331018518519,
+      "secondBestMargin": 4.707971643518518
+    },
+    {
+      "outputFrame": 383,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3405309606481481,
+      "secondBestMargin": 4.708116319444445
+    },
+    {
+      "outputFrame": 384,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3486689814814814,
+      "secondBestMargin": 7.65990306712963
+    },
+    {
+      "outputFrame": 385,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3483434606481481,
+      "secondBestMargin": 7.659903067129631
+    },
+    {
+      "outputFrame": 386,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3483434606481481,
+      "secondBestMargin": 7.659903067129631
+    },
+    {
+      "outputFrame": 387,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3483434606481481,
+      "secondBestMargin": 7.659903067129631
+    },
+    {
+      "outputFrame": 388,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3367332175925926,
+      "secondBestMargin": 7.659975405092593
+    },
+    {
+      "outputFrame": 389,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3365162037037037,
+      "secondBestMargin": 7.66040943287037
+    },
+    {
+      "outputFrame": 390,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3365162037037037,
+      "secondBestMargin": 7.66040943287037
+    },
+    {
+      "outputFrame": 391,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3365162037037037,
+      "secondBestMargin": 7.66040943287037
+    },
+    {
+      "outputFrame": 392,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3704788773148149,
+      "secondBestMargin": 6.217375578703703
+    },
+    {
+      "outputFrame": 393,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3700086805555556,
+      "secondBestMargin": 6.217664930555555
+    },
+    {
+      "outputFrame": 394,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3706235532407407,
+      "secondBestMargin": 6.217230902777778
+    },
+    {
+      "outputFrame": 395,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3704065393518519,
+      "secondBestMargin": 6.217230902777778
+    },
+    {
+      "outputFrame": 396,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3390480324074074,
+      "secondBestMargin": 6.243778935185185
+    },
+    {
+      "outputFrame": 397,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3381076388888888,
+      "secondBestMargin": 6.244212962962964
+    },
+    {
+      "outputFrame": 398,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3381799768518519,
+      "secondBestMargin": 6.244140625
+    },
+    {
+      "outputFrame": 399,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3381438078703705,
+      "secondBestMargin": 6.244068287037037
+    },
+    {
+      "outputFrame": 400,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3643663194444444,
+      "secondBestMargin": 4.983506944444445
+    },
+    {
+      "outputFrame": 401,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3640769675925926,
+      "secondBestMargin": 4.984157986111111
+    },
+    {
+      "outputFrame": 402,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3640769675925926,
+      "secondBestMargin": 4.984447337962963
+    },
+    {
+      "outputFrame": 403,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3642939814814814,
+      "secondBestMargin": 4.983506944444445
+    },
+    {
+      "outputFrame": 404,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3510923032407407,
+      "secondBestMargin": 6.551359953703704
+    },
+    {
+      "outputFrame": 405,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3502604166666667,
+      "secondBestMargin": 6.552445023148148
+    },
+    {
+      "outputFrame": 406,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3502242476851851,
+      "secondBestMargin": 6.552372685185185
+    },
+    {
+      "outputFrame": 407,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3502242476851851,
+      "secondBestMargin": 6.552372685185185
+    },
+    {
+      "outputFrame": 408,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3588686342592593,
+      "secondBestMargin": 4.740234375
+    },
+    {
+      "outputFrame": 409,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3586516203703705,
+      "secondBestMargin": 4.739800347222222
+    },
+    {
+      "outputFrame": 410,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3589771412037037,
+      "secondBestMargin": 4.739655671296296
+    },
+    {
+      "outputFrame": 411,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3590856481481481,
+      "secondBestMargin": 4.739655671296297
+    },
+    {
+      "outputFrame": 412,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3370587384259258,
+      "secondBestMargin": 4.712818287037037
+    },
+    {
+      "outputFrame": 413,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3365885416666667,
+      "secondBestMargin": 4.712456597222222
+    },
+    {
+      "outputFrame": 414,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3373480902777777,
+      "secondBestMargin": 4.712601273148148
+    },
+    {
+      "outputFrame": 415,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.336986400462963,
+      "secondBestMargin": 4.712601273148148
+    },
+    {
+      "outputFrame": 416,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3512369791666667,
+      "secondBestMargin": 7.652452256944444
+    },
+    {
+      "outputFrame": 417,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3509114583333333,
+      "secondBestMargin": 7.652669270833333
+    },
+    {
+      "outputFrame": 418,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3508752893518519,
+      "secondBestMargin": 7.652958622685184
+    },
+    {
+      "outputFrame": 419,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3508752893518519,
+      "secondBestMargin": 7.652958622685184
+    },
+    {
+      "outputFrame": 420,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3327184606481481,
+      "secondBestMargin": 7.662651909722222
+    },
+    {
+      "outputFrame": 421,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3326099537037037,
+      "secondBestMargin": 7.662868923611111
+    },
+    {
+      "outputFrame": 422,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3325737847222223,
+      "secondBestMargin": 7.663013599537037
+    },
+    {
+      "outputFrame": 423,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3325737847222223,
+      "secondBestMargin": 7.663013599537037
+    },
+    {
+      "outputFrame": 424,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3694299768518519,
+      "secondBestMargin": 6.214626736111111
+    },
+    {
+      "outputFrame": 425,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3690321180555556,
+      "secondBestMargin": 6.214699074074074
+    },
+    {
+      "outputFrame": 426,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3689236111111112,
+      "secondBestMargin": 6.214699074074074
+    },
+    {
+      "outputFrame": 427,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3690321180555556,
+      "secondBestMargin": 6.214699074074074
+    },
+    {
+      "outputFrame": 428,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3353587962962963,
+      "secondBestMargin": 6.2505063657407405
+    },
+    {
+      "outputFrame": 429,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3351056134259258,
+      "secondBestMargin": 6.250940393518519
+    },
+    {
+      "outputFrame": 430,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3351056134259258,
+      "secondBestMargin": 6.250940393518519
+    },
+    {
+      "outputFrame": 431,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3351417824074074,
+      "secondBestMargin": 6.250940393518518
+    },
+    {
+      "outputFrame": 432,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3608579282407407,
+      "secondBestMargin": 4.983723958333334
+    },
+    {
+      "outputFrame": 433,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3606409143518519,
+      "secondBestMargin": 4.98365162037037
+    },
+    {
+      "outputFrame": 434,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3609664351851851,
+      "secondBestMargin": 4.983362268518518
+    },
+    {
+      "outputFrame": 435,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3610387731481481,
+      "secondBestMargin": 4.983072916666667
+    },
+    {
+      "outputFrame": 436,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.350658275462963,
+      "secondBestMargin": 6.553168402777778
+    },
+    {
+      "outputFrame": 437,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3495732060185186,
+      "secondBestMargin": 6.5541811342592595
+    },
+    {
+      "outputFrame": 438,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3495732060185186,
+      "secondBestMargin": 6.5541811342592595
+    },
+    {
+      "outputFrame": 439,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3494646990740742,
+      "secondBestMargin": 6.5545428240740735
+    },
+    {
+      "outputFrame": 440,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3582175925925926,
+      "secondBestMargin": 4.739945023148148
+    },
+    {
+      "outputFrame": 441,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3578197337962963,
+      "secondBestMargin": 4.740017361111111
+    },
+    {
+      "outputFrame": 442,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3581452546296295,
+      "secondBestMargin": 4.7397280092592595
+    },
+    {
+      "outputFrame": 443,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3578197337962963,
+      "secondBestMargin": 4.739945023148149
+    },
+    {
+      "outputFrame": 444,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3370949074074074,
+      "secondBestMargin": 4.711226851851852
+    },
+    {
+      "outputFrame": 445,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.336009837962963,
+      "secondBestMargin": 4.712818287037037
+    },
+    {
+      "outputFrame": 446,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3362630208333333,
+      "secondBestMargin": 4.712601273148149
+    },
+    {
+      "outputFrame": 447,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3360821759259258,
+      "secondBestMargin": 4.712890625
+    },
+    {
+      "outputFrame": 448,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3508391203703705,
+      "secondBestMargin": 7.655128761574074
+    },
+    {
+      "outputFrame": 449,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3504050925925926,
+      "secondBestMargin": 7.655273437500001
+    },
+    {
+      "outputFrame": 450,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3503689236111112,
+      "secondBestMargin": 7.655418113425926
+    },
+    {
+      "outputFrame": 451,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3503689236111112,
+      "secondBestMargin": 7.655418113425926
+    },
+    {
+      "outputFrame": 452,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3335865162037037,
+      "secondBestMargin": 7.665400752314815
+    },
+    {
+      "outputFrame": 453,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3333695023148149,
+      "secondBestMargin": 7.66576244212963
+    },
+    {
+      "outputFrame": 454,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3333695023148149,
+      "secondBestMargin": 7.66576244212963
+    },
+    {
+      "outputFrame": 455,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3333695023148149,
+      "secondBestMargin": 7.66576244212963
+    },
+    {
+      "outputFrame": 456,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3691044560185186,
+      "secondBestMargin": 6.216796875
+    },
+    {
+      "outputFrame": 457,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3685619212962963,
+      "secondBestMargin": 6.217086226851851
+    },
+    {
+      "outputFrame": 458,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3683810763888888,
+      "secondBestMargin": 6.217086226851851
+    },
+    {
+      "outputFrame": 459,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3685980902777777,
+      "secondBestMargin": 6.216869212962963
+    },
+    {
+      "outputFrame": 460,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3361906828703705,
+      "secondBestMargin": 6.244719328703704
+    },
+    {
+      "outputFrame": 461,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3352864583333333,
+      "secondBestMargin": 6.245008680555556
+    },
+    {
+      "outputFrame": 462,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3356119791666667,
+      "secondBestMargin": 6.245081018518518
+    },
+    {
+      "outputFrame": 463,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3356119791666667,
+      "secondBestMargin": 6.245081018518518
+    },
+    {
+      "outputFrame": 464,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3646556712962963,
+      "secondBestMargin": 4.985749421296296
+    },
+    {
+      "outputFrame": 465,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3643663194444444,
+      "secondBestMargin": 4.985821759259259
+    },
+    {
+      "outputFrame": 466,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3643663194444444,
+      "secondBestMargin": 4.985315393518518
+    },
+    {
+      "outputFrame": 467,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3644386574074074,
+      "secondBestMargin": 4.985532407407407
+    },
+    {
+      "outputFrame": 468,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3471860532407407,
+      "secondBestMargin": 6.553819444444445
+    },
+    {
+      "outputFrame": 469,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3459924768518519,
+      "secondBestMargin": 6.554253472222222
+    },
+    {
+      "outputFrame": 470,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3461009837962963,
+      "secondBestMargin": 6.554253472222221
+    },
+    {
+      "outputFrame": 471,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3458839699074074,
+      "secondBestMargin": 6.554615162037037
+    },
+    {
+      "outputFrame": 472,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3608217592592593,
+      "secondBestMargin": 4.738208912037037
+    },
+    {
+      "outputFrame": 473,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3600260416666667,
+      "secondBestMargin": 4.738859953703703
+    },
+    {
+      "outputFrame": 474,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3598451967592593,
+      "secondBestMargin": 4.7387876157407405
+    },
+    {
+      "outputFrame": 475,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3600983796296295,
+      "secondBestMargin": 4.738498263888888
+    },
+    {
+      "outputFrame": 476,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3361545138888888,
+      "secondBestMargin": 4.711950231481481
+    },
+    {
+      "outputFrame": 477,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3352502893518519,
+      "secondBestMargin": 4.712818287037037
+    },
+    {
+      "outputFrame": 478,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3353949652777777,
+      "secondBestMargin": 4.712673611111112
+    },
+    {
+      "outputFrame": 479,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3352141203703705,
+      "secondBestMargin": 4.712962962962963
+    },
+    {
+      "outputFrame": 480,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3491030092592593,
+      "secondBestMargin": 7.6557798032407405
+    },
+    {
+      "outputFrame": 481,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3489945023148149,
+      "secondBestMargin": 7.6557798032407405
+    },
+    {
+      "outputFrame": 482,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3492115162037037,
+      "secondBestMargin": 7.6557798032407405
+    },
+    {
+      "outputFrame": 483,
+      "expectedPose": 1,
+      "nearestPose": 1,
+      "meanAbsRgb": 1.3492115162037037,
+      "secondBestMargin": 7.6557798032407405
+    },
+    {
+      "outputFrame": 484,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3351056134259258,
+      "secondBestMargin": 7.661494502314815
+    },
+    {
+      "outputFrame": 485,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3349247685185186,
+      "secondBestMargin": 7.661783854166666
+    },
+    {
+      "outputFrame": 486,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3349247685185186,
+      "secondBestMargin": 7.661783854166666
+    },
+    {
+      "outputFrame": 487,
+      "expectedPose": 2,
+      "nearestPose": 2,
+      "meanAbsRgb": 1.3349247685185186,
+      "secondBestMargin": 7.661783854166666
+    },
+    {
+      "outputFrame": 488,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3705150462962963,
+      "secondBestMargin": 6.216796875
+    },
+    {
+      "outputFrame": 489,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3706597222222223,
+      "secondBestMargin": 6.216796875
+    },
+    {
+      "outputFrame": 490,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3707320601851851,
+      "secondBestMargin": 6.216796875
+    },
+    {
+      "outputFrame": 491,
+      "expectedPose": 3,
+      "nearestPose": 3,
+      "meanAbsRgb": 1.3705150462962963,
+      "secondBestMargin": 6.216796875
+    },
+    {
+      "outputFrame": 492,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.3350694444444444,
+      "secondBestMargin": 6.250434027777778
+    },
+    {
+      "outputFrame": 493,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.334888599537037,
+      "secondBestMargin": 6.251085069444445
+    },
+    {
+      "outputFrame": 494,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.334888599537037,
+      "secondBestMargin": 6.251085069444445
+    },
+    {
+      "outputFrame": 495,
+      "expectedPose": 4,
+      "nearestPose": 4,
+      "meanAbsRgb": 1.334888599537037,
+      "secondBestMargin": 6.251085069444445
+    },
+    {
+      "outputFrame": 496,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3596643518518519,
+      "secondBestMargin": 4.98951099537037
+    },
+    {
+      "outputFrame": 497,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3595558449074074,
+      "secondBestMargin": 4.990017361111111
+    },
+    {
+      "outputFrame": 498,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3599898726851851,
+      "secondBestMargin": 4.989583333333333
+    },
+    {
+      "outputFrame": 499,
+      "expectedPose": 5,
+      "nearestPose": 5,
+      "meanAbsRgb": 1.3599898726851851,
+      "secondBestMargin": 4.989583333333333
+    },
+    {
+      "outputFrame": 500,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3487774884259258,
+      "secondBestMargin": 6.554976851851852
+    },
+    {
+      "outputFrame": 501,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3481987847222223,
+      "secondBestMargin": 6.555700231481481
+    },
+    {
+      "outputFrame": 502,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3483072916666667,
+      "secondBestMargin": 6.555483217592593
+    },
+    {
+      "outputFrame": 503,
+      "expectedPose": 6,
+      "nearestPose": 6,
+      "meanAbsRgb": 1.3481987847222223,
+      "secondBestMargin": 6.555844907407407
+    },
+    {
+      "outputFrame": 504,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3616898148148149,
+      "secondBestMargin": 4.733723958333333
+    },
+    {
+      "outputFrame": 505,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3612196180555556,
+      "secondBestMargin": 4.733072916666667
+    },
+    {
+      "outputFrame": 506,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.3615451388888888,
+      "secondBestMargin": 4.733000578703704
+    },
+    {
+      "outputFrame": 507,
+      "expectedPose": 7,
+      "nearestPose": 7,
+      "meanAbsRgb": 1.361328125,
+      "secondBestMargin": 4.733000578703703
+    },
+    {
+      "outputFrame": 508,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3383246527777777,
+      "secondBestMargin": 4.707609953703704
+    },
+    {
+      "outputFrame": 509,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3381438078703705,
+      "secondBestMargin": 4.707465277777778
+    },
+    {
+      "outputFrame": 510,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3381076388888888,
+      "secondBestMargin": 4.707609953703704
+    },
+    {
+      "outputFrame": 511,
+      "expectedPose": 8,
+      "nearestPose": 8,
+      "meanAbsRgb": 1.3382161458333333,
+      "secondBestMargin": 4.707609953703704
+    }
+  ],
+  "limitations": "Offline decoding and still-image review, not claimed uninterrupted real-time video watching or real-player feedback."
+}

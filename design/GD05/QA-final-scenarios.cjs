@@ -1,0 +1,8 @@
+﻿'use strict';
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
+const m=JSON.parse(fs.readFileSync(path.join(__dirname,'角色规则-manifest.json'),'utf8').replace(/^\uFEFF/,''));
+assert.equal(m.ui.recipeVisibleFromLevel,1);assert.ok(m.ui.confirmations.awakening.includes('cancel changes nothing'));assert.equal(m.progression.normalAwakeningCanConvertToHidden,false);assert.equal(m.progression.canDelayAwakening,true);assert.equal(m.resources.mage.passiveManaPerSecond,2);assert.equal(m.resources.mage.rootBasicHitMana,3);assert.equal(m.resources.mage.resourceReturnFromDerived,false);
+const c=m.classes.find(c=>c.id==='M_H03');assert.ok(c.coreSummary.includes('下一根普攻'));assert.ok(c.coreSummary.includes('已有DOT仍延续'));assert.ok(c.coreSummary.includes('副目标不计链'));const e=m.formulas.curseCashoutExample;
+const remaining=e.extendedSeconds*e.baseDotDpsMultiplier*e.dotTalentMultiplier;assert.ok(e.rootBasicHitTime<e.dotTickTimes[0]);assert.ok(Math.abs(remaining-e.remainingRawDotBudgetMultiplier)<1e-10);assert.ok(Math.abs(remaining*e.cashoutFraction-e.cashoutRawMultiplier)<1e-10);assert.ok(Math.abs(e.cashoutRawMultiplier+e.remainingRawAfterCashoutMultiplier-remaining)<1e-10);
+for(const c of m.classes.filter(c=>c.stage==='baseline')){assert.equal(c.identityPermanent,true);assert.equal(c.materialSlotsRequiredAfterAwakening,false);}
+console.log(JSON.stringify({pass:true,recipeFromLevel:1,confirmCancel:'no change',manaRecovery:'2/sec + rootHit3 with cap; derived false',cashout:{remaining,cashout:e.cashoutRawMultiplier,after:e.remainingRawAfterCashoutMultiplier},boundary:'static rule assertions and arithmetic only; no game or player run'},null,2));
